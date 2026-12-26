@@ -1,27 +1,27 @@
 # Kayal Log
 
-A voice logbook that lets Alappuzha houseboats prove where their sewage went.
+A multilingual voice logbook that lets Indian coastal fishing boats prove where their waste went.
 
-Built solo at HackaThoni, Alappuzha, 21–22 November 2026.
+Adapted for the **Sarvam Year-End Hackathon** from the original Kayal Log product (historically built solo at HackaThoni, Alappuzha, 21–22 November 2026).
 
-Pitch deck: [docs/deck/kayal-log.pptx](docs/deck/kayal-log.pptx), 11 slides with speaker notes. Slide images are in [docs/deck/slides](docs/deck/slides).
+Historical v1 deck (Alappuzha backwaters / HackaThoni edition, not the current sea pitch): [docs/deck/kayal-log.pptx](docs/deck/kayal-log.pptx), with slide images in [docs/deck/slides](docs/deck/slides).
 
 ## Try it
 
-Start the app locally with the instructions in [Run it](#run-it). The sample data includes:
+Start the app locally with the instructions in [Run it](#run-it). All boats, harbours, facilities, receivers and entries below are synthetic sample data from `lib/seed.mjs`:
 
-- Crew: choose **Kayal Rani** (`SAMPLE-ALP-0101`) on the landing page, or open `/crew?boat=kayal-rani`.
+- Crew: choose **Sagar Rani** (`SAMPLE-IND-0101`) on the landing page, or open `/crew?boat=sagar-rani`.
 - Inspector: sign in with whatever `ADMIN_PIN` is set to in your environment.
-- Receiver: open `/operator` and pick a demo receiver. The codes follow the picker order: `1111` for a plant (**Kumarakom STP desk**), `2222` for a suction truck (**Vembanad Septic Services**, `KL-04-AB-1234`), `3333` for a pump boat and `4444` for a waste collector. These are synthetic demo codes from `lib/seed.mjs`.
-- Guest: open `/boat/kayal-rani`. No sign-in is needed.
+- Receiver: open `/operator` and pick a demo receiver. The codes follow the picker order: `1111` for a plant (**Harbour North STP desk**), `2222` for a suction truck (**Coastal Septic Services**, `KL-07-AB-1234`), `3333` for a pump boat and `4444` for a waste collector. These are synthetic demo codes from `lib/seed.mjs`.
+- Guest: open `/boat/sagar-rani`. No sign-in is needed.
 
 ## The problem
 
-The High Court ordered that houseboats without pollution control and valid certification may not run on Vembanad lake from 19 April 2026 ([The Hindu / PTI, 17 April 2026][hindu-ban]). To renew a licence, a boat must empty its septage at a treatment plant every three months ([New Indian Express, 16 October 2023][nie-extinction]). Only one of the two plants works ([Down To Earth, 25 May 2026][dte-vembanad]). Government estimates count about 700 registered and 750 unregistered houseboats ([Down To Earth, 25 May 2026][dte-vembanad]). Inspectors check them one at a time, and in April one boat without valid papers took so long that the team could not check the others ([Onmanorama, 21 April 2026][manorama-inspect]). There is no shared record of who emptied what.
+When fishing boats return to harbour, holding-tank waste, used engine oil, plastic and damaged nets can be handed off to shore collection points, suction trucks, pump boats or waste collectors. Without a simple, shared record of each handover, crews have no easy way to show where waste went, harbour receivers and trucks have no linked pickup-to-unload trail, and inspectors and coastal visitors cannot easily verify boat records.
 
 ## What it does
 
-A crew member says what waste they emptied and who took it. The handover can be at a collection point, to a suction truck, a pump boat or a waste collector, or into a waste bin. Kayal Log records the vehicle number and the receiver, checks the phone's location against the known collection points, and adds the entry to the boat's public record. The crew's phone then shows a handover code and a QR code. The plant, truck or collector that took the waste confirms it on their own phone.
+A crew member says what waste they emptied and who took it. The handover can be at a harbour collection point, to a suction truck, a pump boat or a waste collector, or into a waste bin. Kayal Log records the vehicle number and the receiver, checks the phone's location against the known collection points, and adds the entry to the boat's public record. The crew's phone then shows a handover code and a QR code. The plant, truck or collector that took the waste confirms it on their own phone.
 
 The crew can speak Malayalam, Tamil, Hindi or another Indian language, and they hear the reply in the language they spoke. They can also type. Recording takes one tap to start and one tap to send. After an entry is saved, the crew can add a receipt or slip photo to it, or tap Fix to correct a misheard quantity. The crew can also ask where to empty waste, and the reply names the open collection points that take it, with directions when the phone shares its location.
 
@@ -32,12 +32,12 @@ The screens open in English. Every page has a language switch for English, Malay
 | Landing and sign-in | `/` | Everyone | The product in one view, with Crew, Receiver, Inspector and Guest doors. |
 | Crew page | `/crew` | Boat crew, on a phone | Speak or type a handover, hear the reply, add a receipt photo, fix the quantity and show the handover code. See past entries and the boat's QR codes. |
 | Receiver page | `/operator` | Receivers, on a phone | Treatment plants, suction trucks, pump boats and waste collectors sign in, scan or type the handover code, and mark it received or not received. Plants also record trucks that unload there. |
-| Boat record | `/boat/<id>` | Tourists, on a phone | A certificate with a green, amber or red seal, the boat's log, and a form to report dumping with a photo. Reached by QR code. |
-| Dashboard | `/dashboard` | Inspectors, on a laptop | Map, boats by urgency, live log, truck custody, tourist reports, QR stickers, CSV export and Call owner. |
+| Boat record | `/boat/<id>` | Guests & visitors, on a phone | A certificate with a green, amber or red seal, the boat's log, and a form to report dumping with a photo. Reached by QR code. |
+| Dashboard | `/dashboard` | Inspectors, on a laptop | Map, boats by urgency, live log, truck custody, visitor reports, QR stickers, CSV export and Call owner. |
 
-<img src="docs/screens/landing-desktop.png" alt="Landing page with a live boat record above the fold" width="100%">
+<img src="docs/screens/landing-desktop.png" alt="Historical v1 landing screenshot showing the original layout" width="100%">
 
-Landing — a live boat record and the voice-first logbook.
+Historical v1 screenshot (Alappuzha backwaters edition) — showing the original layout and live boat-record flow.
 
 Each entry gets one of four proof levels, from weakest to strongest. The seal is the boat's sewage status, not the proof badge on an individual entry. The seal column below applies to sewage entries within the configured overdue window (`OVERDUE_DAYS`, 90 days by default), excluding withdrawn and disputed entries. Solid-waste entries do not determine the seal.
 
@@ -58,59 +58,61 @@ On the dashboard, an inspector can:
 - Withdraw an entry with a reason. The entry stays on the record, marked Withdrawn, and stops counting toward the seal.
 - Add boats, collection points and receivers, and mark plants open or closed.
 - Print a QR sticker for each boat and export the boat list as CSV.
-- Review tourist reports. `gemma4` describes each report photo and says whether it looks like waste in the water.
+- Review visitor reports. A vision model served by Sarvam (`gemma4`, an open-weight model hosted on Sarvam) describes each report photo and says whether it looks like waste in the water.
 - Tap **Call owner** for a boat that is due or overdue. Sarvam Voice Agents phones the owner with a reminder in Malayalam or English.
 
 ## Demo in three steps
 
-1. On Crew, pick Kayal Rani and log a sewage handover to the demo suction truck. For example: “A septic truck, KL-04-AB-1234, took 300 litres.” Keep the six-character handover code shown after saving.
-2. At `/operator`, choose Vembanad Septic Services and sign in with demo code `2222`. Type the handover code or scan the crew's QR code, check the quantity and choose **Confirm received**. The matching receiver can confirm within 72 hours of the entry.
-3. Open `/boat/kayal-rani` and the inspector dashboard. The entry now has Confirmed proof; the recent sewage handover qualifies for the green Verified seal. Both pages refresh after the confirmation. Kayal Rani may already have a green seal from another sewage entry, so check the entry's proof badge as well.
+1. On Crew, pick **Sagar Rani** and log a holding-tank handover to the demo suction truck. For example: “A septic truck, KL-07-AB-1234, took 300 litres.” Keep the six-character handover code shown after saving.
+2. At `/operator`, choose **Coastal Septic Services** and sign in with demo code `2222`. Type the handover code or scan the crew's QR code, check the quantity and choose **Confirm received**. The matching receiver can confirm within 72 hours of the entry.
+3. Open `/boat/sagar-rani` and the inspector dashboard. The entry now has Confirmed proof; the recent handover qualifies for the green Verified seal. Both pages refresh after the confirmation. Sagar Rani may already have a green seal from another sewage entry, so check the entry's proof badge as well.
 
-## Screenshots
+## Screenshots (historical v1 UI)
+
+These screenshots are from the original HackaThoni Alappuzha release and illustrate the workflow; run the app locally to view the refreshed coastal fishing-boat UI and sample data.
 
 <table>
   <tr>
     <td valign="top" align="center">
-      <img src="docs/screens/crew-phone.png" alt="Kayal Rani crew page with the voice logging controls" width="260">
+      <img src="docs/screens/crew-phone.png" alt="Historical v1 crew page with voice logging controls" width="260">
       <p>Log waste by voice.</p>
     </td>
     <td valign="top" align="center">
-      <img src="docs/screens/boat-record-phone.png" alt="Kayal Rani public record with its verified seal" width="260">
+      <img src="docs/screens/boat-record-phone.png" alt="Historical v1 public boat record with its verified seal" width="260">
       <p>Public boat record.</p>
     </td>
     <td valign="top" align="center">
-      <img src="docs/screens/crew-past-entries-phone.png" alt="Crew history panel showing Kayal Rani’s past entries" width="260">
+      <img src="docs/screens/crew-past-entries-phone.png" alt="Historical v1 crew history panel showing past entries" width="260">
       <p>Crew’s past entries.</p>
     </td>
   </tr>
   <tr>
     <td valign="top" align="center">
-      <img src="docs/screens/crew-proof-photo-phone.png" alt="Kayal Rani crew page: a suction truck handover raised to Receipt after the crew added a photo of the operator's slip" width="260">
+      <img src="docs/screens/crew-proof-photo-phone.png" alt="Historical v1 crew page showing a slip photo raising proof to Receipt" width="260">
       <p>A slip photo raises the proof to Receipt.</p>
     </td>
     <td valign="top" align="center">
-      <img src="docs/screens/operator-confirm-phone.png" alt="Pump boat operator checking a 900-litre toilet tank handover from Pallathuruthy Mist, with Confirm received and Not received buttons" width="260">
+      <img src="docs/screens/operator-confirm-phone.png" alt="Historical v1 receiver confirmation screen" width="260">
       <p>The receiver checks the handover.</p>
     </td>
     <td valign="top" align="center">
-      <img src="docs/screens/operator-confirmed-phone.png" alt="Waste collector’s screen after confirming 3 bags of dry waste from Punnamada Star, with the Confirmed badge" width="260">
+      <img src="docs/screens/operator-confirmed-phone.png" alt="Historical v1 confirmed handover screen" width="260">
       <p>Handover confirmed.</p>
     </td>
   </tr>
 </table>
 
-<img src="docs/screens/overdue-record-desktop.png" alt="Punnamada Star public record with its overdue seal and last-entry proof" width="100%">
+<img src="docs/screens/overdue-record-desktop.png" alt="Historical v1 overdue boat record screenshot" width="100%">
 
-Overdue record — the boat’s status, last-entry proof and intact record.
+Overdue record — the boat’s status, last-entry proof and intact record (v1 screenshot).
 
-<img src="docs/screens/dashboard-desktop.png" alt="Inspector dashboard with the map, weekly activity and live waste log" width="100%">
+<img src="docs/screens/dashboard-desktop.png" alt="Historical v1 inspector dashboard screenshot" width="100%">
 
-Inspector dashboard — the live map, weekly activity and recent waste handovers.
+Inspector dashboard — the live map, weekly activity and recent waste handovers (v1 screenshot).
 
-<img src="docs/screens/qr-sticker-desktop.png" alt="Printable Kayal Rani sticker with its seal and public-record QR code" width="100%">
+<img src="docs/screens/qr-sticker-desktop.png" alt="Historical v1 printable boat sticker screenshot" width="100%">
 
-QR sticker — a printable link to Kayal Rani’s public waste record.
+QR sticker — a printable link to a boat’s public waste record (v1 screenshot).
 
 ## How it works
 
@@ -118,28 +120,28 @@ One voice entry, from the microphone to a confirmed record:
 
 1. The crew member speaks into the phone. The browser records the audio.
 2. Sarvam `saaras:v4` turns the speech into text in the language spoken, and into English. Typed text in another language goes through `sarvam-translate:v1`.
-3. Sarvam `gemma4` reads the English sentence and returns the kind of waste, the handover method, the quantity, the vehicle number, the receiver and the place.
+3. `gemma4` (an open-weight model served by Sarvam) reads the English sentence and returns the kind of waste, the handover method, the quantity, the vehicle number, the receiver and the place.
 4. For a collection point, the server compares the phone's position with the known collection points, taking open or closed status into account.
-5. If the crew adds a receipt or slip photo, Sarvam `gemma4` reads it.
+5. If the crew adds a receipt or slip photo, `gemma4` (vision model served by Sarvam) reads it.
 6. The server sets the proof level: Declared, Location or Receipt.
 7. The server stores the entry with a six-character handover code. Each record holds the SHA-256 hash of the record before it, so a later edit breaks the chain and shows.
-8. Sarvam `sarvam-translate:v1` translates the English reply into the language the crew spoke, and Sarvam `bulbul:v3` speaks it.
+8. Sarvam `sarvam-translate:v1` translates the English reply into the language the crew spoke, and Sarvam **Bulbul v4 Flash** (`bulbul:v4-flash`) speaks the reply.
 9. The receiver scans the QR code on the crew's phone, or types the handover code, at `/operator`. Their answer is added to the same chain. Received raises the entry to Confirmed. Not received marks it Disputed.
-10. Tourists see the entry on the boat record. Inspectors see it on the dashboard, along with the truck custody totals.
+10. Visitors see the entry on the boat record. Inspectors see it on the dashboard, along with the truck custody totals.
 
 The **Call owner** reminder runs separately. The server writes the reminder from the boat's pump-out status and an open sewage collection point, `sarvam-translate:v1` translates it into Malayalam, and Sarvam Voice Agents places the call.
 
 ```mermaid
 flowchart LR
     A[Crew voice in browser] --> B[saaras:v4<br/>speech to text]
-    B --> C[gemma4<br/>kind, method, vehicle, receiver]
+    B --> C[gemma4 served by Sarvam<br/>kind, method, vehicle, receiver]
     P[Phone location] --> D[Proof level]
-    R[Receipt or slip photo] --> E[gemma4<br/>reads photo]
+    R[Receipt or slip photo] --> E[gemma4 vision served by Sarvam<br/>reads photo]
     C --> D
     E --> D
     D --> F[Hash-chained log]
     F --> G["sarvam-translate:v1<br/>reply in the crew's language"]
-    G --> H[bulbul:v3<br/>spoken reply]
+    G --> H[bulbul:v4-flash<br/>spoken reply]
     F --> K[Handover code and QR]
     K --> O["Receiver at /operator<br/>received or not received"]
     O -->|Confirmed or Disputed| F
@@ -147,14 +149,11 @@ flowchart LR
     I --> V[Sarvam Voice Agents<br/>Call owner reminder]
 ```
 
-## Tracks
+## Focus areas
 
-Kayal Log is one solution for all three tracks.
-
-Primary track: 01 Place & People, the Alappuzha challenge. The problem is Alappuzha's houseboats and their waste, and the users are the crew, receivers, tourists and inspectors on that lake.
-
-- 02 Voice & Language: the crew speaks Malayalam, Tamil, Hindi or another Indian language and hears the reply in that language, all through Sarvam. A crew member does not need to type or read English. The owner reminder is a phone call through Sarvam Voice Agents. The screens offer English, Malayalam, or both side by side.
-- 03 Physical-world computing: the phone's location, the receipt photo and the vehicle's number plate tie each entry to a real place and a real object. The receiver confirms by scanning a QR code on the crew's phone, the boat carries a QR sticker, and truck pickups are checked against plant unloads in litres.
+- **Coastal harbour operations**: built around fishing-boat waste handovers between boats, harbour collection points, suction trucks, pump boats and collectors.
+- **Voice & Indian languages**: crews speak Malayalam, Tamil, Hindi or another Indian language and hear the reply back via Sarvam (`saaras:v4`, `sarvam-translate:v1`, `bulbul:v4-flash`). Screens offer English, Malayalam, or both side by side.
+- **Physical-world verification**: phone location, receipt/slip photos, number-plate checks, handover QR codes, boat stickers and truck pickup-vs-unload reconciliation tie digital records to physical handovers.
 
 ## Tech stack
 
@@ -163,7 +162,7 @@ Primary track: 01 Place & People, the Alappuzha challenge. The problem is Alappu
 | Frontend | Vite, React, TypeScript, Tailwind CSS v4, Motion, React Router. In `web/`. |
 | Backend | Node.js 22 or later. One small server, `server.mjs`, with no dependencies. |
 | Data | One JSON file plus photo files. Each record is chained to the previous one by a hash. |
-| Voice and AI | Sarvam: `saaras:v4` (speech to text), `sarvam-translate:v1` (translation), `bulbul:v3` (speech), `gemma4` (reads the sentence, the receipt and tourist photos), Sarvam Voice Agents (the owner reminder call). |
+| Voice and AI | Powered by Sarvam: `saaras:v4` (speech to text), `sarvam-translate:v1` (translation), `bulbul:v4-flash` / Bulbul v4 Flash (text to speech), `gemma4` (open-weight vision model served by Sarvam for structured extraction, receipt photos and visitor report photos), and Sarvam Voice Agents (owner reminder call). |
 | Map | Leaflet with OpenStreetMap. |
 | Fonts | Fraunces, Inter and the Anek family for Malayalam, Tamil, Devanagari, Bangla and Odia, bundled from npm. |
 
@@ -226,22 +225,11 @@ Every route is described in [docs/API.md](docs/API.md).
 ## What is next
 
 - Real sign-in: phone OTP for crews and receivers, and government accounts for inspectors.
-- An offline queue, so the crew can log on the lake without signal and send it later.
+- An offline queue, so the crew can log offshore without signal and sync when back at harbour.
 - Plant-side intake records, so each plant keeps its own log of what it received.
-- A native Malayalam speaker to check every line.
+- A native Malayalam speaker to check every updated line.
+- Live verification of `sarvam-105b` (with reasoning disabled) for text-only extraction, keeping `gemma4` only for image inputs.
 
-## Sources
+## Historical references
 
-- The Hindu / PTI, 17 April 2026: [Houseboats without pollution control systems barred from Vembanad lake][hindu-ban]
-- Onmanorama, 21 April 2026: [Inspections begin on houseboats in Alappuzha over waste treatment lapses][manorama-inspect]
-- Down To Earth, 25 May 2026: [Houseboats can be easily blamed for pollution in Kerala's Lake Vembanad. The actual crisis though goes much deeper][dte-vembanad]
-- New Indian Express, 16 October 2023: [Alappuzha houseboats on the verge of extinction, say operators][nie-extinction]
-- Onmanorama, 3 November 2023: [Tourism dept pitches solution to waste disposal issue threatening Alappuzha's houseboat industry][manorama-stp]
-- New Indian Express, 9 November 2026: [Keralam maritime board order asking other-districts houseboats to leave draws mixed reactions][nie-maritime]
-
-[hindu-ban]: https://www.thehindu.com/news/national/kerala/houseboats-without-pollution-control-systems-barred-from-vembanad-lake/article70874676.ece
-[manorama-inspect]: https://www.onmanorama.com/news/kerala/2026/04/21/houseboat-waste-inspections-lake.html
-[dte-vembanad]: https://www.downtoearth.org.in/water/houseboats-can-be-easily-blamed-for-pollution-in-keralas-lake-vembanad-the-actual-pollution-crisis-though-goes-much-deeper
-[nie-extinction]: https://www.newindianexpress.com/states/kerala/2023/Oct/16/alappuzha-houseboats-on-the-verge-of-extinction-say-operators-2624437.html
-[manorama-stp]: https://www.onmanorama.com/news/kerala/2023/11/03/tourism-department-finds-solution-for-waste-disposal-issue-of-houseboats.html
-[nie-maritime]: https://www.newindianexpress.com/states/kerala/2026/Nov/10/keralam-maritime-board-order-asking-other-districts-houseboats-to-leave-draws-mixed-reactions
+The original Alappuzha backwater v1 context and press links are archived in [docs/PITCH.md](docs/PITCH.md) and [docs/deck/news/SOURCES.md](docs/deck/news/SOURCES.md). They describe the earlier HackaThoni edition, not coastal fishing-boat regulations.

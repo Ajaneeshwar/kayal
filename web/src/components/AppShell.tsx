@@ -1,12 +1,14 @@
 import type { ReactNode } from 'react';
 import { LanguageSwitch } from './LanguageSwitch.tsx';
 
-/** The Kayal Log mark: a kettuvallam in profile. */
+/** The Kayal Log mark: a coastal fishing boat in profile. */
 export function BrandMark({ className = '' }: { className?: string }) {
   return (
     <svg viewBox="0 0 32 32" className={className} aria-hidden="true">
-      <path d="M2.5 16.5c3 4.2 7.4 5.3 13.5 5.3s10.6-1.4 13.5-10.3c-.8 7.2-5.6 12-13.5 12S5 21.8 2.5 16.5z" fill="currentColor" />
-      <path d="M8.2 17.6c0-5.1 3.4-8.2 7.8-8.2s7.8 3.1 7.8 8.2z" fill="currentColor" opacity="0.55" />
+      <path d="M3 18.5h26.5c-1.8 4.2-5.6 6-13 6-6.2 0-11.2-1.8-13.5-6z" fill="currentColor" />
+      <path d="M9.5 18.5v-6.8h8.5l2.2 6.8z" fill="currentColor" opacity="0.65" />
+      <rect x="21" y="9.5" width="1.8" height="9" fill="currentColor" />
+      <path d="M22.8 11.2 28 17.5" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" opacity="0.7" />
     </svg>
   );
 }
@@ -54,7 +56,7 @@ export function AppShell({ children, headerEnd, tone = 'teak', skipTo = 'main', 
       {footer ?? (
         <footer className="bg-teak-deep pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-8 text-small text-ink-inverse-muted">
           <div className="mx-auto flex max-w-[76rem] flex-col gap-2 px-4 sm:flex-row sm:justify-between sm:px-6 lg:px-8">
-            <p>Built at HackaThoni, Alappuzha, November 2026.</p>
+            <p>Built for the Sarvam Year-End Hackathon, 2026.</p>
           </div>
         </footer>
       )}

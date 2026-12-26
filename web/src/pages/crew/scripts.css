@@ -1,5 +1,5 @@
 /*
-  Fonts for the scripts migrant crews most often speak in Alappuzha: Tamil, Devanagari (Hindi,
+  Fonts for the scripts coastal fishing crews commonly speak across India: Tamil, Devanagari (Hindi,
   Marathi), Bengali and Odia. Each is the Anek sibling of the bundled Anek Malayalam, so every
   script on the crew page shares one design. Only the script subset is declared, so Latin stays in
   Inter, and a browser downloads a file only when a reply in that script is on screen. Other

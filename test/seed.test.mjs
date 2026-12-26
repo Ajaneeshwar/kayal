@@ -11,7 +11,7 @@ test('service-boat samples use mobile-pump handovers in an intact chain', async 
   const dir = await mkdtemp(path.join(tmpdir(), 'kayal-seed-'));
   try {
     const store = await Store.open(dir, seed);
-    const entries = store.entries.filter((e) => e.facilityMentioned === 'a service boat on Vembanad Lake');
+    const entries = store.entries.filter((e) => e.facilityMentioned === 'a pump boat in the outer harbour');
     assert.equal(entries.length, 3);
     for (const entry of entries) {
       assert.equal(entry.method, 'mobile_pump');

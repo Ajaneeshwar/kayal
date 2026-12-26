@@ -4,8 +4,8 @@ import { boatsCsv, filterBoats } from '../web/src/lib/boatTools.ts';
 import { boatStatus } from '../lib/logic.mjs';
 
 const boats = [
-  { name: 'Kayal Rani', registration: 'SAMPLE-01', status: { state: 'verified' } },
-  { name: 'Punnamada Star', registration: 'SAMPLE-02', status: { state: 'overdue' } },
+  { name: 'Sagar Rani', registration: 'SAMPLE-01', status: { state: 'verified' } },
+  { name: 'Arabian Star', registration: 'SAMPLE-02', status: { state: 'overdue' } },
 ];
 
 test('boat search trims, ignores case, matches names and registrations, and preserves order', () => {
@@ -16,7 +16,7 @@ test('boat search trims, ignores case, matches names and registrations, and pres
   assert.deepEqual(filterBoats([], ''), []);
   assert.deepEqual(filterBoats(boats, '', 'overdue'), [boats[1]]);
   assert.deepEqual(filterBoats(boats, 'Rani', 'overdue'), []);
-  assert.deepEqual(boats.map((boat) => boat.name), ['Kayal Rani', 'Punnamada Star']);
+  assert.deepEqual(boats.map((boat) => boat.name), ['Sagar Rani', 'Arabian Star']);
 });
 
 test('CSV includes BOM, English headers, escaped Unicode fields and existing proof labels', () => {

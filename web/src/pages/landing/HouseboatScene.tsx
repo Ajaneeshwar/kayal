@@ -2,10 +2,11 @@ import type { CSSProperties } from 'react';
 import { motion } from 'motion/react';
 
 /*
-  Dusk on Vembanad: a kettuvallam on moving water with coconut palms on the far bank.
+  Dusk on the Indian coast: a wooden fishing boat on open sea swell with a distant breakwater,
+  headland and harbour lighthouse beacon.
   The view box is 1440 x 720 and the SVG covers its box from the bottom (xMidYMax slice), so a
   phone sees the middle 340 units and a laptop sees nearly all of it. The boat sits in that
-  middle on phones and moves right and grows from 1024 px (see .kl-boat-place below).
+  middle on phones and moves right and grows from 1024 px (see .kl-boat-place in scene.css).
   Only transform and opacity animate. Ambient loops live in styles/scene.css.
 */
 
@@ -23,114 +24,133 @@ function wavePath(y: number, amp: number, len: number) {
   return d;
 }
 
-type PalmProps = { x: number; h: number; lean: number; s?: number; tone?: string; delay?: number; speed?: number };
-
-/** A coconut palm: tapered curved trunk and a crown of drooping fronds, swaying from its base. */
-function Palm({ x, h, lean, s = 1, tone = 'palm', delay = 0, speed = 7 }: PalmProps) {
-  const base = HORIZON - 2;
-  const cx = x + lean;
-  const cy = base - h;
-  const wb = 7 * s;
-  const wt = 3.2 * s;
-  const trunk = `M ${x - wb / 2} ${base}
-    C ${x + lean * 0.15 - wb / 2} ${base - h * 0.45} ${x + lean * 0.75 - wt} ${base - h * 0.8} ${cx - wt / 2} ${cy}
-    L ${cx + wt / 2} ${cy}
-    C ${x + lean * 0.75 + wt} ${base - h * 0.8} ${x + lean * 0.15 + wb / 2} ${base - h * 0.45} ${x + wb / 2} ${base} Z`;
-  const angles = [-168, -140, -112, -84, -58, -30, -6, 18, 160, 196];
-  const fronds = angles.map((deg, i) => {
-    const a = (deg * Math.PI) / 180;
-    const len = (44 + ((i * 7) % 13)) * s;
-    const droop = 22 * s * Math.abs(Math.cos(a));
-    const tx = cx + Math.cos(a) * len;
-    const ty = cy + Math.sin(a) * len * 0.55 + droop;
-    const mx = (cx + tx) / 2;
-    const my = (cy + ty) / 2 - 13 * s;
-    const nx = -(ty - cy) / len;
-    const ny = (tx - cx) / len;
-    const w = 4.2 * s;
-    return `M ${cx} ${cy} Q ${mx + nx * w} ${my + ny * w} ${tx} ${ty} Q ${mx - nx * w} ${my - ny * w} ${cx} ${cy} Z`;
-  });
+/** A harbour lighthouse perched on the breakwater headland, with a soft dusk beacon. */
+function Lighthouse({ x, y }: { x: number; y: number }) {
   return (
-    <g
-      className="kl-sway"
-      style={{ ...fill(tone), transformOrigin: `${x}px ${base}px`, animationDelay: `${-delay}s`, ['--sway-speed' as string]: `${speed}s` }}
-    >
-      <path d={trunk} />
-      {fronds.map((d, i) => (
-        <path key={i} d={d} style={{ stroke: `var(--color-scene-${tone})`, strokeWidth: 1.2 * s, strokeLinejoin: 'round' }} />
-      ))}
-      <circle cx={cx - 3 * s} cy={cy + 4 * s} r={3 * s} />
-      <circle cx={cx + 3 * s} cy={cy + 5 * s} r={2.8 * s} />
+    <g>
+      {/* Subtle dusk light cone */}
+      <polygon
+        className="kl-glow"
+        points={`${x},${y - 48} ${x + 170},${y - 72} ${x + 170},${y - 26}`}
+        fill="url(#kl-beam)"
+      />
+      <polygon
+        className="kl-glow"
+        points={`${x},${y - 48} ${x - 130},${y - 66} ${x - 130},${y - 30}`}
+        fill="url(#kl-beam-left)"
+      />
+      {/* Tower and lantern room */}
+      <path d={`M ${x - 9} ${y} L ${x - 5} ${y - 42} L ${x + 5} ${y - 42} L ${x + 9} ${y} Z`} style={fill('palm')} />
+      <rect x={x - 7} y={y - 44} width="14" height="3" rx="1" style={fill('hull')} />
+      <rect x={x - 4.5} y={y - 52} width="9" height="8" rx="1" style={{ ...fill('lamp'), opacity: 0.95 }} />
+      <path d={`M ${x - 6} ${y - 52} Q ${x} ${y - 60} ${x + 6} ${y - 52} Z`} style={fill('palm')} />
+      <circle cx={x} cy={y - 48} r="2.6" style={{ fill: 'var(--color-scene-sun)' }} />
     </g>
   );
 }
 
-/** The kettuvallam, drawn with its waterline at y = 0 and its stern at x = 0. About 322 units long. */
+/** A coastal fishing boat (trawler / sea boat), waterline at y = 0, stern at x = 0. About 320 units long. */
 function Boat() {
+  // Deep flared sea hull with raised bow and working stern
   const hull =
-    'M8 -48 C30 -25 70 -20 120 -20 L230 -20 C268 -20 302 -38 324 -84 C320 -54 306 -22 283 4 C210 14 110 14 40 4 C22 -6 10 -26 8 -48 Z';
-  const gunwale = 'M8 -48 C30 -25 70 -20 120 -20 L230 -20 C268 -20 302 -38 324 -84';
-  const roof = 'M46 -44 C50 -76 70 -92 112 -95 L208 -95 C250 -92 270 -76 274 -44 Q160 -51 46 -44 Z';
-  const posts = [72, 104, 136, 168, 200, 232];
+    'M10 -46 L22 -48 C56 -40 130 -36 226 -38 C270 -40 302 -50 322 -66 C312 -36 294 -8 272 6 C206 14 106 14 38 6 C20 -6 12 -26 10 -46 Z';
+  const gunwale = 'M10 -46 L22 -48 C56 -40 130 -36 226 -38 C270 -40 302 -50 322 -66';
+  const waterlineStripe = 'M22 -14 C80 -8 200 -8 294 -14';
+  const sheerStripe = 'M14 -33 C60 -26 180 -24 312 -42';
+
   return (
     <g>
-      {/* Cabin and posts under the roof */}
-      <rect x="66" y="-47" width="190" height="29" style={fill('cabin')} />
-      {[0, 2, 4].map((i) => (
-        <rect
-          key={i}
-          className="kl-glow"
-          x={posts[i] + 5}
-          y="-42"
-          width="22"
-          height="18"
-          rx="2"
-          style={{ ...fill('lamp'), opacity: 0.85, animationDelay: `${-i * 1.3}s` }}
-        />
-      ))}
-      {posts.concat(250).map((x) => (
-        <rect key={x} x={x - 2} y="-48" width="4" height="30" style={fill('hull')} />
-      ))}
-      <path d="M66 -30 H256" style={{ stroke: 'var(--color-scene-hull)', strokeWidth: 1.6 }} />
-
-      {/* Thatched roof: woven coir mat over bamboo ribs */}
-      <path d={roof} fill="url(#kl-roof)" />
-      <g clipPath="url(#kl-roof-clip)" style={{ stroke: 'var(--color-scene-roof-dark)', fill: 'none' }}>
-        {Array.from({ length: 24 }, (_, i) => 50 + i * 9.6).map((x) => (
-          <path key={x} d={`M${x} -100 Q${x + (x - 160) * 0.06} -70 ${x + (x - 160) * 0.1} -40`} strokeWidth="1" opacity="0.38" />
-        ))}
-        <path d="M40 -58 Q160 -66 280 -58" strokeWidth="2" opacity="0.45" />
-        <path d="M40 -76 Q160 -84 280 -76" strokeWidth="1.5" opacity="0.3" />
+      {/* Aft mast & derrick boom with rigging */}
+      <path d="M98 -42 L94 -142" style={{ stroke: 'var(--color-scene-hull-dark)', strokeWidth: 3.4, strokeLinecap: 'round' }} />
+      <path d="M96 -116 L46 -68" style={{ stroke: 'var(--color-scene-hull-dark)', strokeWidth: 2.2, strokeLinecap: 'round' }} />
+      <path d="M76 -128 L118 -128" style={{ stroke: 'var(--color-scene-hull-dark)', strokeWidth: 2, strokeLinecap: 'round' }} />
+      {/* Forward rigging stay & line to wheelhouse */}
+      <g style={{ stroke: 'var(--color-scene-roof-light)', strokeWidth: 1, fill: 'none' }} opacity="0.45">
+        <path d="M94 -140 L312 -64" />
+        <path d="M94 -140 L18 -46" />
+        <path d="M94 -128 L188 -94" />
+        <path d="M94 -116 L46 -68" />
+        <path d="M46 -68 L46 -40" />
       </g>
+      {/* Masthead navigation lamp */}
+      <circle className="kl-glow" cx="94" cy="-145" r="3.6" style={{ ...fill('lamp'), opacity: 0.95 }} />
+      <circle cx="94" cy="-145" r="7" style={{ ...fill('lamp'), opacity: 0.22 }} />
+
+      {/* Folded fishing net bundled on the working foredeck */}
       <path
-        d="M46 -44 C50 -76 70 -92 112 -95 L208 -95"
-        style={{ stroke: 'var(--color-scene-roof-light)', strokeWidth: 2, fill: 'none', strokeLinecap: 'round' }}
+        d="M214 -39 C228 -54 256 -55 270 -41 Z"
+        style={fill('roof-dark')}
+      />
+      <path
+        d="M222 -41 C234 -50 250 -50 262 -41"
+        style={{ stroke: 'var(--color-scene-roof-light)', strokeWidth: 1.2, strokeDasharray: '3 3', fill: 'none' }}
+        opacity="0.65"
+      />
+      {/* Coiled rope & deck crates at stern */}
+      <rect x="34" y="-56" width="22" height="14" rx="2" style={fill('roof')} />
+      <rect x="58" y="-52" width="16" height="10" rx="2" style={fill('hull')} />
+
+      {/* Wheelhouse / bridge cabin */}
+      <path
+        d="M116 -40 L116 -92 L192 -92 L208 -68 L210 -40 Z"
+        fill="url(#kl-roof)"
+      />
+      <path
+        d="M116 -40 L116 -64 L209 -64 L210 -40 Z"
+        style={fill('cabin')}
+      />
+      {/* Sloped bridge roof visor */}
+      <path
+        d="M110 -92 L198 -92 L202 -96 L112 -96 Z"
+        style={fill('hull-dark')}
+      />
+      <path
+        d="M112 -95 L199 -95"
+        style={{ stroke: 'var(--color-scene-roof-light)', strokeWidth: 1.6, strokeLinecap: 'round' }}
         opacity="0.85"
       />
-      <path d="M46 -44 Q160 -51 274 -44" style={{ stroke: 'var(--color-scene-roof-dark)', strokeWidth: 3, fill: 'none' }} />
+      {/* Wheelhouse radar / antenna */}
+      <path d="M158 -96 L158 -114" style={{ stroke: 'var(--color-scene-hull-dark)', strokeWidth: 2 }} />
+      <path d="M148 -112 L168 -112" style={{ stroke: 'var(--color-scene-roof-light)', strokeWidth: 2, strokeLinecap: 'round' }} />
+      {/* Small exhaust stack */}
+      <rect x="128" y="-110" width="8" height="15" rx="1" style={fill('hull-dark')} />
 
-      {/* Hull: jackwood planks stitched with coir */}
-      <path d={hull} fill="url(#kl-hull)" />
-      <g style={{ fill: 'none', stroke: 'var(--color-scene-hull-dark)', strokeLinecap: 'round' }} opacity="0.6">
-        <path d="M20 -33 C50 -14 90 -12 130 -12 L232 -12 C266 -12 294 -28 314 -62" strokeWidth="1.3" />
-        <path d="M34 -12 C70 -4 110 -3 140 -3 L236 -3 C262 -3 282 -12 298 -30" strokeWidth="1.1" />
+      {/* Warm lit bridge windows */}
+      <rect className="kl-glow" x="126" y="-84" width="22" height="14" rx="2" style={{ ...fill('lamp'), opacity: 0.88 }} />
+      <rect className="kl-glow" x="154" y="-84" width="22" height="14" rx="2" style={{ ...fill('lamp'), opacity: 0.92, animationDelay: '-1.1s' }} />
+      <path className="kl-glow" d="M182 -84 L191 -84 L199 -70 L182 -70 Z" style={{ ...fill('lamp'), opacity: 0.9, animationDelay: '-2.2s' }} />
+
+      {/* Side cabin rail */}
+      <path d="M120 -64 L208 -64" style={{ stroke: 'var(--color-scene-roof-light)', strokeWidth: 1.4 }} opacity="0.7" />
+
+      {/* Bow railing */}
+      <g style={{ stroke: 'var(--color-scene-roof-light)', strokeWidth: 1.3, fill: 'none', strokeLinecap: 'round' }} opacity="0.65">
+        <path d="M270 -44 L270 -56 M290 -48 L290 -62 M308 -54 L308 -68" />
+        <path d="M266 -55 L312 -69" />
       </g>
-      <path
-        d="M22 -31 C52 -12 92 -10 130 -10 L232 -10 C266 -10 292 -26 312 -58"
-        style={{ fill: 'none', stroke: 'var(--color-scene-roof-light)', strokeWidth: 1.4, strokeDasharray: '1 6', strokeLinecap: 'round' }}
-        opacity="0.55"
-      />
-      <path d={gunwale} style={{ fill: 'none', stroke: 'var(--color-scene-roof-light)', strokeWidth: 1.8, strokeLinecap: 'round' }} opacity="0.75" />
 
-      {/* Punting pole resting on the stern */}
-      <path d="M34 -92 L12 26" style={{ stroke: 'var(--color-scene-hull-dark)', strokeWidth: 2.4, strokeLinecap: 'round' }} />
+      {/* Painted wooden hull */}
+      <path d={hull} fill="url(#kl-hull)" />
+      <path d={sheerStripe} style={{ fill: 'none', stroke: 'var(--color-scene-roof-light)', strokeWidth: 2.2, strokeLinecap: 'round' }} opacity="0.82" />
+      <path d={waterlineStripe} style={{ fill: 'none', stroke: 'var(--color-scene-hull-dark)', strokeWidth: 2.4, strokeLinecap: 'round' }} opacity="0.7" />
+      <path d={gunwale} style={{ fill: 'none', stroke: 'var(--color-scene-roof-light)', strokeWidth: 1.8, strokeLinecap: 'round' }} opacity="0.8" />
+
+      {/* Bow anchor hawsepipe & tyre fenders */}
+      <circle cx="294" cy="-35" r="3" style={fill('hull-dark')} />
+      {[84, 152, 224].map((x) => (
+        <ellipse key={x} cx={x} cy="-22" rx="4.5" ry="6.5" style={fill('cabin')} opacity="0.7" />
+      ))}
+
+      {/* Small flag on the stern */}
+      <path d="M20 -48 L16 -72" style={{ stroke: 'var(--color-scene-hull-dark)', strokeWidth: 1.8 }} />
+      <path d="M16 -72 L3 -67 L16 -62 Z" style={{ fill: 'var(--color-gold)', opacity: 0.85 }} />
     </g>
   );
 }
 
 const GLINTS = [
-  [488, 70, 1.4], [500, 46, 0.6], [514, 96, 2.2], [530, 60, 1.1], [548, 130, 0.2], [566, 84, 2.7],
-  [588, 150, 1.7], [612, 110, 0.9], [640, 190, 2.4], [668, 130, 0.4], [700, 220, 1.9], [690, 90, 3.0],
+  [488, 74, 1.4], [500, 52, 0.6], [514, 108, 2.2], [530, 68, 1.1], [548, 146, 0.2], [566, 94, 2.7],
+  [588, 168, 1.7], [612, 122, 0.9], [640, 210, 2.4], [668, 144, 0.4], [700, 240, 1.9], [690, 100, 3.0],
 ] as const;
 
 export function HouseboatScene({ className = '' }: { className?: string }) {
@@ -140,7 +160,7 @@ export function HouseboatScene({ className = '' }: { className?: string }) {
       preserveAspectRatio="xMidYMax slice"
       className={className}
       role="img"
-      aria-label="A kettuvallam houseboat floating on the backwaters at dusk, with coconut palms on the far bank"
+      aria-label="A coastal fishing boat on the Indian sea at dusk, with a distant harbour headland and lighthouse beacon"
     >
       <defs>
         <linearGradient id="kl-sky" x1="0" y1="0" x2="0" y2={HORIZON} gradientUnits="userSpaceOnUse">
@@ -163,19 +183,24 @@ export function HouseboatScene({ className = '' }: { className?: string }) {
           <stop offset="0" style={stop('sun', 0.45)} />
           <stop offset="1" style={stop('sun', 0)} />
         </radialGradient>
-        <linearGradient id="kl-hull" x1="0" y1="-84" x2="0" y2="14" gradientUnits="userSpaceOnUse">
+        <linearGradient id="kl-beam" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" style={stop('lamp', 0.38)} />
+          <stop offset="1" style={stop('lamp', 0)} />
+        </linearGradient>
+        <linearGradient id="kl-beam-left" x1="1" y1="0" x2="0" y2="0">
+          <stop offset="0" style={stop('lamp', 0.28)} />
+          <stop offset="1" style={stop('lamp', 0)} />
+        </linearGradient>
+        <linearGradient id="kl-hull" x1="0" y1="-66" x2="0" y2="14" gradientUnits="userSpaceOnUse">
           <stop offset="0" style={stop('roof')} />
-          <stop offset="0.45" style={stop('hull')} />
+          <stop offset="0.42" style={stop('hull')} />
           <stop offset="1" style={stop('hull-dark')} />
         </linearGradient>
-        <linearGradient id="kl-roof" x1="0" y1="-96" x2="0" y2="-44" gradientUnits="userSpaceOnUse">
+        <linearGradient id="kl-roof" x1="0" y1="-96" x2="0" y2="-40" gradientUnits="userSpaceOnUse">
           <stop offset="0" style={stop('roof-light')} />
-          <stop offset="0.5" style={stop('roof')} />
+          <stop offset="0.55" style={stop('roof')} />
           <stop offset="1" style={stop('roof-dark')} />
         </linearGradient>
-        <clipPath id="kl-roof-clip">
-          <path d="M46 -44 C50 -76 70 -92 112 -95 L208 -95 C250 -92 270 -76 274 -44 Q160 -51 46 -44 Z" />
-        </clipPath>
         <linearGradient id="kl-fade" x1="0" y1="600" x2="0" y2={H} gradientUnits="userSpaceOnUse">
           <stop offset="0" style={{ stopColor: 'var(--color-teak)', stopOpacity: 0 }} />
           <stop offset="1" style={{ stopColor: 'var(--color-teak)', stopOpacity: 1 }} />
@@ -185,47 +210,58 @@ export function HouseboatScene({ className = '' }: { className?: string }) {
         </g>
       </defs>
 
-      {/* Sky and the setting sun */}
+      {/* Sky and the setting sun over the sea */}
       <rect width={W} height={HORIZON + 2} fill="url(#kl-sky)" />
       <rect width={W} height={HORIZON + 2} fill="url(#kl-sun-glow)" />
       <circle cx="700" cy="436" r="38" style={fill('sun')} />
 
-      {/* Birds heading home */}
+      {/* Seabirds returning toward the harbour */}
       <g className="kl-bob" style={{ fill: 'none', stroke: 'var(--color-scene-palm)', strokeWidth: 1.6, strokeLinecap: 'round', animationDuration: '9s' }}>
         <path d="M790 318 q6 -5 11 0 q5 -5 11 0" />
         <path d="M822 300 q5 -4 9 0 q4 -4 9 0" />
         <path d="M806 338 q4 -3 7 0 q3 -3 7 0" />
       </g>
 
-      {/* Far tree line, softened by distance */}
+      {/* Distant coastal headland and low hills on the horizon */}
       <path
-        d="M0 452 C40 446 70 440 110 446 S180 438 220 446 S300 434 350 444 S440 440 480 448 S560 438 610 450 L660 452 C700 448 760 446 790 450 S860 440 900 446 S980 434 1030 444 S1110 438 1160 446 S1250 436 1300 444 S1400 440 1440 448 V472 H0 Z"
+        d="M0 458 C90 454 170 434 260 444 C330 452 390 462 460 468 L460 472 H0 Z"
         style={fill('shore')}
       />
-      {[ [60, 70, 6], [270, 84, -8], [420, 64, 5], [990, 76, 7], [1240, 90, -6], [1390, 70, 4] ].map(([x, h, lean]) => (
-        <Palm key={x} x={x} h={h} lean={lean} s={0.45} tone="shore" delay={x / 100} speed={9} />
+      <path
+        d="M980 472 L1020 462 C1100 448 1180 436 1270 446 C1340 454 1390 442 1440 448 V472 Z"
+        style={fill('shore')}
+      />
+
+      {/* Harbour breakwater arm extending from the right shore */}
+      <path
+        d="M940 472 L960 456 L1085 456 L1120 448 L1440 448 V472 Z"
+        style={fill('palm')}
+      />
+      {/* Left rocky harbour jetty silhouette */}
+      <path
+        d="M0 458 L140 458 L185 466 L220 472 H0 Z"
+        style={fill('palm')}
+      />
+      {/* Distant harbour lighthouse on the breakwater tip */}
+      <Lighthouse x={1012} y={456} />
+      {/* Tiny distant harbour lights along the right coast */}
+      {[1140, 1188, 1232, 1290, 1344, 1388].map((lx, i) => (
+        <circle
+          key={lx}
+          className="kl-glow"
+          cx={lx}
+          cy={446 - (i % 2) * 3}
+          r={i % 2 === 0 ? 1.8 : 1.3}
+          style={{ ...fill('lamp'), opacity: 0.72, animationDelay: `${-i * 0.9}s` }}
+        />
       ))}
 
-      {/* Near bank with coconut palms */}
-      <path d="M0 466 Q120 458 260 464 T520 462 T800 466 T1080 460 T1440 464 V476 H0 Z" style={fill('palm')} />
-      <Palm x={150} h={210} lean={30} s={1.05} delay={1.2} />
-      <Palm x={236} h={160} lean={-24} s={0.85} delay={3.1} speed={8} />
-      <Palm x={340} h={206} lean={46} s={1.05} delay={0.4} speed={7.6} />
-      <Palm x={512} h={196} lean={-38} s={0.95} delay={2.2} />
-      <Palm x={590} h={262} lean={24} s={1.15} delay={4.4} speed={8.4} />
-      <Palm x={636} h={150} lean={-14} s={0.75} delay={1.7} speed={6.6} />
-      <Palm x={842} h={232} lean={36} s={1.1} delay={2.9} speed={7.2} />
-      <Palm x={918} h={176} lean={-20} s={0.9} delay={0.9} />
-      <Palm x={1110} h={268} lean={-42} s={1.2} delay={3.6} speed={8.8} />
-      <Palm x={1196} h={196} lean={22} s={0.95} delay={1.4} />
-      <Palm x={1320} h={236} lean={-30} s={1.1} delay={2.5} speed={7.8} />
-
-      {/* Water */}
+      {/* Open sea */}
       <rect y={HORIZON} width={W} height={H - HORIZON} fill="url(#kl-water)" />
-      <rect y={HORIZON} width={W} height={14} style={{ ...fill('palm'), opacity: 0.55 }} />
+      <rect y={HORIZON} width={W} height={10} style={{ ...fill('palm'), opacity: 0.4 }} />
       <rect y={HORIZON} width={W} height={220} fill="url(#kl-water-glow)" />
 
-      {/* Sun path: glints that shimmer on the surface */}
+      {/* Sun path: glints that shimmer on the swell */}
       {GLINTS.map(([y, w, delay], i) => (
         <rect
           key={i}
@@ -239,13 +275,13 @@ export function HouseboatScene({ className = '' }: { className?: string }) {
         />
       ))}
 
-      {/* Slow ripple lines, nearer ones larger and faster */}
+      {/* Sea swell lines, nearer ones broader and faster */}
       {[
-        [486, 1.5, 120, 22, 0.16],
-        [512, 2, 160, 18, 0.14],
-        [548, 3, 200, 15, 0.12],
-        [610, 4, 260, 12, 0.1],
-        [668, 5, 320, 10, 0.09],
+        [488, 2, 120, 20, 0.17],
+        [514, 2.8, 160, 16, 0.15],
+        [550, 3.6, 200, 13, 0.13],
+        [612, 4.6, 260, 11, 0.11],
+        [668, 5.5, 320, 9, 0.09],
       ].map(([y, amp, len, speed, op]) => (
         <path
           key={y}
@@ -254,7 +290,7 @@ export function HouseboatScene({ className = '' }: { className?: string }) {
           style={{
             fill: 'none',
             stroke: 'var(--color-scene-sun)',
-            strokeWidth: 1.2,
+            strokeWidth: 1.25,
             opacity: op,
             ['--wave-length' as string]: `${len}px`,
             ['--wave-speed' as string]: `${speed}s`,
@@ -262,7 +298,7 @@ export function HouseboatScene({ className = '' }: { className?: string }) {
         />
       ))}
 
-      {/* The houseboat, with its broken reflection */}
+      {/* The fishing boat, with its broken reflection */}
       <g className="kl-boat-place">
         <motion.g
           initial={{ opacity: 0, x: -36 }}

@@ -16,8 +16,8 @@
     "ml": "ഒറ്റ ബോട്ടും ലഭ്യമല്ല"
   },
   "tagline": {
-    "en": "Proof of where houseboat waste went",
-    "ml": "ഹൗസ് ബോട്ട് മാലിന്യം എവിടെയെല്ലാം പോയി എന്നതിന്റെ തെളിവ്"
+    "en": "Proof of where fishing boat waste went",
+    "ml": "മത്സ്യബന്ധന ബോട്ട് മാലിന്യം എവിടെയെല്ലാം പോയി എന്നതിന്റെ തെളിവ്"
   },
   "pageMissing": {
     "en": "This page does not exist",
@@ -68,12 +68,12 @@
     "ml": "വിനോദസഞ്ചാരികളും ഇൻസ്പെക്ടർമാരും ബോട്ടിന്റെ രേഖ കാണുന്നു, ആർക്കും വായിക്കാൻ കഴിയുന്ന ഒരു സീൽ ഇതിലുണ്ട്."
   },
   "footerBuiltFor": {
-    "en": "Built for Kerala’s backwaters",
-    "ml": "കേരളത്തിലെ കായലുകൾക്കായി നിർമ്മിച്ചത്"
+    "en": "Built for India’s coast and fishing harbours",
+    "ml": "ഇന്ത്യയുടെ തീരപ്രദേശങ്ങൾക്കും മത്സ്യബന്ധന തുറമുഖങ്ങൾക്കുമായി നിർമ്മിച്ചത്"
   },
   "footerGoal": {
-    "en": "A clean Vembanad, one recorded handover at a time.",
-    "ml": "ശുദ്ധമായ വേമ്പനാട്, ഓരോ തവണയും രേഖപ്പെടുത്തിയ കൈമാറ്റം."
+    "en": "Cleaner harbours and coastal waters, one recorded handover at a time.",
+    "ml": "ഓരോ തവണയും രേഖപ്പെടുത്തിയ കൈമാറ്റത്തിലൂടെ കൂടുതൽ ശുദ്ധമായ തുറമുഖങ്ങളും തീരജലവും."
   },
   "footerSource": {
     "en": "Source on GitHub",
@@ -84,16 +84,16 @@
     "ml": "ഇതുപയോഗിച്ച് നിർമ്മിച്ചത്"
   },
   "creditsTitle": {
-    "en": "Built with and partners",
-    "ml": "നിർമ്മിച്ചത്, പങ്കാളികളുമായി ചേർന്ന്"
+    "en": "Powered by",
+    "ml": "പ്രവർത്തന പിന്തുണ"
   },
   "partnerLabel": {
-    "en": "HackaThoni partner",
-    "ml": "ഹാക്കത്തോണി പങ്കാളി"
+    "en": "Hackathon partner",
+    "ml": "ഹാക്കത്തോൺ പങ്കാളി"
   },
   "partnerSarvamNote": {
-    "en": "Runs the speech, translation and voice in Kayal Log",
-    "ml": "കായൽ ലോഗിൽ സംഭാഷണം, വിവർത്തനം, ശബ്ദം എന്നിവ പ്രവർത്തിപ്പിക്കുന്നു."
+    "en": "Runs speech, translation, Bulbul v4 Flash voice and model hosting in Kayal Log",
+    "ml": "കായൽ ലോഗിലെ സംഭാഷണം, വിവർത്തനം, ബുൾബുൾ v4 ഫ്ലാഷ് ശബ്ദം, മോഡൽ ഹോസ്റ്റിംഗ് എന്നിവ പ്രവർത്തിപ്പിക്കുന്നു."
   },
   "signinTitle": {
     "en": "Choose your door",

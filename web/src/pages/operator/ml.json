@@ -48,8 +48,8 @@
     "ml": "വീണ്ടും ശ്രമിക്കുക"
   },
   "demoNote": {
-    "en": "This is a demo sign-in for HackaThoni, not a real account.",
-    "ml": "ഇതൊരു ഹാക്കത്തോണി ഡെമോ സൈൻ-ഇൻ ആണ്, ഒരു യഥാർത്ഥ അക്കൗണ്ടല്ല."
+    "en": "This is a synthetic demo sign-in, not a real account.",
+    "ml": "ഇതൊരു സാമ്പിൾ ഡെമോ സൈൻ-ഇൻ ആണ്, യഥാർത്ഥ അക്കൗണ്ടല്ല."
   },
   "signOut": {
     "en": "Sign out",

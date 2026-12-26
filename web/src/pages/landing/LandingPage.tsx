@@ -45,7 +45,7 @@ function Hero({ ready, onSignin }: { ready: boolean; onSignin: (from: HTMLElemen
         className="mx-auto max-w-[76rem] px-5 pt-20 sm:px-6 lg:px-8 lg:pt-24"
       >
         <motion.p variants={heroItem} className="text-caption font-semibold text-gold">
-          Kayal Log · Alappuzha backwaters<span className="hidden sm:inline"> · Vembanad lake</span>
+          Kayal Log · Indian coast<span className="hidden sm:inline"> · Fishing harbours</span>
         </motion.p>
         <motion.div variants={heroItem}>
           <Bi

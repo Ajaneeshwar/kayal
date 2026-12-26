@@ -33,8 +33,8 @@ export const en = {
 
   introTitle: 'Say what you emptied, how much, and where or who took it',
   introAnyLanguage: 'Speak in Malayalam, Tamil, Hindi, Bengali or your own language.',
-  introExample: 'We emptied 800 litres from the toilet tank at Kumarakom STP.',
-  introExampleTruck: 'A septic truck, KL-04-AB-1234, took 300 litres.',
+  introExample: 'We emptied 800 litres from the holding tank at Harbour North STP.',
+  introExampleTruck: 'A septic truck, KL-07-AB-1234, took 300 litres.',
   forExample: 'For example',
   lastSewage: 'Tank last emptied',
   notYet: 'Not logged yet',

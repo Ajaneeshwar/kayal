@@ -10,7 +10,7 @@ export const en = {
   boatMatches: '{count} matching boats',
   showMore: 'Show {count} more',
   noBoatMatches: 'No boat matches',
-  tagline: 'Proof of where houseboat waste went',
+  tagline: 'Proof of where fishing boat waste went',
   pageMissing: 'This page does not exist',
   chooseDoorHelp: 'Go back to the start and choose a door.',
   goHome: 'Go to the start',
@@ -25,15 +25,15 @@ export const en = {
   showTitle: 'Show it',
   showBody: 'Tourists and inspectors see the boat’s record, with a seal anyone can read.',
 
-  footerBuiltFor: 'Built for Kerala’s backwaters',
-  footerGoal: 'A clean Vembanad, one recorded handover at a time.',
+  footerBuiltFor: 'Built for India’s coast and fishing harbours',
+  footerGoal: 'Cleaner harbours and coastal waters, one recorded handover at a time.',
   footerSource: 'Source on GitHub',
   footerBuiltWith: 'Built with',
 
-  // The credits row above the footer (landing/Partners.tsx). "Built with" is footerBuiltWith.
-  creditsTitle: 'Built with and partners',
-  partnerLabel: 'HackaThoni partner',
-  partnerSarvamNote: 'Runs the speech, translation and voice in Kayal Log',
+  // The credits row above the footer (landing/Partners.tsx).
+  creditsTitle: 'Powered by',
+  partnerLabel: 'Hackathon partner',
+  partnerSarvamNote: 'Runs speech, translation, Bulbul v4 Flash voice and model hosting in Kayal Log',
 
   signinTitle: 'Choose your door',
   signinSheetTitle: 'Sign in to Kayal Log',

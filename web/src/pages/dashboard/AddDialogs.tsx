@@ -35,7 +35,7 @@ export function AddBoatDialog({ onClose, onAdded }: { onClose: () => void; onAdd
     <Dialog title={d('addBoat')} subtitle="The boat starts as overdue until its first pump-out is logged." onClose={onClose}>
       <form onSubmit={submit} className="space-y-4">
         <Field label="Boat name">
-          <input className={inputClass} value={name} onChange={(e) => setName(e.target.value)} maxLength={80} required autoFocus placeholder="Kayal Rani" />
+          <input className={inputClass} value={name} onChange={(e) => setName(e.target.value)} maxLength={80} required autoFocus placeholder="Sagar Rani" />
         </Field>
         <Field label="Registration number">
           <input className={inputClass} value={registration} onChange={(e) => setRegistration(e.target.value)} maxLength={40} required placeholder="ALP-0101" />
@@ -115,7 +115,7 @@ export function AddPointDialog({ view, onClose, onAdded }: { view: MapView; onCl
     <Dialog title={d('addPoint')} subtitle="Click the map or drag the marker to where boats hand over waste." onClose={onClose}>
       <form onSubmit={submit} className="space-y-4">
         <Field label="Name">
-          <input className={inputClass} value={name} onChange={(e) => setName(e.target.value)} maxLength={80} required autoFocus placeholder="Punnamada jetty pump-out" />
+          <input className={inputClass} value={name} onChange={(e) => setName(e.target.value)} maxLength={80} required autoFocus placeholder="Breakwater jetty pump-out" />
         </Field>
         <fieldset>
           <legend className="mb-1.5 text-small font-semibold">Takes</legend>
@@ -261,7 +261,7 @@ export function AddReceiverDialog({ facilities, onClose, onAdded }: { facilities
     <Dialog title={d('addReceiver')} subtitle="A receiver confirms the handovers a boat logs with them." onClose={onClose}>
       <form onSubmit={submit} noValidate className="space-y-4">
         <Field label="Name">
-          <input className={inputClass} value={name} onChange={(e) => setName(e.target.value)} maxLength={80} required autoFocus placeholder="Kumarakom morning desk" />
+          <input className={inputClass} value={name} onChange={(e) => setName(e.target.value)} maxLength={80} required autoFocus placeholder="Harbour North morning desk" />
         </Field>
         <fieldset>
           <legend className="mb-1.5 text-small font-semibold">Type</legend>

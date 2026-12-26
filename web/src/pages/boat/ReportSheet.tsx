@@ -226,7 +226,7 @@ function Sheet({ onClose, boatId, boatName }: Omit<Props, 'open'>) {
                   maxLength={NOTE_MAX}
                   rows={3}
                   onChange={(e) => setNote(e.target.value)}
-                  placeholder="For example: grey water from the back of the boat near Punnamada jetty, around 5 pm"
+                  placeholder="For example: oily water near the harbour breakwater jetty, around 5 pm"
                   className="mt-1.5 block w-full resize-none rounded-control border border-field-border bg-kasavu px-3 py-2.5 text-ink placeholder:text-ink-muted/70"
                 />
               </label>

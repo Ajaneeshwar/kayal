@@ -233,12 +233,13 @@ export const Icon = {
   ),
 };
 
-/** The Kayal Log mark: a kettuvallam hull and roof. */
+/** The Kayal Log mark: a coastal fishing boat hull and wheelhouse. */
 export function BoatMark({ className = '' }: { className?: string }) {
   return (
     <svg viewBox="0 0 32 20" aria-hidden="true" className={className}>
-      <path d="M1 11.5c5 4.6 25 4.6 30 0l-2 5.2c-6.2 3.4-19.8 3.4-26 0z" fill="currentColor" />
-      <path d="M6.5 11c.8-6.4 18.2-6.4 19 0z" fill="currentColor" opacity=".55" />
+      <path d="M2 12h28c-2 4.5-6.2 6.5-14 6.5S4 16.5 2 12z" fill="currentColor" />
+      <path d="M9 12V5.5h9L20.5 12z" fill="currentColor" opacity=".6" />
+      <rect x="21.5" y="4" width="1.6" height="8" fill="currentColor" />
     </svg>
   );
 }

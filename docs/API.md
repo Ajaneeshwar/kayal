@@ -78,10 +78,10 @@ Levels rank `declared < location < receipt < confirmed`. Before confirmation, co
 
 Send `POST /api/log` with `boatId` and one of these inputs:
 
-- Typed: `{"boatId":"kayal-rani","text":"Septic truck KL-04-AB-1234 took 300 litres.","lat":9.5965,"lon":76.4292,"accuracy":15,"replyLanguage":"en-IN"}`.
+- Typed: `{"boatId":"sagar-rani","text":"Septic truck KL-07-AB-1234 took 300 litres.","lat":9.9380,"lon":76.2620,"accuracy":15,"replyLanguage":"en-IN"}`.
 - Recorded: replace `text` with `audioBase64` (standard base64, no data URI prefix) and `audioMime` (MediaRecorder MIME type such as `audio/webm;codecs=opus`, `audio/mp4`, or `audio/ogg;codecs=opus`). Also accepted are `audio/wav`, `audio/x-wav`, `audio/mpeg` and `audio/aac`. The default MIME is `audio/webm`. Audio has a 2,000-byte minimum and a 768 KiB maximum after decoding. Record 30 seconds or less. The byte budget allows for Safari MP4/AAC. An over-budget recording or a recording rejected by speech recognition with HTTP 400 or 413 returns 422 with `{error, stored:false, reply}` and an English retry reply. Text is capped at 600 trimmed characters.
 - The position fields are optional and at the top level. Send `lat` (−90 to 90) and `lon` (−180 to 180) together as numbers and optional non-negative `accuracy` in metres. `photoBase64` is optional or null and carries raw base64 JPEG bytes up to 3 MiB decoded. The current crew UI resizes photos to a maximum side of 1280 px before converting to JPEG.
-- Optional `replyLanguage` controls both written and spoken replies. Accepted values are `auto` (the default), `bn-IN`, `en-IN`, `gu-IN`, `hi-IN`, `kn-IN`, `ml-IN`, `mr-IN`, `od-IN`, `pa-IN`, `ta-IN`, and `te-IN`. Other values return 400. In `auto`, the reply follows `heard.language` when Bulbul v3 supports it and uses `en-IN` otherwise. Typed Latin-script English replies in English by default. For any English reply, `reply.local` equals `reply.english` and reply translation is skipped. Input transcription or translation still follows the input language.
+- Optional `replyLanguage` controls both written and spoken replies. Accepted values are `auto` (the default), `bn-IN`, `en-IN`, `gu-IN`, `hi-IN`, `kn-IN`, `ml-IN`, `mr-IN`, `od-IN`, `pa-IN`, `ta-IN`, and `te-IN`. Other values return 400. In `auto`, the reply follows `heard.language` when Bulbul v4 Flash supports it and uses `en-IN` otherwise. Typed Latin-script English replies in English by default. For any English reply, `reply.local` equals `reply.english` and reply translation is skipped. Input transcription or translation still follows the input language.
 
 A saved result is `{stored:true, kind, heard, entry, status, reply, correctionToken}`. Retain the private `correctionToken` locally to allow an edit of this specific entry. It is not available from state or boat detail. Example with the entry and status objects abbreviated:
 
@@ -90,15 +90,15 @@ A saved result is `{stored:true, kind, heard, entry, status, reply, correctionTo
   "stored": true,
   "kind": "sewage_pumpout",
   "heard": {
-    "original": "Septic truck KL-04-AB-1234 took 300 litres.",
+    "original": "Septic truck KL-07-AB-1234 took 300 litres.",
     "language": "en-IN",
-    "english": "Septic truck KL-04-AB-1234 took 300 litres."
+    "english": "Septic truck KL-07-AB-1234 took 300 litres."
   },
   "entry": {
     "id": "ee55e0fb-775e-4991-87a5-78b885fb1731",
     "quantity": "300 litres",
     "method": "suction_truck",
-    "vehicleNumber": "KL-04-AB-1234",
+    "vehicleNumber": "KL-07-AB-1234",
     "handedTo": null,
     "handoverCode": "K7MA2P",
     "confirmation": null,
@@ -109,8 +109,8 @@ A saved result is `{stored:true, kind, heard, entry, status, reply, correctionTo
   "correctionToken": "c19fe765-4638-44fa-ad84-5e114ac39e90",
   "reply": {
     "id": "f20ebf7c-f243-4c0e-badd-3c650648563e",
-    "english": "This handover is now in the logbook. Toilet tank emptied by suction truck KL-04-AB-1234.",
-    "local": "This handover is now in the logbook. Toilet tank emptied by suction truck KL-04-AB-1234.",
+    "english": "This handover is now in the logbook. Toilet tank emptied by suction truck KL-07-AB-1234.",
+    "local": "This handover is now in the logbook. Toilet tank emptied by suction truck KL-07-AB-1234.",
     "language": "en-IN"
   }
 }
@@ -129,11 +129,11 @@ With `replyLanguage` omitted and `heard.language` equal to `ta-IN`, a Tamil repl
 
 A question about waste returns 200 `{stored:false, kind:"question", heard, reply}` with open collection points and directions when location was supplied. Unrelated speech or text returns 422 `{error, stored:false, kind:"other", heard, reply}`. The reply asks the crew to describe what they emptied or handed over and where. Both use the same language selection as saved entries. Silence and other 422 errors may have only `error`. Extraction uses keyword classification if the model fails or returns an unknown kind. Other language-service failures or timeouts return 502 and save no entry or receipt.
 
-Play the reply with `POST /api/speak` and `{"replyId":"…"}`. Bulbul v3 generates MP3 in `reply.language` from `reply.local`. The response contains one base64 string for the full MP3, including all audio chunks. A real response starts `{"audioBase64":"//PAxAAAAANIAAAA…","mime":"audio/mpeg"}` (audio truncated). Assign the audio element a URL like `data:${mime};base64,${audioBase64}`. Reply IDs are kept in memory for up to ten minutes, with a 200-reply cache. Audio is generated on demand and cached with the reply.
+Play the reply with `POST /api/speak` and `{"replyId":"…"}`. Bulbul v4 Flash (`bulbul:v4-flash`) generates MP3 in `reply.language` from `reply.local` using confirmed v4 persona speaker IDs (and omits `speaker` for `od-IN` so the API default persona is used). The response contains one base64 string for the full MP3, including all audio chunks. A real response starts `{"audioBase64":"//PAxAAAAANIAAAA…","mime":"audio/mpeg"}` (audio truncated). Assign the audio element a URL like `data:${mime};base64,${audioBase64}`. Reply IDs are kept in memory for up to ten minutes, with a 200-reply cache. Audio is generated on demand and cached with the reply.
 
 ## Quantity correction (new)
 
-For 30 minutes after saving a log, the client can send `POST /api/log/${entry.id}/correction` with `{"boatId":"kayal-rani","quantity":"8000 litres","correctionToken":"…"}`. Use the token from the crew log response. Send a non-negative number or a string containing a decimal amount with optional comma grouping and optional unit, including Malayalam. The trimmed decimal amount and unit together can be up to 80 characters. Numeric inputs use decimal notation without grouping and have the same limit. `quantity` is returned as a string. The existing unit can be included in that string. Entries created before this feature and sample entries have no token.
+For 30 minutes after saving a log, the client can send `POST /api/log/${entry.id}/correction` with `{"boatId":"sagar-rani","quantity":"8000 litres","correctionToken":"…"}`. Use the token from the crew log response. Send a non-negative number or a string containing a decimal amount with optional comma grouping and optional unit, including Malayalam. The trimmed decimal amount and unit together can be up to 80 characters. Numeric inputs use decimal notation without grouping and have the same limit. `quantity` is returned as a string. The existing unit can be included in that string. Entries created before this feature and sample entries have no token.
 
 The response is `{entry, correction}`. The correction record is `{id, boatId, at, correctsEntryId, quantity, prevHash, hash}` and is appended to the existing hash chain. Resending the latest amount returns that correction again. A different amount appends another correction within the window. State and boat detail show one entry with the latest quantity and correction marker. `chain.count` includes the original and each correction.
 
@@ -149,7 +149,7 @@ Sandbox example, with the entry abbreviated:
   },
   "correction": {
     "id": "fbdcd596-e8b8-4f41-abb4-3347f5823978",
-    "boatId": "kayal-rani",
+    "boatId": "sagar-rani",
     "at": "2026-11-21T15:19:46.592Z",
     "correctsEntryId": "1269daa7-1cd2-4d05-9d3b-4bb0f8e043ba",
     "quantity": "8000 litres",
@@ -164,7 +164,7 @@ Sandbox example, with the entry abbreviated:
 For 30 minutes after saving a log, send `POST /api/log/:entryId/photo` with the private token from the log response. The photo uses raw base64 JPEG up to 3 MiB decoded.
 
 ```json
-{"boatId":"kayal-rani","correctionToken":"c19fe765-4638-44fa-ad84-5e114ac39e90","photoBase64":"/9j/…"}
+{"boatId":"sagar-rani","correctionToken":"c19fe765-4638-44fa-ad84-5e114ac39e90","photoBase64":"/9j/…"}
 ```
 
 Each successful upload appends a chain record and displays the latest photo in state and boat detail. Any qualifying photo can raise proof under the existing rules. Replacements preserve earned proof and operator decisions. A photo-reading failure saves neither the file nor a record. The reply uses the language of the original reply. Entries saved before the original reply language was recorded use automatic language selection from the transcript. Play the reply with `POST /api/speak` using its ID.
@@ -175,7 +175,7 @@ Example response with the entry abbreviated.
 {
   "entry": {
     "id": "e7d71e8c-c181-4836-be42-a82ded2e010a",
-    "boatId": "kayal-rani",
+    "boatId": "sagar-rani",
     "verification": {"level":"receipt","reason":"handover_slip"},
     "photo": {"file":"413137de-c01a-43b9-8bd3-51e2544a00ee.jpg","mime":"image/jpeg","isReceipt":true}
   },
@@ -190,18 +190,18 @@ Example response with the entry abbreviated.
 
 ## Operator confirmation
 
-Inspectors create operators with `POST /api/operators` and the `x-admin-pin` header. For example, send `{"name":"Kumarakom morning desk","type":"plant","facilityId":"kumarakom-stp","code":"desk-demo-96"}`. The name is plain text up to 80 characters. Plant operators require a registered `facilityId`. Suction trucks and mobile pump boats require a registration of up to 40 characters using letters, digits, spaces or hyphens. The code is a string of 1–64 printable ASCII characters without spaces or commas. The response contains the same public fields as `state.operators`.
+Inspectors create operators with `POST /api/operators` and the `x-admin-pin` header. For example, send `{"name":"Harbour North morning desk","type":"plant","facilityId":"harbour-north-stp","code":"desk-demo-96"}`. The name is plain text up to 80 characters. Plant operators require a registered `facilityId`. Suction trucks and mobile pump boats require a registration of up to 40 characters using letters, digits, spaces or hyphens. The code is a string of 1–64 printable ASCII characters without spaces or commas. The response contains the same public fields as `state.operators`.
 
 ```json
-{"operator":{"id":"o-931c102b","name":"Kumarakom morning desk","type":"plant","facilityId":"kumarakom-stp","vehicleNumber":null}}
+{"operator":{"id":"o-931c102b","name":"Harbour North morning desk","type":"plant","facilityId":"harbour-north-stp","vehicleNumber":null}}
 ```
 
 To sign in and list undecided handovers, request `GET /api/operators/:operatorId/pending` with `x-operator-code`. The pending list contains only eligible entries and is sorted by entry time, newest first.
 
 ```json
 {
-  "operator":{"id":"vembanad-septic","name":"Vembanad Septic Services","type":"suction_truck","facilityId":null,"vehicleNumber":"KL-04-AB-1234"},
-  "pending":[{"id":"ee55e0fb-775e-4991-87a5-78b885fb1731","boatId":"kayal-rani","handoverCode":"K7MA2P","confirmation":null,"disputed":false}]
+  "operator":{"id":"coastal-septic","name":"Coastal Septic Services","type":"suction_truck","facilityId":null,"vehicleNumber":"KL-07-AB-1234"},
+  "pending":[{"id":"ee55e0fb-775e-4991-87a5-78b885fb1731","boatId":"sagar-rani","handoverCode":"K7MA2P","confirmation":null,"disputed":false}]
 }
 ```
 
@@ -219,15 +219,15 @@ The first decision appends one record. An eligible repeat of the same decision r
     "id":"ee55e0fb-775e-4991-87a5-78b885fb1731",
     "verification":{"level":"confirmed","reason":"operator_confirmed"},
     "confirmation":{
-      "decision":"received","at":"2026-11-22T00:15:00.000Z","operatorId":"vembanad-septic",
-      "operatorName":"Vembanad Septic Services","operatorType":"suction_truck",
+      "decision":"received","at":"2026-11-22T00:15:00.000Z","operatorId":"coastal-septic",
+      "operatorName":"Coastal Septic Services","operatorType":"suction_truck",
       "quantity":"300 litres","note":"Received at the jetty"
     },
     "disputed":false
   },
   "confirmation":{
-    "id":"fbdcd596-e8b8-4f41-abb4-3347f5823978","boatId":"kayal-rani","at":"2026-11-22T00:15:00.000Z",
-    "confirmsEntryId":"ee55e0fb-775e-4991-87a5-78b885fb1731","operatorId":"vembanad-septic",
+    "id":"fbdcd596-e8b8-4f41-abb4-3347f5823978","boatId":"sagar-rani","at":"2026-11-22T00:15:00.000Z",
+    "confirmsEntryId":"ee55e0fb-775e-4991-87a5-78b885fb1731","operatorId":"coastal-septic",
     "decision":"received","quantity":"300 litres","note":"Received at the jetty","prevHash":"c9cfa330…","hash":"60fa1c47…"
   }
 }
@@ -241,7 +241,7 @@ A registered plant operator records an unload with `POST /api/operators/:operato
 {
   "unload":{
     "id":"ea6c4592-9812-4da6-b986-1f702853dbbb","type":"vehicle_unload","at":"2026-11-22T03:15:00.000Z",
-    "operatorId":"kumarakom-desk","facilityId":"kumarakom-stp","vehicleNumber":"KL-04-AB-1234",
+    "operatorId":"harbour-north-desk","facilityId":"harbour-north-stp","vehicleNumber":"KL-07-AB-1234",
     "quantity":"300 litres","prevHash":"c9cfa330…","hash":"60fa1c47…"
   }
 }
@@ -252,7 +252,7 @@ A registered plant operator records an unload with `POST /api/operators/:operato
 ```json
 {
   "custody":[{
-    "vehicleNumber":"KL-04-CD-5678","operatorName":"Kuttanad Septic Services",
+    "vehicleNumber":"KL-07-CD-5678","operatorName":"Breakwater Septic Services",
     "pickedUpLitres":950,"unloadedLitres":400,"gapLitres":550,
     "lastPickupAt":"2026-11-21T03:00:00.000Z","lastUnloadAt":"2026-11-21T22:00:00.000Z"
   }]
@@ -281,14 +281,14 @@ Example response with the entry and hash strings abbreviated.
 {
   "entry": {
     "id": "1269daa7-1cd2-4d05-9d3b-4bb0f8e043ba",
-    "boatId": "kayal-rani",
+    "boatId": "sagar-rani",
     "voided": true,
     "voidedAt": "2026-11-22T00:15:00.000Z",
     "voidReason": "Test entry"
   },
   "void": {
     "id": "fbdcd596-e8b8-4f41-abb4-3347f5823978",
-    "boatId": "kayal-rani",
+    "boatId": "sagar-rani",
     "at": "2026-11-22T00:15:00.000Z",
     "voidsEntryId": "1269daa7-1cd2-4d05-9d3b-4bb0f8e043ba",
     "reason": "Test entry",
@@ -304,7 +304,7 @@ Send `POST /api/reports` with the required `photoDataUri` and any of the optiona
 
 - `photoDataUri` is a complete standard-base64 image URL, such as `data:image/jpeg;base64,/9j/…`. JPEG, PNG, and WebP are accepted up to 3 MiB decoded. Resize and encode on the client as needed.
 - `note` is optional plain text up to 600 trimmed characters. Blank or omitted notes are stored as null.
-- `location` is optional and uses `{"lat":9.5223,"lon":76.3536,"accuracy":15}`. Latitude and longitude are required when an object is provided. Accuracy is optional.
+- `location` is optional and uses `{"lat":9.9510,"lon":76.2610,"accuracy":15}`. Latitude and longitude are required when an object is provided. Accuracy is optional.
 - `boatId` is optional. If supplied, it must identify a registered boat.
 
 A report has `id` (UUID), `at` (UTC ISO date), nullable `boatId`, `note`, and `location`, `photo:{file,mime}`, `description` (short English line from the vision model), `plausibleWasteInWater` (boolean model assessment), and `reviewedAt` (UTC ISO date or null). Load the photo from `/uploads/${report.photo.file}`. State returns all reports, newest appended first.
@@ -317,9 +317,9 @@ Sandbox response for a synthetic test image:
 {
   "report": {
     "id": "413137de-c01a-43b9-8bd3-51e2544a00ee",
-    "boatId": "kayal-rani",
+    "boatId": "sagar-rani",
     "note": "A tourist noticed possible waste near the jetty.",
-    "location": {"lat":9.5223,"lon":76.3536,"accuracy":15},
+    "location": {"lat":9.9510,"lon":76.2610,"accuracy":15},
     "at": "2026-11-21T15:23:18.537Z",
     "photo": {"file":"413137de-c01a-43b9-8bd3-51e2544a00ee.jpg","mime":"image/jpeg"},
     "description": "The image shows a solid blue-green gradient background.",
@@ -361,8 +361,8 @@ Stop the server before running `npm run reseed` on the machine that holds the da
 The following values are from the sandbox. Nested records in the state and boat examples are abbreviated. See Records for the full shapes.
 
 - Health returns `{"ok":true,"sarvamKey":true}`. `sarvamKey` indicates whether the service key is configured.
-- State returns `{"boats":[{"id":"kayal-rani","name":"Kayal Rani","registration":"SAMPLE-ALP-0101","status":{"state":"verified","overdueDays":90}}],"facilities":[{"id":"kumarakom-stp","name":"Kumarakom STP"}],"entries":[{"id":"c738d7c8-f5b8-4337-a6b0-17b0c9aeb666","boatId":"kayal-rani","kind":"solid_waste","quantity":"4 bags"}],"reports":[],"chain":{"ok":true,"count":4,"brokenAt":null},"overdueDays":90,"adminPinRequired":true}`. The feed is limited to 100 entries, newest appended first.
-- Boat detail returns `{"boat":{"id":"kayal-rani","name":"Kayal Rani","registration":"SAMPLE-ALP-0101","status":{"state":"verified","overdueDays":90}},"entries":[{"id":"c738d7c8-f5b8-4337-a6b0-17b0c9aeb666","boatId":"kayal-rani","kind":"solid_waste","quantity":"4 bags"}],"facilities":[{"id":"kumarakom-stp","name":"Kumarakom STP"}]}`. Entries for that boat are newest appended first, with no feed cap.
+- State returns `{"boats":[{"id":"sagar-rani","name":"Sagar Rani","registration":"SAMPLE-IND-0101","status":{"state":"verified","overdueDays":90}}],"facilities":[{"id":"harbour-north-stp","name":"Harbour North STP"}],"entries":[{"id":"c738d7c8-f5b8-4337-a6b0-17b0c9aeb666","boatId":"sagar-rani","kind":"solid_waste","quantity":"4 bags"}],"reports":[],"chain":{"ok":true,"count":4,"brokenAt":null},"overdueDays":90,"adminPinRequired":true}`. The feed is limited to 100 entries, newest appended first.
+- Boat detail returns `{"boat":{"id":"sagar-rani","name":"Sagar Rani","registration":"SAMPLE-IND-0101","status":{"state":"verified","overdueDays":90}},"entries":[{"id":"c738d7c8-f5b8-4337-a6b0-17b0c9aeb666","boatId":"sagar-rani","kind":"solid_waste","quantity":"4 bags"}],"facilities":[{"id":"harbour-north-stp","name":"Harbour North STP"}]}`. Entries for that boat are newest appended first, with no feed cap.
 - Adding a boat returned `{"boat":{"id":"b-e7cd7221","name":"Example Boat","registration":"SAMPLE-0105","status":{"state":"overdue","overdueDays":90,"lastSewage":null,"lastSolid":null}}}`.
 - Adding a facility returned `{"facility":{"id":"f-a97ed818","name":"Example Point","operator":null,"accepts":["oil"],"lat":9.5,"lon":76.4,"radiusM":400,"open":true,"note":null}}`.
 - Closing that facility returned `{"facility":{"id":"f-a97ed818","name":"Example Point","operator":null,"accepts":["oil"],"lat":9.5,"lon":76.4,"radiusM":400,"open":false,"note":null}}`.

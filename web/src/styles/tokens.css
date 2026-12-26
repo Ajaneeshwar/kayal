@@ -1,11 +1,11 @@
 /*
-  Kayal Log theme: blue hour on the Kerala backwaters. See "Look and feel" in PLAN.md.
+  Kayal Log theme: blue hour on the Indian coast.
 
   Use these tokens and nothing else. The names are older than the palette, so read them by job:
-  - teak-deep, teak, teak-raised: the dark chrome, now deep lagoon blue. Headers, the landing
+  - teak-deep, teak, teak-raised: the dark chrome, deep sea blue. Headers, the landing
     page, the crew screen, footers. Text on gold buttons.
-  - wood, wood-light: real teak, the kettuvallam hull. Accent only: the crew's chat bubble,
-    closed plants on the map, the boat in the landing scene.
+  - wood, wood-light: weathered boat timber. Accent only: the crew's chat bubble,
+    closed points on the map, the fishing boat in the landing scene.
   - surface, kasavu, line, ink: kasavu cream and white screens and cards, lagoon-navy text.
   - gold: coir and brass. Main buttons, highlights, the kasavu edge, focus.
   - gold-ink: accent text and selected states on light screens. Lagoon blue, not gold.
@@ -59,7 +59,7 @@
   --color-confirmed: oklch(0.47 0.15 300);
   --color-confirmed-soft: oklch(0.945 0.028 300);
 
-  /* Landing scene: blue hour on the backwaters */
+  /* Landing scene: blue hour on the coast */
   --color-scene-sky: oklch(0.27 0.05 233);
   --color-scene-sky-mid: oklch(0.46 0.075 250);
   --color-scene-sky-glow: oklch(0.8 0.105 70);

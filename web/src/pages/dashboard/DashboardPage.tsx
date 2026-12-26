@@ -133,7 +133,7 @@ function InspectorDashboard() {
   const [busy, setBusy] = useState<ReadonlySet<string>>(new Set());
   const [toast, setToast] = useState<Toast | null>(null);
   // The main map's latest view; the add-point dialog's small map starts from it.
-  const mapView = useRef<MapView>({ centre: [9.53, 76.38], zoom: 13 });
+  const mapView = useRef<MapView>({ centre: [9.946, 76.256], zoom: 13 });
   const onView = useCallback((v: MapView) => {
     mapView.current = v;
   }, []);

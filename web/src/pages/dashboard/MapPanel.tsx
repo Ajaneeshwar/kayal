@@ -4,7 +4,7 @@ import 'leaflet/dist/leaflet.css';
 import type { Boat, Entry, Facility } from './api.ts';
 import { KIND_LABELS, LEVEL_LABELS, LEVEL_TONE, WASTE_LABELS, ago, esc, shownLevel, whereText } from './format.ts';
 
-const ALAPPUZHA: L.LatLngTuple = [9.53, 76.38];
+const HARBOUR_CENTRE: L.LatLngTuple = [9.946, 76.256];
 const TILES = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 const ATTRIBUTION = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
 
@@ -76,7 +76,7 @@ export function MapPanel({ facilities, entries, boats, fresh, onView }: Props) {
 
   useEffect(() => {
     if (!node.current) return;
-    const m = L.map(node.current, { zoomControl: false, scrollWheelZoom: true }).setView(ALAPPUZHA, 11);
+    const m = L.map(node.current, { zoomControl: false, scrollWheelZoom: true }).setView(HARBOUR_CENTRE, 12);
     L.control.zoom({ position: 'bottomright' }).addTo(m);
     L.tileLayer(TILES, { maxZoom: 18, attribution: ATTRIBUTION }).addTo(m);
     layer.current = L.layerGroup().addTo(m);

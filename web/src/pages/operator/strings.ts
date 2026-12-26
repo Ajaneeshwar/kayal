@@ -19,7 +19,7 @@ export const en = {
   noOperators: 'No receivers are registered yet. Ask the inspector to add you.',
   loadFail: 'Could not reach Kayal Log. Check your connection and try again.',
   tryAgain: 'Try again',
-  demoNote: 'This is a demo sign-in for HackaThoni, not a real account.',
+  demoNote: 'This is a synthetic demo sign-in, not a real account.',
   signOut: 'Sign out',
   signedOut: 'Your code no longer works. Sign in again.',
 

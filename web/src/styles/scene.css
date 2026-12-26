@@ -96,7 +96,7 @@
   }
 }
 
-/* Where the landing houseboat sits: mid-frame on phones, right and larger from 1024 px. */
+/* Where the landing fishing boat sits: mid-frame on phones, right and larger from 1024 px. */
 .kl-boat-place {
   transform: translate(578px, 588px) scale(0.88);
 }

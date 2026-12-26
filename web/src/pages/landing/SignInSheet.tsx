@@ -183,7 +183,7 @@ export function SignInSheet({ door, onClose }: SignInSheetProps) {
           <div className="flex items-start justify-between gap-4 px-5 pb-4 pt-3 md:px-8 md:pb-5 md:pt-7">
             <div className="min-w-0">
               <Bi k="signinSheetTitle" as="h2" id={titleId} className="font-display text-title font-semibold text-ink" mlClassName="mt-1 text-gold-ink" />
-              <p className="mt-2 text-small text-ink-muted">Demo sign-ins for HackaThoni, not real accounts.</p>
+              <p className="mt-2 text-small text-ink-muted">Synthetic demo sign-ins for the hackathon, not real accounts.</p>
             </div>
             <button
               type="button"

@@ -1,7 +1,6 @@
 import { t, type StringKey } from '../../i18n/index.ts';
 import { BrandMark } from '../../components/AppShell.tsx';
 import { Bi } from '../../components/Bi.tsx';
-import { PartnerLogo } from './Partners.tsx';
 
 const SOURCE_URL = 'https://github.com/Ajaneeshwar/kayal';
 
@@ -57,11 +56,7 @@ export function LandingFooter() {
           </nav>
         </div>
         <div className="mt-8 flex flex-wrap items-center justify-between gap-x-6 gap-y-1 border-t border-ink-inverse/10 pt-4 text-caption">
-          <p>HackaThoni, Alappuzha, 2026</p>
-          <p className="inline-flex items-center gap-2">
-            <Bi k="footerBuiltWith" layout="inline" />
-            <PartnerLogo name="devin" className="h-11 py-[0.9375rem] text-ink-inverse opacity-80" />
-          </p>
+          <p>Sarvam Year-End Hackathon, 2026</p>
         </div>
       </div>
     </footer>

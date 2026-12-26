@@ -438,7 +438,7 @@ function Crew({ boatId }: { boatId: string }) {
                 rows={2}
                 maxLength={600}
                 enterKeyHint="send"
-                placeholder="We emptied 800 litres from the toilet tank at Kumarakom STP"
+                placeholder="We emptied 800 litres from the holding tank at Harbour North STP"
                 className="surface-light w-full resize-none rounded-control border border-field-border bg-kasavu px-3.5 py-3 text-ink placeholder:text-ink-muted/70 focus:outline-3 focus:outline-focus"
               />
               <div className="flex items-center gap-2">

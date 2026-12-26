@@ -100,12 +100,12 @@
     "ml": "മലയാളം, തമിഴ്, ഹിന്ദി, ബംഗാളി അല്ലെങ്കിൽ നിങ്ങളുടെ സ്വന്തം ഭാഷയിൽ സംസാരിക്കുക."
   },
   "introExample": {
-    "en": "We emptied 800 litres from the toilet tank at Kumarakom STP.",
-    "ml": "ഞങ്ങൾ കുമരകം എസ്.ടി.പിയിലെ ടോയ്‌ലറ്റ് ടാങ്കിൽ നിന്ന് 800 ലിറ്റർ മലിനജലം ഒഴുക്കിക്കളഞ്ഞു."
+    "en": "We emptied 800 litres from the holding tank at Harbour North STP.",
+    "ml": "ഞങ്ങൾ ഹാർബർ നോർത്ത് എസ്.ടി.പിയിലെ ഹോൾഡിംഗ് ടാങ്കിൽ നിന്ന് 800 ലിറ്റർ മലിനജലം ഒഴുക്കിക്കളഞ്ഞു."
   },
   "introExampleTruck": {
-    "en": "A septic truck, KL-04-AB-1234, took 300 litres.",
-    "ml": "ഒരു സെപ്റ്റിക് ട്രക്ക്, KL-04-AB-1234, 300 ലിറ്റർ കൊണ്ടുപോയി."
+    "en": "A septic truck, KL-07-AB-1234, took 300 litres.",
+    "ml": "ഒരു സെപ്റ്റിക് ട്രക്ക്, KL-07-AB-1234, 300 ലിറ്റർ കൊണ്ടുപോയി."
   },
   "forExample": {
     "en": "For example",

@@ -429,7 +429,7 @@ function Missing({ id, boats }: { id: string; boats: BoatRecord[] }) {
   const lang = useLang();
   return (
     <Card className="mx-auto w-full max-w-xl px-5 py-8 text-center sm:px-9">
-      <Seal state="unknown" ring="Kayal Log · No record found · Alappuzha · " className="mx-auto size-28" />
+      <Seal state="unknown" ring="Kayal Log · No record found · Indian coast · " className="mx-auto size-28" />
       <h1 className="mt-4 font-display text-title font-semibold text-ink">
         <Bi text={bt('notFound')} />
       </h1>
