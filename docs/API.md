@@ -78,7 +78,7 @@ Levels rank `declared < location < receipt < confirmed`. Before confirmation, co
 
 Send `POST /api/log` with `boatId` and one of these inputs:
 
-- Typed: `{"boatId":"sagar-rani","text":"Septic truck KL-07-AB-1234 took 300 litres.","lat":9.9380,"lon":76.2620,"accuracy":15,"replyLanguage":"en-IN"}`.
+- Typed: `{"boatId":"sagar-rani","text":"Septic truck TN-07-AB-1234 took 300 litres.","lat":9.9380,"lon":76.2620,"accuracy":15,"replyLanguage":"en-IN"}`.
 - Recorded: replace `text` with `audioBase64` (standard base64, no data URI prefix) and `audioMime` (MediaRecorder MIME type such as `audio/webm;codecs=opus`, `audio/mp4`, or `audio/ogg;codecs=opus`). Also accepted are `audio/wav`, `audio/x-wav`, `audio/mpeg` and `audio/aac`. The default MIME is `audio/webm`. Audio has a 2,000-byte minimum and a 768 KiB maximum after decoding. Record 30 seconds or less. The byte budget allows for Safari MP4/AAC. An over-budget recording or a recording rejected by speech recognition with HTTP 400 or 413 returns 422 with `{error, stored:false, reply}` and an English retry reply. Text is capped at 600 trimmed characters.
 - The position fields are optional and at the top level. Send `lat` (−90 to 90) and `lon` (−180 to 180) together as numbers and optional non-negative `accuracy` in metres. `photoBase64` is optional or null and carries raw base64 JPEG bytes up to 3 MiB decoded. The current crew UI resizes photos to a maximum side of 1280 px before converting to JPEG.
 - Optional `replyLanguage` controls both written and spoken replies. Accepted values are `auto` (the default), `bn-IN`, `en-IN`, `gu-IN`, `hi-IN`, `kn-IN`, `ml-IN`, `mr-IN`, `od-IN`, `pa-IN`, `ta-IN`, and `te-IN`. Other values return 400. In `auto`, the reply follows `heard.language` when Bulbul v4 Flash supports it and uses `en-IN` otherwise. Typed Latin-script English replies in English by default. For any English reply, `reply.local` equals `reply.english` and reply translation is skipped. Input transcription or translation still follows the input language.
@@ -90,15 +90,15 @@ A saved result is `{stored:true, kind, heard, entry, status, reply, correctionTo
   "stored": true,
   "kind": "sewage_pumpout",
   "heard": {
-    "original": "Septic truck KL-07-AB-1234 took 300 litres.",
+    "original": "Septic truck TN-07-AB-1234 took 300 litres.",
     "language": "en-IN",
-    "english": "Septic truck KL-07-AB-1234 took 300 litres."
+    "english": "Septic truck TN-07-AB-1234 took 300 litres."
   },
   "entry": {
     "id": "ee55e0fb-775e-4991-87a5-78b885fb1731",
     "quantity": "300 litres",
     "method": "suction_truck",
-    "vehicleNumber": "KL-07-AB-1234",
+    "vehicleNumber": "TN-07-AB-1234",
     "handedTo": null,
     "handoverCode": "K7MA2P",
     "confirmation": null,
@@ -109,8 +109,8 @@ A saved result is `{stored:true, kind, heard, entry, status, reply, correctionTo
   "correctionToken": "c19fe765-4638-44fa-ad84-5e114ac39e90",
   "reply": {
     "id": "f20ebf7c-f243-4c0e-badd-3c650648563e",
-    "english": "This handover is now in the logbook. Toilet tank emptied by suction truck KL-07-AB-1234.",
-    "local": "This handover is now in the logbook. Toilet tank emptied by suction truck KL-07-AB-1234.",
+    "english": "This handover is now in the logbook. Toilet tank emptied by suction truck TN-07-AB-1234.",
+    "local": "This handover is now in the logbook. Toilet tank emptied by suction truck TN-07-AB-1234.",
     "language": "en-IN"
   }
 }
@@ -200,7 +200,7 @@ To sign in and list undecided handovers, request `GET /api/operators/:operatorId
 
 ```json
 {
-  "operator":{"id":"coastal-septic","name":"Coastal Septic Services","type":"suction_truck","facilityId":null,"vehicleNumber":"KL-07-AB-1234"},
+  "operator":{"id":"coastal-septic","name":"Coastal Septic Services","type":"suction_truck","facilityId":null,"vehicleNumber":"TN-07-AB-1234"},
   "pending":[{"id":"ee55e0fb-775e-4991-87a5-78b885fb1731","boatId":"sagar-rani","handoverCode":"K7MA2P","confirmation":null,"disputed":false}]
 }
 ```
@@ -235,13 +235,13 @@ The first decision appends one record. An eligible repeat of the same decision r
 
 ## Vehicle custody
 
-A registered plant operator records an unload with `POST /api/operators/:operatorId/unload` and `x-operator-code`. Send `{"vehicleNumber":"kl 04 ab 1234","quantity":"300 litres"}`. The vehicle must belong to a registered suction truck or mobile pump operator. Quantity uses the same format as a correction. Each successful request appends one unload. The response below abbreviates the hash values.
+A registered plant operator records an unload with `POST /api/operators/:operatorId/unload` and `x-operator-code`. Send `{"vehicleNumber":"tn 07 ab 1234","quantity":"300 litres"}`. The vehicle must belong to a registered suction truck or mobile pump operator. Quantity uses the same format as a correction. Each successful request appends one unload. The response below abbreviates the hash values.
 
 ```json
 {
   "unload":{
     "id":"ea6c4592-9812-4da6-b986-1f702853dbbb","type":"vehicle_unload","at":"2026-11-22T03:15:00.000Z",
-    "operatorId":"harbour-north-desk","facilityId":"harbour-north-stp","vehicleNumber":"KL-07-AB-1234",
+    "operatorId":"harbour-north-desk","facilityId":"harbour-north-stp","vehicleNumber":"TN-07-AB-1234",
     "quantity":"300 litres","prevHash":"c9cfa330…","hash":"60fa1c47…"
   }
 }
@@ -252,7 +252,7 @@ A registered plant operator records an unload with `POST /api/operators/:operato
 ```json
 {
   "custody":[{
-    "vehicleNumber":"KL-07-CD-5678","operatorName":"Breakwater Septic Services",
+    "vehicleNumber":"MH-07-CD-5678","operatorName":"Breakwater Septic Services",
     "pickedUpLitres":950,"unloadedLitres":400,"gapLitres":550,
     "lastPickupAt":"2026-11-21T03:00:00.000Z","lastUnloadAt":"2026-11-21T22:00:00.000Z"
   }]

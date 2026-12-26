@@ -38,7 +38,7 @@ export function AddBoatDialog({ onClose, onAdded }: { onClose: () => void; onAdd
           <input className={inputClass} value={name} onChange={(e) => setName(e.target.value)} maxLength={80} required autoFocus placeholder="Sagar Rani" />
         </Field>
         <Field label="Registration number">
-          <input className={inputClass} value={registration} onChange={(e) => setRegistration(e.target.value)} maxLength={40} required placeholder="ALP-0101" />
+          <input className={inputClass} value={registration} onChange={(e) => setRegistration(e.target.value)} maxLength={40} required placeholder="SAMPLE-IND-0113" />
         </Field>
         <FormError message={error} />
         <div className="flex justify-end gap-3 pt-2">
@@ -199,7 +199,7 @@ export function AddReceiverDialog({ facilities, onClose, onAdded }: { facilities
     const trimmedCode = code.trim();
     if (!name.trim()) return setError('Enter the receiver’s name.');
     if (type === 'plant' && !facilityId) return setError('Choose the collection point this desk works at.');
-    if (needsVehicle && !VEHICLE_RULE.test(vehicle.trim())) return setError('Enter the vehicle number with letters, digits, spaces or hyphens, as in KL-04-AB-1234.');
+    if (needsVehicle && !VEHICLE_RULE.test(vehicle.trim())) return setError('Enter the vehicle number with letters, digits, spaces or hyphens, as in TN-07-AB-1234.');
     if (!CODE_RULE.test(trimmedCode)) return setError('Use a sign-in code of 4 to 8 letters or digits, or press Generate.');
     setBusy(true);
     setError(null);
@@ -306,7 +306,7 @@ export function AddReceiverDialog({ facilities, onClose, onAdded }: { facilities
         )}
         {needsVehicle && (
           <Field label="Vehicle number">
-            <input className={`${inputClass} uppercase tabular-nums placeholder:normal-case`} value={vehicle} onChange={(e) => setVehicle(e.target.value)} maxLength={40} required placeholder="KL-04-AB-1234" />
+            <input className={`${inputClass} uppercase tabular-nums placeholder:normal-case`} value={vehicle} onChange={(e) => setVehicle(e.target.value)} maxLength={40} required placeholder="TN-07-AB-1234" />
           </Field>
         )}
         <Field label="Sign-in code" hint="4 to 8 letters or digits. The receiver types it to sign in.">

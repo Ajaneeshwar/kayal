@@ -12,7 +12,7 @@ Start the app locally with the instructions in [Run it](#run-it). All boats, har
 
 - Crew: choose **Sagar Rani** (`SAMPLE-IND-0101`) on the landing page, or open `/crew?boat=sagar-rani`.
 - Inspector: sign in with whatever `ADMIN_PIN` is set to in your environment.
-- Receiver: open `/operator` and pick a demo receiver. The codes follow the picker order: `1111` for a plant (**Harbour North STP desk**), `2222` for a suction truck (**Coastal Septic Services**, `KL-07-AB-1234`), `3333` for a pump boat and `4444` for a waste collector. These are synthetic demo codes from `lib/seed.mjs`.
+- Receiver: open `/operator` and pick a demo receiver. The codes follow the picker order: `1111` for a plant (**Harbour North STP desk**), `2222` for a suction truck (**Coastal Septic Services**, `TN-07-AB-1234`), `3333` for a pump boat and `4444` for a waste collector. These are synthetic demo codes from `lib/seed.mjs`.
 - Guest: open `/boat/sagar-rani`. No sign-in is needed.
 
 ## The problem
@@ -63,7 +63,7 @@ On the dashboard, an inspector can:
 
 ## Demo in three steps
 
-1. On Crew, pick **Sagar Rani** and log a holding-tank handover to the demo suction truck. For example: “A septic truck, KL-07-AB-1234, took 300 litres.” Keep the six-character handover code shown after saving.
+1. On Crew, pick **Sagar Rani** and log a holding-tank handover to the demo suction truck. For example: “A septic truck, TN-07-AB-1234, took 300 litres.” Keep the six-character handover code shown after saving.
 2. At `/operator`, choose **Coastal Septic Services** and sign in with demo code `2222`. Type the handover code or scan the crew's QR code, check the quantity and choose **Confirm received**. The matching receiver can confirm within 72 hours of the entry.
 3. Open `/boat/sagar-rani` and the inspector dashboard. The entry now has Confirmed proof; the recent handover qualifies for the green Verified seal. Both pages refresh after the confirmation. Sagar Rani may already have a green seal from another sewage entry, so check the entry's proof badge as well.
 
