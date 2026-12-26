@@ -8,7 +8,7 @@ import { d } from './i18n.ts';
 import { bt } from '../boat/data.ts';
 
 /** The notes stay English on the dashboard, as before. */
-const note = (en: string) => ({ en, ml: '' });
+const note = (en: string) => ({ en, ml: '', ta: '', hi: '' });
 
 export function QrDialog({ boat, publicUrl, onClose }: { boat: Boat; publicUrl?: string | null; onClose: () => void }) {
   const origin = publicOrigin(publicUrl);

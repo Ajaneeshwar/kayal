@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { Bi } from '../../components/Bi.tsx';
 import { ShowMore, usePaged } from '../../components/ShowMore.tsx';
-import { usePick } from '../../i18n/language.ts';
+import { fillText, usePick } from '../../i18n/language.ts';
 import { methodOf } from '../../components/MethodIcon.tsx';
 import { bt, fetchBoat, formatDate, formatTime, KIND, METHOD, namedReceiver, shownLevel, type Entry } from '../boat/data.ts';
 import { LevelChip, ReceiverAnswer } from '../boat/Timeline.tsx';
@@ -66,7 +66,7 @@ export function PastEntries({ boatId, revision, onClose }: { boatId: string; rev
               {entry.vehicleNumber && <p className="mt-1 break-words text-small"><Bi text={bt('vehicle')} layout="inline" />: {entry.vehicleNumber}</p>}
               {receiver && <p className="mt-1 break-words text-small"><Bi text={bt('receivedBy')} layout="inline" />: {receiver}</p>}
               {entry.voided ? (
-                <Bi text={entry.voidReason ? { en: bt('withdrawnBy').en.replace('{reason}', entry.voidReason), ml: bt('withdrawnBy').ml.replace('{reason}', entry.voidReason) } : bt('withdrawnNoReason')} className="mt-2 block text-small font-semibold [overflow-wrap:anywhere]" />
+                <Bi text={entry.voidReason ? fillText(bt('withdrawnBy'), { reason: entry.voidReason }) : bt('withdrawnNoReason')} className="mt-2 block text-small font-semibold [overflow-wrap:anywhere]" />
               ) : (
                 <>
                   <div className="mt-2"><LevelChip level={shownLevel(entry)} /></div>

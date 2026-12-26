@@ -1,0 +1,358 @@
+{
+  "boatSearch": {
+    "en": "Search boats by name or registration",
+    "ta": "பெயர் அல்லது பதிவு எண்ணைக் கொண்டு படகுகளைத் தேடுங்கள்"
+  },
+  "stateFilter": {
+    "en": "Boat state",
+    "ta": "படகு நிலை"
+  },
+  "filterAll": {
+    "en": "All",
+    "ta": "அனைத்தும்"
+  },
+  "exportCsv": {
+    "en": "Export CSV",
+    "ta": "CSV ஏற்றுமதி"
+  },
+  "csvName": {
+    "en": "Name",
+    "ta": "பெயர்"
+  },
+  "csvRegistration": {
+    "en": "Registration",
+    "ta": "பதிவு எண்"
+  },
+  "csvState": {
+    "en": "State",
+    "ta": "நிலை"
+  },
+  "csvDays": {
+    "en": "Days since counted sewage pump-out",
+    "ta": "கணக்கிடப்பட்ட கழிவுநீர் அகற்றலிலிருந்து நாட்கள்"
+  },
+  "csvSewageDate": {
+    "en": "Counted sewage pump-out date",
+    "ta": "கணக்கிடப்பட்ட கழிவுநீர் அகற்றல் தேதி"
+  },
+  "csvSewageProof": {
+    "en": "Counted sewage pump-out proof",
+    "ta": "கணக்கிடப்பட்ட கழிவுநீர் அகற்றல் ஆதாரம்"
+  },
+  "csvSewagePlace": {
+    "en": "Counted sewage pump-out place",
+    "ta": "கணக்கிடப்பட்ட கழிவுநீர் அகற்றல் இடம்"
+  },
+  "countedPumpOut": {
+    "en": "Counted sewage pump-out",
+    "ta": "கணக்கிடப்பட்ட கழிவுநீர் அகற்றல்"
+  },
+  "csvSolidDate": {
+    "en": "Last solid date",
+    "ta": "கடைசி திடக்கழிவு தேதி"
+  },
+  "csvSolidProof": {
+    "en": "Solid proof",
+    "ta": "திடக்கழிவு ஆதாரம்"
+  },
+  "csvSolidPlace": {
+    "en": "Solid place",
+    "ta": "திடக்கழிவு இடம்"
+  },
+  "title": {
+    "en": "Inspector dashboard",
+    "ta": "ஆய்வாளர் டாஷ்போர்டு"
+  },
+  "statVerified": {
+    "en": "Boats verified",
+    "ta": "சரிபார்க்கப்பட்ட படகுகள்"
+  },
+  "statDeclared": {
+    "en": "Declared only",
+    "ta": "அறிவிப்பு மட்டும்"
+  },
+  "statOverdue": {
+    "en": "Boats overdue",
+    "ta": "காலாவதியான படகுகள்"
+  },
+  "statToday": {
+    "en": "Entries today",
+    "ta": "இன்றைய பதிவுகள்"
+  },
+  "statWeek": {
+    "en": "Entries this week",
+    "ta": "இந்த வாரப் பதிவுகள்"
+  },
+  "unlinkedReport": {
+    "en": "Unlinked report",
+    "ta": "இணைக்கப்படாத புகார்"
+  },
+  "statReports": {
+    "en": "Open reports",
+    "ta": "நிலுவைப் புகார்கள்"
+  },
+  "statConfirmed": {
+    "en": "Handovers confirmed",
+    "ta": "உறுதிப்படுத்தப்பட்ட ஒப்படைப்புகள்"
+  },
+  "mapTitle": {
+    "en": "Collection points and recent entries",
+    "ta": "சேகரிப்பு மையங்களும் சமீபத்திய பதிவுகளும்"
+  },
+  "boatsTitle": {
+    "en": "Boats, longest wait first",
+    "ta": "அதிக நாள் காத்திருக்கும் படகுகள் முதலில்"
+  },
+  "feedTitle": {
+    "en": "Live log",
+    "ta": "நேரலைப் பதிவு"
+  },
+  "pointsTitle": {
+    "en": "Collection points",
+    "ta": "சேகரிப்பு மையங்கள்"
+  },
+  "reportsTitle": {
+    "en": "Tourist reports",
+    "ta": "பயணிப் புகார்கள்"
+  },
+  "addBoat": {
+    "en": "Add boat",
+    "ta": "படகு சேர்"
+  },
+  "addPoint": {
+    "en": "Add collection point",
+    "ta": "சேகரிப்பு மையம் சேர்"
+  },
+  "qrCodes": {
+    "en": "QR codes",
+    "ta": "QR குறியீடுகள்"
+  },
+  "open": {
+    "en": "Open now",
+    "ta": "இப்போது திறந்துள்ளது"
+  },
+  "closed": {
+    "en": "Closed now",
+    "ta": "இப்போது மூடப்பட்டுள்ளது"
+  },
+  "chainOk": {
+    "en": "Chain intact",
+    "ta": "சங்கிலி பாதுகாப்பானது"
+  },
+  "chainBroken": {
+    "en": "Chain broken",
+    "ta": "சங்கிலி உடைந்துள்ளது"
+  },
+  "crewLink": {
+    "en": "Crew link",
+    "ta": "பணியாளர் இணைப்பு"
+  },
+  "publicRecord": {
+    "en": "Public record",
+    "ta": "பொதுப் பதிவு"
+  },
+  "signOut": {
+    "en": "Sign out",
+    "ta": "வெளியேறு"
+  },
+  "methodTruck": {
+    "en": "Suction truck",
+    "ta": "உறிஞ்சு லாரி"
+  },
+  "methodPump": {
+    "en": "Mobile pump",
+    "ta": "நடமாடும் பம்ப்"
+  },
+  "methodCollector": {
+    "en": "Waste collector",
+    "ta": "கழிவு சேகரிப்பாளர்"
+  },
+  "methodBin": {
+    "en": "Waste bin",
+    "ta": "கழிவுத் தொட்டி"
+  },
+  "receivedBy": {
+    "en": "Received by",
+    "ta": "பெற்றவர்"
+  },
+  "feedReceived": {
+    "en": "{name} received {quantity}",
+    "ta": "{name} {quantity} பெற்றார்"
+  },
+  "feedReceivedNoQty": {
+    "en": "{name} confirmed receiving it",
+    "ta": "பெற்றதாக {name} உறுதிப்படுத்தினார்"
+  },
+  "feedNotReceived": {
+    "en": "{name} says it did not arrive",
+    "ta": "அது வரவில்லை என்று {name} கூறினார்"
+  },
+  "custodyTitle": {
+    "en": "Trucks: picked up vs delivered",
+    "ta": "லாரிகள்: எடுத்தது vs ஒப்படைத்தது"
+  },
+  "custodyVehicle": {
+    "en": "Vehicle",
+    "ta": "வாகனம்"
+  },
+  "custodyPicked": {
+    "en": "Picked up",
+    "ta": "எடுத்தது"
+  },
+  "custodyDelivered": {
+    "en": "Delivered",
+    "ta": "ஒப்படைத்தது"
+  },
+  "custodyGap": {
+    "en": "Gap",
+    "ta": "வித்தியாசம்"
+  },
+  "custodyNoGap": {
+    "en": "None",
+    "ta": "இல்லை"
+  },
+  "custodyGapLine": {
+    "en": "{litres} litres picked up from boats are not accounted for at a plant.",
+    "ta": "படகுகளிலிருந்து எடுக்கப்பட்ட {litres} லிட்டர் எந்த நிலையத்திலும் பதிவாகவில்லை."
+  },
+  "custodyEmpty": {
+    "en": "No trucks or pump boats are registered yet.",
+    "ta": "இதுவரை லாரிகள் அல்லது பம்ப் படகுகள் பதிவு செய்யப்படவில்லை."
+  },
+  "withdraw": {
+    "en": "Withdraw entry",
+    "ta": "பதிவைத் திரும்பப் பெறு"
+  },
+  "withdrawTitle": {
+    "en": "Withdraw this entry from {boat}?",
+    "ta": "{boat} படகின் இந்தப் பதிவைத் திரும்பப் பெறவா?"
+  },
+  "withdrawBody": {
+    "en": "The entry stays in the record, struck through, with your reason beside it. It stops counting toward the boat’s status. You cannot undo this.",
+    "ta": "உங்கள் காரணத்துடன் இந்தப் பதிவு அடித்துப் பதிவேட்டில் இருக்கும். படகின் நிலையில் இது இனி கணக்கிடப்படாது. இதை மாற்ற முடியாது."
+  },
+  "withdrawReason": {
+    "en": "Reason",
+    "ta": "காரணம்"
+  },
+  "withdrawReasonHint": {
+    "en": "Shown on the boat’s public record. Up to 200 characters.",
+    "ta": "படகின் பொதுப் பதிவில் காட்டப்படும். அதிகபட்சம் 200 எழுத்துகள்."
+  },
+  "withdrawSuggestion": {
+    "en": "Test entry",
+    "ta": "சோதனைப் பதிவு"
+  },
+  "withdrawn": {
+    "en": "Withdrawn",
+    "ta": "திரும்பப் பெறப்பட்டது"
+  },
+  "withdrawnToast": {
+    "en": "Entry withdrawn",
+    "ta": "பதிவு திரும்பப் பெறப்பட்டது"
+  },
+  "withdrawnToastBody": {
+    "en": "It no longer counts toward {boat}’s status.",
+    "ta": "இது இனி {boat} படகின் நிலையில் கணக்கிடப்படாது."
+  },
+  "cancel": {
+    "en": "Cancel",
+    "ta": "ரத்து"
+  },
+  "callOwner": {
+    "en": "Call owner",
+    "ta": "உரிமையாளரை அழை"
+  },
+  "callTitle": {
+    "en": "Call the owner of {boat}?",
+    "ta": "{boat} உரிமையாளரை அழைக்கவா?"
+  },
+  "callBody": {
+    "en": "Sagar Log phones the owner and plays a recorded pump-out reminder. The phone rings as soon as you start the call.",
+    "ta": "சாகர் லாக் உரிமையாளரை அழைத்து பதிவு செய்யப்பட்ட நினைவூட்டலை இயக்கும். அழைப்பைத் தொடங்கியதும் தொலைபேசி ஒலிக்கும்."
+  },
+  "callMessage": {
+    "en": "What the call says",
+    "ta": "அழைப்புச் செய்தி"
+  },
+  "callMessageNote": {
+    "en": "The owner’s name is added at the start. A Malayalam call says the same in Malayalam.",
+    "ta": "தொடக்கத்தில் உரிமையாளரின் பெயர் சேர்க்கப்படும். மலையாள அழைப்பில் இதே செய்தி மலையாளத்தில் ஒலிக்கும்."
+  },
+  "callLanguage": {
+    "en": "Language of the call",
+    "ta": "அழைப்பு மொழி"
+  },
+  "callMalayalam": {
+    "en": "Malayalam",
+    "ta": "மலையாளம்"
+  },
+  "callEnglish": {
+    "en": "English",
+    "ta": "ஆங்கிலம்"
+  },
+  "callStart": {
+    "en": "Start the call",
+    "ta": "அழைப்பைத் தொடங்கு"
+  },
+  "callCalling": {
+    "en": "Calling {number}",
+    "ta": "{number} எண்ணை அழைக்கிறது"
+  },
+  "callCallingBody": {
+    "en": "The phone service accepted the call. The owner’s phone should ring within a minute.",
+    "ta": "தொலைபேசிச் சேவை அழைப்பை ஏற்றது. ஒரு நிமிடத்திற்குள் உரிமையாளரின் தொலைபேசி ஒலிக்கும்."
+  },
+  "callDone": {
+    "en": "Done",
+    "ta": "முடிந்தது"
+  },
+  "callAgo": {
+    "en": "Called {ago}",
+    "ta": "{ago} அழைக்கப்பட்டது"
+  },
+  "callWait": {
+    "en": "A call was placed a moment ago. Try again in {seconds} seconds.",
+    "ta": "சற்று முன்புதான் அழைப்பு விடப்பட்டது. {seconds} வினாடிகளில் மீண்டும் முயற்சிக்கவும்."
+  },
+  "callNotSetUp": {
+    "en": "Calling is not set up on this server.",
+    "ta": "இந்தச் சேவையகத்தில் அழைப்பு வசதி அமைக்கப்படவில்லை."
+  },
+  "callFailed": {
+    "en": "The phone service did not take the call. Try again in a minute.",
+    "ta": "தொலைபேசிச் சேவை அழைப்பை ஏற்கவில்லை. ஒரு நிமிடம் கழித்து முயற்சிக்கவும்."
+  },
+  "addReceiver": {
+    "en": "Add receiver",
+    "ta": "பெறுநரைச் சேர்"
+  },
+  "receiversTitle": {
+    "en": "Receivers",
+    "ta": "பெறுநர்கள்"
+  },
+  "receiversMeta": {
+    "en": "Who can confirm a handover",
+    "ta": "ஒப்படைப்பை உறுதிப்படுத்தக் கூடியவர்கள்"
+  },
+  "receiversEmpty": {
+    "en": "No receivers yet. Add a plant desk, truck or collector so they can confirm handovers.",
+    "ta": "இன்னும் பெறுநர்கள் இல்லை. ஒப்படைப்புகளை உறுதிப்படுத்த நிலையம், லாரி அல்லது சேகரிப்பாளரைச் சேர்க்கவும்."
+  },
+  "receiverPlant": {
+    "en": "Plant desk",
+    "ta": "நிலைய மேசை"
+  },
+  "receiverPump": {
+    "en": "Pump boat",
+    "ta": "பம்ப் படகு"
+  },
+  "receiverAdded": {
+    "en": "{name} can now confirm handovers",
+    "ta": "{name} இப்போது ஒப்படைப்புகளை உறுதிப்படுத்தலாம்"
+  },
+  "receiverCodeNote": {
+    "en": "Give this sign-in code to the receiver now. Sagar Log does not show it again.",
+    "ta": "இந்த உள்நுழைவுக் குறியீட்டை இப்போது பெறுநரிடம் கொடுங்கள். சாகர் லாக் இதை மீண்டும் காட்டாது."
+  }
+}

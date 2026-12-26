@@ -1,4 +1,4 @@
-// Calls to the Kayal Log API. Routes are described in docs/API.md.
+// Calls to the Sagar Log API. Routes are described in docs/API.md.
 
 export type BoatState = 'verified' | 'declared' | 'overdue';
 

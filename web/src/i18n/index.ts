@@ -1,17 +1,18 @@
 import { en, type StringKey } from './strings.ts';
+import { loadText, type LangDict, type Text } from './language.ts';
 import mlFile from './ml.json';
+import taFile from './ta.json';
+import hiFile from './hi.json';
 
-export type { StringKey };
-export interface Text {
-  en: string;
-  /** Empty until translated. Unverified until a native speaker has checked it. */
-  ml: string;
-}
+export type { StringKey, Text };
 
-const ml = mlFile as Record<string, { en: string; ml: string } | undefined>;
+const dicts = {
+  ml: mlFile as LangDict,
+  ta: taFile as LangDict,
+  hi: hiFile as LangDict,
+};
 
-/** The English string and its Malayalam translation. A stale translation is dropped. */
+/** The English string and its Malayalam, Tamil and Hindi translations. Stale translations are dropped. */
 export function t(key: StringKey): Text {
-  const entry = ml[key];
-  return { en: en[key], ml: entry && entry.en === en[key] ? entry.ml : '' };
+  return loadText(en[key], key, dicts);
 }

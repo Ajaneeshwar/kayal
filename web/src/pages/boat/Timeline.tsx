@@ -2,7 +2,7 @@ import { Bi } from '../../components/Bi.tsx';
 import { MethodIcon, methodOf } from '../../components/MethodIcon.tsx';
 import { ShowMore, usePaged } from '../../components/ShowMore.tsx';
 import { DisputedIcon, StampIcon } from '../../components/StatusBadge.tsx';
-import { useLang } from '../../i18n/language.ts';
+import { fillText, useLang } from '../../i18n/language.ts';
 import { entryPlace } from './entryPlace.ts';
 import {
   bt,
@@ -248,7 +248,7 @@ function EntryCard({ entry, flat = false }: { entry: Entry; flat?: boolean }) {
 function WithdrawnCard({ entry }: { entry: Entry }) {
   const reason = entry.voidReason?.trim();
   const line = bt(reason ? 'withdrawnBy' : 'withdrawnNoReason');
-  const text = reason ? { en: line.en.replace('{reason}', reason), ml: line.ml.replace('{reason}', reason) } : line;
+  const text = reason ? fillText(line, { reason }) : line;
   return (
     <details className="group rounded-card border border-dashed border-field-border/60 bg-kasavu/60">
       <summary className="flex min-h-12 cursor-pointer list-none items-start gap-3 rounded-card px-4 py-3 sm:px-5 [&::-webkit-details-marker]:hidden">

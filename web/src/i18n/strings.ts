@@ -1,7 +1,7 @@
 /*
-  English source strings for every screen. The Malayalam lives in ml.json and comes from
-  sarvam-translate:v1: run `node web/scripts/translate.mjs` on gon after adding or changing a
-  string here, then copy ml.json back. Never write Malayalam by hand.
+  English source strings for every screen. Translations live in ml.json, ta.json and hi.json
+  beside this file. Each entry stores the English source text it translates; stale entries are
+  dropped automatically when the English changes.
 
   This file must stay plain data (Node strips the types when the script imports it).
 */
@@ -19,7 +19,7 @@ export const en = {
 
   howTitle: 'How it works',
   sayTitle: 'Say it',
-  sayBody: 'The crew says in Malayalam which waste they handed over, and where.',
+  sayBody: 'The crew speaks in their own Indian language about which waste they handed over, and where.',
   proveTitle: 'Prove it',
   proveBody: 'The phone’s location and a photo of the receipt back up the entry.',
   showTitle: 'Show it',
@@ -33,10 +33,10 @@ export const en = {
   // The credits row above the footer (landing/Partners.tsx).
   creditsTitle: 'Powered by',
   partnerLabel: 'Hackathon partner',
-  partnerSarvamNote: 'Runs speech, translation, Bulbul v4 Flash voice and model hosting in Kayal Log',
+  partnerSarvamNote: 'Runs speech, translation, Bulbul v4 Flash voice and model hosting in Sagar Log',
 
   signinTitle: 'Choose your door',
-  signinSheetTitle: 'Sign in to Kayal Log',
+  signinSheetTitle: 'Sign in to Sagar Log',
   close: 'Close',
   crewTitle: 'Crew',
   crewBody: 'Log a waste handover by voice for your boat.',
@@ -58,6 +58,8 @@ export const en = {
   langTitle: 'Choose your language',
   langEnNote: 'Everything in English',
   langMlNote: 'Everything in Malayalam',
+  langTaNote: 'Everything in Tamil',
+  langHiNote: 'Everything in Hindi',
   langBothNote: 'English, with Malayalam beside it',
   langLater: 'You can change this at the top of any page.',
 
@@ -79,8 +81,8 @@ export const en = {
   receiverCodeEmpty: 'Enter your code first.',
   receiverCodeWrong: 'That code is wrong. Check it and try again.',
   receiverGone: 'That receiver is no longer registered. Pick your name again.',
-  receiverOffline: 'Could not reach Kayal Log. Check the connection and try again.',
-  receiverSlow: 'Kayal Log took too long to answer. Check the connection and try again.',
+  receiverOffline: 'Could not reach Sagar Log. Check the connection and try again.',
+  receiverSlow: 'Sagar Log took too long to answer. Check the connection and try again.',
 } as const;
 
 export type StringKey = keyof typeof en;

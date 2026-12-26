@@ -34,7 +34,7 @@ export function PartnerLogo({ name, className = '' }: { name: LogoKey; className
 /** Sarvam-only technology credit under How it works. */
 // Sarvam translated "Powered by" literally, as giving electrical power, so that label stays in English.
 const CREDITS: { label: Text; logo: LogoKey; size: string; note?: StringKey }[] = [
-  { label: { en: 'Powered by', ml: '' }, logo: 'sarvam', size: 'h-12 py-3', note: 'partnerSarvamNote' },
+  { label: { en: 'Powered by', ml: '', ta: '', hi: '' }, logo: 'sarvam', size: 'h-12 py-3', note: 'partnerSarvamNote' },
 ];
 
 export function Partners() {

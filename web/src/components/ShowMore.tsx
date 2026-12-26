@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { t } from '../i18n/index.ts';
+import { fillText } from '../i18n/language.ts';
 import { Bi } from './Bi.tsx';
 import { Button } from './Button.tsx';
 
@@ -26,7 +27,7 @@ export function ShowMore({ hidden, onMore, step = PAGE, className = '' }: { hidd
   const text = t('showMore');
   return (
     <Button variant="secondary" block onClick={onMore} className={className}>
-      <Bi text={{ en: text.en.replace('{count}', count), ml: text.ml.replace('{count}', count) }} />
+      <Bi text={fillText(text, { count })} />
     </Button>
   );
 }

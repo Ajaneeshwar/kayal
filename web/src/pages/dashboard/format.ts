@@ -13,11 +13,11 @@ export const METHOD_KEY: Record<Exclude<Method, 'collection_point'>, DashKey> = 
 
 export const KIND_LABELS: Record<Entry['kind'], string> = {
   sewage_pumpout: 'Sewage pump-out',
-  solid_waste: 'Solid waste handover',
+  solid_waste: 'Nets, gear and dry waste handover',
   engine_oil: 'Used engine oil handover',
 };
 
-export const WASTE_LABELS: Record<Waste, string> = { sewage: 'Sewage', solid: 'Solid waste', oil: 'Used oil' };
+export const WASTE_LABELS: Record<Waste, string> = { sewage: 'Sewage', solid: 'Nets, gear & dry waste', oil: 'Used oil' };
 
 /** The level an entry shows. Disputed is a Declared entry the receiver said never arrived. */
 export type Shown = Level | 'disputed';

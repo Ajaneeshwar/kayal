@@ -55,7 +55,7 @@ interface SealProps {
 }
 
 /** The one large seal on the certificate. Colour, icon and the label beside it all carry the state. */
-export function Seal({ state, className = '', stamp = false, ring = 'Kayal Log · Public waste record · Indian coast · ' }: SealProps) {
+export function Seal({ state, className = '', stamp = false, ring = 'Sagar Log · Public waste record · Indian coast · ' }: SealProps) {
   const id = useId().replace(/:/g, '');
   const unknown = state === 'unknown';
   return (

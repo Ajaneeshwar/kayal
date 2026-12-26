@@ -29,7 +29,7 @@ export function LandingFooter() {
           <div className="max-w-md">
             <a href="/" className="inline-flex items-center gap-2 rounded-md text-ink-inverse">
               <BrandMark className="size-7 text-gold" />
-              <span className="font-display text-[1.125rem] font-semibold tracking-[-0.01em]">Kayal Log</span>
+              <span className="font-display text-[1.125rem] font-semibold tracking-[-0.01em]">Sagar Log</span>
             </a>
             <Bi k="footerBuiltFor" as="p" className="mt-3 text-small font-semibold text-gold" mlClassName="mt-0.5 font-normal" />
             <Bi k="footerGoal" as="p" className="mt-1.5 text-body text-ink-inverse-muted" mlClassName="mt-1" />
@@ -45,7 +45,16 @@ export function LandingFooter() {
               ))}
               <li>
                 <a href={SOURCE_URL} target="_blank" rel="noopener noreferrer" className={link}>
-                  <Bi text={{ en: source.en, ml: source.ml === source.en ? '' : source.ml }} layout="inline" mlClassName="font-medium text-ink-inverse-muted" />
+                  <Bi
+                    text={{
+                      en: source.en,
+                      ml: source.ml === source.en ? '' : source.ml,
+                      ta: source.ta === source.en ? '' : source.ta,
+                      hi: source.hi === source.en ? '' : source.hi,
+                    }}
+                    layout="inline"
+                    mlClassName="font-medium text-ink-inverse-muted"
+                  />
                   <svg viewBox="0 0 16 16" className="size-3.5 shrink-0 text-gold" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M6 3.5h6.5V10M12.5 3.5 4 12" />
                   </svg>

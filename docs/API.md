@@ -1,4 +1,4 @@
-# Kayal Log HTTP API
+# Sagar Log HTTP API
 
 Use same-origin URLs. POST requests carry JSON. API errors use `{"error":"A message for the user."}`. Inspector writes use the shared PIN in the `x-admin-pin` header. If `adminPinRequired` is false, inspector writes accept requests without the header. Crew select a registered boat. Guests can read public records without signing in.
 
@@ -354,7 +354,7 @@ data: {"action":"created","id":"b-544d787c"}
 
 ## Resetting demo data
 
-Stop the server before running `npm run reseed` on the machine that holds the data. The script copies the database into a timestamped backup inside `DATA_DIR`, archives the sample photos there, and removes the live database. Start Kayal Log to load fresh sample data. On gon, `scripts/gon reseed` stops and restarts the main server around the reset and prints its health check. Reprint affected QR codes if boat IDs change.
+Stop the server before running `npm run reseed` on the machine that holds the data. The script copies the database into a timestamped backup inside `DATA_DIR`, archives the sample photos there, and removes the live database. Start Sagar Log to load fresh sample data. On gon, `scripts/gon reseed` stops and restarts the main server around the reset and prints its health check. Reprint affected QR codes if boat IDs change.
 
 ## Other response examples
 

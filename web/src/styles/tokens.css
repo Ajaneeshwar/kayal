@@ -1,5 +1,5 @@
 /*
-  Kayal Log theme: blue hour on the Indian coast.
+  Sagar Log theme: blue hour on the Indian coast.
 
   Use these tokens and nothing else. The names are older than the palette, so read them by job:
   - teak-deep, teak, teak-raised: the dark chrome, deep sea blue. Headers, the landing
@@ -80,6 +80,8 @@
   --font-display: 'Fraunces Variable', 'Anek Malayalam Variable', Georgia, serif;
   --font-sans: 'Inter Variable', 'Anek Malayalam Variable', system-ui, sans-serif;
   --font-ml: 'Anek Malayalam Variable', 'Noto Sans Malayalam', sans-serif;
+  --font-ta: 'Anek Tamil Variable', 'Noto Sans Tamil', sans-serif;
+  --font-hi: 'Anek Devanagari Variable', 'Noto Sans Devanagari', sans-serif;
 
   --text-display: clamp(3.25rem, 2.2rem + 5vw, 6.5rem);
   --text-display--line-height: 0.95;

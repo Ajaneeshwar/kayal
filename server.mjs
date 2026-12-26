@@ -490,6 +490,6 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`Kayal Log is running at http://${HOST}:${PORT}`);
+  console.log(`Sagar Log is running at http://${HOST}:${PORT}`);
   if (!process.env.SARVAM_API_KEY) console.warn('SARVAM_API_KEY is not set, so voice logging will fail.');
 });

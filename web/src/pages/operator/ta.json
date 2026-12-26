@@ -1,0 +1,374 @@
+{
+  "signInTitle": {
+    "en": "Confirm the waste you received",
+    "ta": "நீங்கள் பெற்ற கழிவை உறுதிப்படுத்துங்கள்"
+  },
+  "signInBody": {
+    "en": "For treatment plants, suction trucks, pump boats and waste collectors. Your confirmation is the strongest proof on a boat’s record.",
+    "ta": "சுத்திகரிப்பு நிலையங்கள், உறிஞ்சு லாரிகள், பம்ப் படகுகள் மற்றும் கழிவு சேகரிப்பாளர்களுக்கானது. உங்கள் உறுதிப்படுத்தலே படகின் பதிவில் வலிமையான ஆதாரம்."
+  },
+  "scannedNote": {
+    "en": "Sign in to confirm the handover you scanned.",
+    "ta": "நீங்கள் ஸ்கேன் செய்த ஒப்படைப்பை உறுதிப்படுத்த உள்நுழையவும்."
+  },
+  "whoAreYou": {
+    "en": "Who are you?",
+    "ta": "நீங்கள் யார்?"
+  },
+  "codeLabel": {
+    "en": "Your code",
+    "ta": "உங்கள் குறியீடு"
+  },
+  "continue": {
+    "en": "Continue",
+    "ta": "தொடர்க"
+  },
+  "codeWrong": {
+    "en": "That code is wrong. Check it and try again.",
+    "ta": "அந்தக் குறியீடு தவறானது. சரிபார்த்து மீண்டும் முயற்சிக்கவும்."
+  },
+  "codeEmpty": {
+    "en": "Enter your code first.",
+    "ta": "முதலில் உங்கள் குறியீட்டை உள்ளிடவும்."
+  },
+  "pickFirst": {
+    "en": "Pick your name first.",
+    "ta": "முதலில் உங்கள் பெயரைத் தேர்ந்தெடுக்கவும்."
+  },
+  "noOperators": {
+    "en": "No receivers are registered yet. Ask the inspector to add you.",
+    "ta": "இதுவரை பெறுநர்கள் யாரும் பதிவு செய்யப்படவில்லை. உங்களைச் சேர்க்க ஆய்வாளரிடம் கேளுங்கள்."
+  },
+  "loadFail": {
+    "en": "Could not reach Sagar Log. Check your connection and try again.",
+    "ta": "சாகர் லாக்கை அணுக முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்."
+  },
+  "tryAgain": {
+    "en": "Try again",
+    "ta": "மீண்டும் முயற்சி"
+  },
+  "demoNote": {
+    "en": "This is a synthetic demo sign-in, not a real account.",
+    "ta": "இது மாதிரிச் செயல்முறை உள்நுழைவு மட்டுமே; உண்மையான கணக்கு அல்ல."
+  },
+  "signOut": {
+    "en": "Sign out",
+    "ta": "வெளியேறு"
+  },
+  "signedOut": {
+    "en": "Your code no longer works. Sign in again.",
+    "ta": "உங்கள் குறியீடு இனி செயல்படாது. மீண்டும் உள்நுழையவும்."
+  },
+  "groupPlant": {
+    "en": "Treatment plants",
+    "ta": "சுத்திகரிப்பு நிலையங்கள்"
+  },
+  "groupTruck": {
+    "en": "Suction trucks",
+    "ta": "உறிஞ்சு லாரிகள்"
+  },
+  "groupPump": {
+    "en": "Mobile pump boats",
+    "ta": "நடமாடும் பம்ப் படகுகள்"
+  },
+  "groupCollector": {
+    "en": "Waste collectors",
+    "ta": "கழிவு சேகரிப்பாளர்கள்"
+  },
+  "typePlant": {
+    "en": "Treatment plant",
+    "ta": "சுத்திகரிப்பு நிலையம்"
+  },
+  "typeTruck": {
+    "en": "Suction truck",
+    "ta": "உறிஞ்சு லாரி"
+  },
+  "typePump": {
+    "en": "Mobile pump boat",
+    "ta": "நடமாடும் பம்ப் படகு"
+  },
+  "typeCollector": {
+    "en": "Waste collector",
+    "ta": "கழிவு சேகரிப்பாளர்"
+  },
+  "byCodeTitle": {
+    "en": "Have a handover code?",
+    "ta": "ஒப்படைப்புக் குறியீடு உள்ளதா?"
+  },
+  "byCodeHelp": {
+    "en": "The crew’s phone shows a 6-character code after they log a handover.",
+    "ta": "பணியாளர்கள் ஒப்படைப்பைப் பதிவு செய்ததும் 6 எழுத்துக் குறியீடு அவர்களின் தொலைபேசியில் தோன்றும்."
+  },
+  "byCodeLabel": {
+    "en": "Handover code",
+    "ta": "ஒப்படைப்புக் குறியீடு"
+  },
+  "find": {
+    "en": "Find",
+    "ta": "கண்டறி"
+  },
+  "codeFormat": {
+    "en": "A handover code has 6 letters and numbers, as shown on the crew’s phone.",
+    "ta": "பணியாளர் தொலைபேசியில் காட்டுவது போல, ஒப்படைப்புக் குறியீட்டில் 6 எழுத்துகளும் எண்களும் இருக்கும்."
+  },
+  "codeNotFound": {
+    "en": "That code does not match any handover. Check the code on the crew’s phone.",
+    "ta": "இந்தக் குறியீடு எந்த ஒப்படைப்புடனும் பொருந்தவில்லை. பணியாளர் தொலைபேசியிலுள்ள குறியீட்டைச் சரிபார்க்கவும்."
+  },
+  "waitingTitle": {
+    "en": "Waiting for you",
+    "ta": "உங்களுக்காகக் காத்திருப்பவை"
+  },
+  "waitingHelp": {
+    "en": "Handovers from the last 3 days that you can confirm. Newest first.",
+    "ta": "கடந்த 3 நாட்களில் நீங்கள் உறுதிப்படுத்தக்கூடிய ஒப்படைப்புகள். புதியவை முதலில்."
+  },
+  "refresh": {
+    "en": "Refresh",
+    "ta": "புதுப்பி"
+  },
+  "updated": {
+    "en": "Last updated",
+    "ta": "கடைசியாகப் புதுப்பித்தது"
+  },
+  "refreshFailed": {
+    "en": "Could not refresh. This is the last list we loaded.",
+    "ta": "புதுப்பிக்க முடியவில்லை. கடைசியாக ஏற்றிய பட்டியல் காட்டப்படுகிறது."
+  },
+  "emptyTitle": {
+    "en": "Nothing is waiting",
+    "ta": "எதுவும் காத்திருக்கவில்லை"
+  },
+  "emptyBody": {
+    "en": "When a boat crew logs a handover to you, it appears here within seconds. You can also type the code from the crew’s phone.",
+    "ta": "படகுப் பணியாளர் உங்களுக்கு ஒப்படைப்பைப் பதிவு செய்த சில நொடிகளில் இங்கே தோன்றும். குறியீட்டையும் தட்டச்சு செய்யலாம்."
+  },
+  "checkAndConfirm": {
+    "en": "Check and confirm",
+    "ta": "சரிபார்த்து உறுதிப்படுத்து"
+  },
+  "back": {
+    "en": "Back to the list",
+    "ta": "பட்டியலுக்குத் திரும்பு"
+  },
+  "handoverFrom": {
+    "en": "Boat",
+    "ta": "படகு"
+  },
+  "waste": {
+    "en": "Waste",
+    "ta": "கழிவு"
+  },
+  "crewSaid": {
+    "en": "Crew said",
+    "ta": "பணியாளர் கூறியது"
+  },
+  "how": {
+    "en": "How",
+    "ta": "முறை"
+  },
+  "vehicle": {
+    "en": "Vehicle",
+    "ta": "வாகனம்"
+  },
+  "namedReceiver": {
+    "en": "Receiver named",
+    "ta": "குறிப்பிட்ட பெறுநர்"
+  },
+  "when": {
+    "en": "When",
+    "ta": "எப்போது"
+  },
+  "proofNow": {
+    "en": "Proof now",
+    "ta": "தற்போதைய ஆதாரம்"
+  },
+  "notSaid": {
+    "en": "Not said",
+    "ta": "குறிப்பிடவில்லை"
+  },
+  "kindSewage": {
+    "en": "Toilet tank waste",
+    "ta": "கழிப்பறைத் தொட்டிக் கழிவு"
+  },
+  "kindSolid": {
+    "en": "Nets, gear and dry waste",
+    "ta": "வலைகள், மீன்பிடி உபகரணங்கள் மற்றும் உலர் கழிவு"
+  },
+  "kindOil": {
+    "en": "Used engine oil",
+    "ta": "பயன்படுத்திய எஞ்சின் எண்ணெய்"
+  },
+  "methodPoint": {
+    "en": "At a collection point",
+    "ta": "சேகரிப்பு மையத்தில்"
+  },
+  "methodTruck": {
+    "en": "Suction truck",
+    "ta": "உறிஞ்சு லாரி"
+  },
+  "methodPump": {
+    "en": "Mobile pump boat",
+    "ta": "நடமாடும் பம்ப் படகு"
+  },
+  "methodCollector": {
+    "en": "Waste collector",
+    "ta": "கழிவு சேகரிப்பாளர்"
+  },
+  "methodBin": {
+    "en": "Waste bin",
+    "ta": "கழிவுத் தொட்டி"
+  },
+  "levelDeclared": {
+    "en": "Declared",
+    "ta": "அறிவிப்பு"
+  },
+  "levelLocation": {
+    "en": "Location",
+    "ta": "இருப்பிடம்"
+  },
+  "levelReceipt": {
+    "en": "Receipt",
+    "ta": "ரசீது"
+  },
+  "levelConfirmed": {
+    "en": "Confirmed",
+    "ta": "உறுதிப்படுத்தப்பட்டது"
+  },
+  "qtyLabel": {
+    "en": "Quantity you received",
+    "ta": "நீங்கள் பெற்ற அளவு"
+  },
+  "qtyHelp": {
+    "en": "Change it if you received a different amount.",
+    "ta": "வேறு அளவு பெற்றிருந்தால் மாற்றவும்."
+  },
+  "qtyInvalid": {
+    "en": "Enter the quantity as a number with its unit, such as 300 litres.",
+    "ta": "300 litres என்பது போல் எண்ணையும் அலகையும் உள்ளிடவும்."
+  },
+  "noteLabel": {
+    "en": "Comments (optional)",
+    "ta": "குறிப்புகள் (விருப்பம்)"
+  },
+  "comments": {
+    "en": "Comments",
+    "ta": "குறிப்புகள்"
+  },
+  "received": {
+    "en": "Confirm received",
+    "ta": "பெற்றதாக உறுதிப்படுத்து"
+  },
+  "notReceived": {
+    "en": "Not received",
+    "ta": "பெறவில்லை"
+  },
+  "disputeTitle": {
+    "en": "Report this handover as not received?",
+    "ta": "இந்த ஒப்படைப்பைப் பெறவில்லை என்று பதிவு செய்யவா?"
+  },
+  "disputeBody": {
+    "en": "The boat’s public record will show that you did not receive this waste, and the entry stays at Declared. You cannot change this answer later.",
+    "ta": "நீங்கள் இந்தக் கழிவைப் பெறவில்லை என்று படகின் பொதுப் பதிவில் காட்டப்படும்; பதிவு அறிவிப்பு நிலையிலேயே இருக்கும். இதை மாற்ற முடியாது."
+  },
+  "disputeNoteLabel": {
+    "en": "What happened? (optional)",
+    "ta": "என்ன நடந்தது? (விருப்பம்)"
+  },
+  "disputeConfirm": {
+    "en": "Confirm not received",
+    "ta": "பெறவில்லை என உறுதிப்படுத்து"
+  },
+  "cancel": {
+    "en": "Cancel",
+    "ta": "ரத்து"
+  },
+  "doneTitle": {
+    "en": "Handover confirmed",
+    "ta": "ஒப்படைப்பு உறுதிப்படுத்தப்பட்டது"
+  },
+  "doneBody": {
+    "en": "Your confirmation is now on the boat’s public record. Confirmed is the strongest proof level.",
+    "ta": "உங்கள் உறுதிப்படுத்தல் படகின் பொதுப் பதிவில் சேர்ந்துவிட்டது. உறுதிப்படுத்தப்பட்டதே வலிமையான ஆதார நிலை."
+  },
+  "doneReceived": {
+    "en": "You received",
+    "ta": "நீங்கள் பெற்றது"
+  },
+  "disputedTitle": {
+    "en": "Recorded as not received",
+    "ta": "பெறவில்லை எனப் பதிவானது"
+  },
+  "disputedBody": {
+    "en": "The boat’s public record shows your answer. The entry stays at Declared.",
+    "ta": "உங்கள் பதில் படகின் பொதுப் பதிவில் காட்டப்படுகிறது. பதிவு அறிவிப்பு நிலையிலேயே இருக்கும்."
+  },
+  "seeRecord": {
+    "en": "See the boat’s record",
+    "ta": "படகின் பதிவைப் பார்"
+  },
+  "alreadyConfirmed": {
+    "en": "Already confirmed",
+    "ta": "ஏற்கெனவே உறுதிப்படுத்தப்பட்டது"
+  },
+  "alreadyConfirmedBody": {
+    "en": "{name} confirmed this handover.",
+    "ta": "{name} இந்த ஒப்படைப்பை உறுதிப்படுத்தினார்."
+  },
+  "alreadyDisputed": {
+    "en": "Already reported as not received",
+    "ta": "ஏற்கெனவே பெறவில்லை எனப் பதிவானது"
+  },
+  "alreadyDisputedBody": {
+    "en": "{name} reported that this waste did not arrive.",
+    "ta": "இந்தக் கழிவு வரவில்லை என்று {name} தெரிவித்தார்."
+  },
+  "conflict": {
+    "en": "Another answer is already recorded for this handover.",
+    "ta": "இந்த ஒப்படைப்பிற்கு ஏற்கெனவே வேறு பதில் பதிவாகியுள்ளது."
+  },
+  "forbidden": {
+    "en": "You cannot confirm this handover. It names a different plant or vehicle, or it is more than 3 days old.",
+    "ta": "இந்த ஒப்படைப்பை உறுதிப்படுத்த முடியாது. இது வேறு நிலையம் அல்லது வாகனத்தைக் குறிக்கிறது, அல்லது 3 நாட்களுக்கு மேல் பழையது."
+  },
+  "notFound": {
+    "en": "Could not find that handover. It may be more than 3 days old.",
+    "ta": "அந்த ஒப்படைப்பைக் கண்டறிய முடியவில்லை. இது 3 நாட்களுக்கு மேல் பழையதாக இருக்கலாம்."
+  },
+  "saveFailed": {
+    "en": "Could not save your answer. Check your connection and try again.",
+    "ta": "உங்கள் பதிலைச் சேமிக்க முடியவில்லை. இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்."
+  },
+  "unloadTitle": {
+    "en": "Truck unloaded here",
+    "ta": "லாரி இங்கே இறக்கியது"
+  },
+  "unloadHelp": {
+    "en": "Record a suction truck that emptied its tank at your plant.",
+    "ta": "உங்கள் நிலையத்தில் தொட்டியைக் காலி செய்த உறிஞ்சு லாரியைப் பதிவு செய்யவும்."
+  },
+  "unloadVehicle": {
+    "en": "Vehicle number",
+    "ta": "வாகன எண்"
+  },
+  "unloadQty": {
+    "en": "Quantity unloaded",
+    "ta": "இறக்கிய அளவு"
+  },
+  "unloadSave": {
+    "en": "Save this unload",
+    "ta": "இதைச் சேமி"
+  },
+  "unloadDone": {
+    "en": "Unload recorded",
+    "ta": "இறக்கம் பதிவானது"
+  },
+  "unloadFailed": {
+    "en": "Could not record the unload. Check the vehicle number and quantity, then try again.",
+    "ta": "இறக்கத்தைப் பதிவு செய்ய முடியவில்லை. வாகன எண்ணையும் அளவையும் சரிபார்த்து மீண்டும் முயற்சிக்கவும்."
+  },
+  "unloadUnknownVehicle": {
+    "en": "This vehicle is not registered with Sagar Log. Check the number plate.",
+    "ta": "இந்த வாகனம் சாகர் லாக்கில் பதிவு செய்யப்படவில்லை. எண் பலகையைச் சரிபார்க்கவும்."
+  }
+}

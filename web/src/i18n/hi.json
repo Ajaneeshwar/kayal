@@ -1,0 +1,270 @@
+{
+  "boatSearch": {
+    "en": "Search boats by name or registration",
+    "hi": "नाम या पंजीकरण से नाव खोजें"
+  },
+  "boatMatches": {
+    "en": "{count} matching boats",
+    "hi": "{count} मिलती-जुलती नावें"
+  },
+  "showMore": {
+    "en": "Show {count} more",
+    "hi": "{count} और दिखाएँ"
+  },
+  "noBoatMatches": {
+    "en": "No boat matches",
+    "hi": "कोई नाव नहीं मिली"
+  },
+  "tagline": {
+    "en": "Proof of where fishing boat waste went",
+    "hi": "मछली पकड़ने वाली नावों का कचरा कहाँ गया, इसका प्रमाण"
+  },
+  "pageMissing": {
+    "en": "This page does not exist",
+    "hi": "यह पेज मौजूद नहीं है"
+  },
+  "chooseDoorHelp": {
+    "en": "Go back to the start and choose a door.",
+    "hi": "शुरुआत पर लौटें और अपना विकल्प चुनें।"
+  },
+  "goHome": {
+    "en": "Go to the start",
+    "hi": "शुरुआत पर जाएँ"
+  },
+  "pickBoatFirst": {
+    "en": "Pick your boat first",
+    "hi": "पहले अपनी नाव चुनें"
+  },
+  "inspectorFirst": {
+    "en": "Sign in as inspector",
+    "hi": "निरीक्षक के रूप में साइन इन करें"
+  },
+  "howTitle": {
+    "en": "How it works",
+    "hi": "यह कैसे काम करता है"
+  },
+  "sayTitle": {
+    "en": "Say it",
+    "hi": "बोलें"
+  },
+  "sayBody": {
+    "en": "The crew speaks in their own Indian language about which waste they handed over, and where.",
+    "hi": "नाव का दल अपनी भारतीय भाषा में बताता है कि कौन-सा कचरा और कहाँ सौंपा गया।"
+  },
+  "proveTitle": {
+    "en": "Prove it",
+    "hi": "प्रमाणित करें"
+  },
+  "proveBody": {
+    "en": "The phone’s location and a photo of the receipt back up the entry.",
+    "hi": "फ़ोन की लोकेशन और रसीद की फ़ोटो इस प्रविष्टि को प्रमाणित करती हैं।"
+  },
+  "showTitle": {
+    "en": "Show it",
+    "hi": "दिखाएँ"
+  },
+  "showBody": {
+    "en": "Tourists and inspectors see the boat’s record, with a seal anyone can read.",
+    "hi": "पर्यटक और निरीक्षक नाव का रिकॉर्ड एक ऐसी मुहर के साथ देखते हैं जिसे कोई भी समझ सके।"
+  },
+  "footerBuiltFor": {
+    "en": "Built for India’s coast and fishing harbours",
+    "hi": "भारत के तट और मछली पकड़ने के बंदरगाहों के लिए निर्मित"
+  },
+  "footerGoal": {
+    "en": "Cleaner harbours and coastal waters, one recorded handover at a time.",
+    "hi": "हर दर्ज सुपुर्दगी के साथ स्वच्छ बंदरगाह और साफ़ तटीय जल।"
+  },
+  "footerSource": {
+    "en": "Source on GitHub",
+    "hi": "GitHub पर स्रोत"
+  },
+  "footerBuiltWith": {
+    "en": "Built with",
+    "hi": "इसके साथ बनाया गया"
+  },
+  "creditsTitle": {
+    "en": "Powered by",
+    "hi": "द्वारा संचालित"
+  },
+  "partnerLabel": {
+    "en": "Hackathon partner",
+    "hi": "हैकाथॉन भागीदार"
+  },
+  "partnerSarvamNote": {
+    "en": "Runs speech, translation, Bulbul v4 Flash voice and model hosting in Sagar Log",
+    "hi": "सागर लॉग में आवाज़, अनुवाद, Bulbul v4 Flash वॉइस और मॉडल होस्टिंग चलाता है"
+  },
+  "signinTitle": {
+    "en": "Choose your door",
+    "hi": "अपना प्रवेश चुनें"
+  },
+  "signinSheetTitle": {
+    "en": "Sign in to Sagar Log",
+    "hi": "सागर लॉग में साइन इन करें"
+  },
+  "close": {
+    "en": "Close",
+    "hi": "बंद करें"
+  },
+  "crewTitle": {
+    "en": "Crew",
+    "hi": "चालक दल"
+  },
+  "crewBody": {
+    "en": "Log a waste handover by voice for your boat.",
+    "hi": "अपनी नाव के कचरा सौंपने की जानकारी आवाज़ से दर्ज करें।"
+  },
+  "inspectorTitle": {
+    "en": "Inspector",
+    "hi": "निरीक्षक"
+  },
+  "inspectorBody": {
+    "en": "See every boat on one map, most overdue first.",
+    "hi": "हर नाव को एक मानचित्र पर देखें, सबसे अधिक समय सीमा पार करने वाली पहले।"
+  },
+  "guestTitle": {
+    "en": "Guest",
+    "hi": "अतिथि"
+  },
+  "guestBody": {
+    "en": "See any boat’s public record. No sign-in needed.",
+    "hi": "किसी भी नाव का सार्वजनिक रिकॉर्ड देखें। साइन इन की ज़रूरत नहीं।"
+  },
+  "loggedDaysAgo": {
+    "en": "Logged {days} days ago",
+    "hi": "{days} दिन पहले दर्ज किया गया"
+  },
+  "loggedDayAgo": {
+    "en": "Logged 1 day ago",
+    "hi": "1 दिन पहले दर्ज किया गया"
+  },
+  "yourBoat": {
+    "en": "Your boat",
+    "hi": "आपकी नाव"
+  },
+  "loadingBoats": {
+    "en": "Loading boats…",
+    "hi": "नावें लोड हो रही हैं…"
+  },
+  "openCrew": {
+    "en": "Open the crew page",
+    "hi": "चालक दल पेज खोलें"
+  },
+  "pinLabel": {
+    "en": "Inspector PIN",
+    "hi": "निरीक्षक पिन"
+  },
+  "signIn": {
+    "en": "Sign in",
+    "hi": "साइन इन करें"
+  },
+  "pinWrong": {
+    "en": "That PIN is wrong. Check it and try again.",
+    "hi": "यह पिन गलत है। जाँच करें और फिर से कोशिश करें।"
+  },
+  "language": {
+    "en": "Language",
+    "hi": "भाषा"
+  },
+  "langTitle": {
+    "en": "Choose your language",
+    "hi": "अपनी भाषा चुनें"
+  },
+  "langEnNote": {
+    "en": "Everything in English",
+    "hi": "सब कुछ अंग्रेज़ी में"
+  },
+  "langMlNote": {
+    "en": "Everything in Malayalam",
+    "hi": "सब कुछ मलयालम में"
+  },
+  "langTaNote": {
+    "en": "Everything in Tamil",
+    "hi": "सब कुछ तमिल में"
+  },
+  "langHiNote": {
+    "en": "Everything in Hindi",
+    "hi": "सब कुछ हिन्दी में"
+  },
+  "langBothNote": {
+    "en": "English, with Malayalam beside it",
+    "hi": "अंग्रेज़ी, साथ में मलयालम"
+  },
+  "langLater": {
+    "en": "You can change this at the top of any page.",
+    "hi": "आप इसे किसी भी पेज के ऊपर बदल सकते हैं।"
+  },
+  "verified": {
+    "en": "Verified",
+    "hi": "सत्यापित"
+  },
+  "declared": {
+    "en": "Declared only",
+    "hi": "केवल घोषित"
+  },
+  "overdue": {
+    "en": "Overdue",
+    "hi": "समय सीमा पार"
+  },
+  "confirmed": {
+    "en": "Confirmed",
+    "hi": "पुष्ट"
+  },
+  "disputed": {
+    "en": "Disputed",
+    "hi": "विवादित"
+  },
+  "receiverTitle": {
+    "en": "Receiver",
+    "hi": "प्राप्तकर्ता"
+  },
+  "receiverBody": {
+    "en": "Treatment plant desks, suction trucks and waste collectors confirm the handovers they received.",
+    "hi": "शोधन संयंत्र डेस्क, सक्शन ट्रक और कचरा संग्राहक प्राप्त हुई सुपुर्दगी की पुष्टि करते हैं।"
+  },
+  "receiverPick": {
+    "en": "Your name",
+    "hi": "आपका नाम"
+  },
+  "receiverCode": {
+    "en": "Your code",
+    "hi": "आपका कोड"
+  },
+  "receiversLoading": {
+    "en": "Loading receivers…",
+    "hi": "प्राप्तकर्ता लोड हो रहे हैं…"
+  },
+  "receiversNone": {
+    "en": "No receivers are registered yet. Ask the inspector to add you.",
+    "hi": "अभी तक कोई प्राप्तकर्ता पंजीकृत नहीं है। खुद को जोड़ने के लिए निरीक्षक से कहें।"
+  },
+  "receiversLoadFail": {
+    "en": "Could not load the receivers.",
+    "hi": "प्राप्तकर्ता लोड नहीं हो सके।"
+  },
+  "receiversRetry": {
+    "en": "Try again",
+    "hi": "फिर से कोशिश करें"
+  },
+  "receiverCodeEmpty": {
+    "en": "Enter your code first.",
+    "hi": "पहले अपना कोड दर्ज करें।"
+  },
+  "receiverCodeWrong": {
+    "en": "That code is wrong. Check it and try again.",
+    "hi": "यह कोड गलत है। जाँच करें और फिर से कोशिश करें।"
+  },
+  "receiverGone": {
+    "en": "That receiver is no longer registered. Pick your name again.",
+    "hi": "यह प्राप्तकर्ता अब पंजीकृत नहीं है। अपना नाम फिर से चुनें।"
+  },
+  "receiverOffline": {
+    "en": "Could not reach Sagar Log. Check the connection and try again.",
+    "hi": "सागर लॉग से संपर्क नहीं हो सका। कनेक्शन जाँचें और फिर से कोशिश करें।"
+  },
+  "receiverSlow": {
+    "en": "Sagar Log took too long to answer. Check the connection and try again.",
+    "hi": "सागर लॉग से जवाब मिलने में देर हो रही है। कनेक्शन जाँचें और फिर से कोशिश करें।"
+  }
+}

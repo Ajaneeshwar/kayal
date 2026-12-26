@@ -1,6 +1,6 @@
 import type { ElementType, ReactNode, SVGProps } from 'react';
 import type { Pair } from './i18n.ts';
-import { useLang } from '../../i18n/language.ts';
+import { FONT_CLASS, pickEntry, useLang } from '../../i18n/language.ts';
 import { spokenLanguage, type Spoken } from './spokenLanguage.ts';
 import './scripts.css';
 
@@ -25,11 +25,11 @@ export function MlEn({
 }) {
   const lang = useLang();
   if (lang !== 'both' || !text.ml) {
-    const ml = lang === 'ml' && text.ml !== '';
+    const picked = pickEntry(text, lang);
     return (
       <Tag className={`${layout === 'inline' ? 'inline-flex' : 'flex flex-col'} ${className}`}>
-        <span lang={ml ? 'ml' : 'en'} className={`${ml ? 'font-ml' : ''} leading-snug ${mlClassName}`}>
-          {ml ? text.ml : text.en}
+        <span lang={picked.lang} className={`${picked.lang !== 'en' ? FONT_CLASS[picked.lang] : ''} leading-snug ${mlClassName}`}>
+          {picked.text}
         </span>
       </Tag>
     );
@@ -233,7 +233,7 @@ export const Icon = {
   ),
 };
 
-/** The Kayal Log mark: a coastal fishing boat hull and wheelhouse. */
+/** The Sagar Log mark: a coastal fishing boat hull and wheelhouse. */
 export function BoatMark({ className = '' }: { className?: string }) {
   return (
     <svg viewBox="0 0 32 20" aria-hidden="true" className={className}>

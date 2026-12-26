@@ -95,7 +95,7 @@ export interface LogPayload {
   lon?: number;
   accuracy?: number;
   /** The reply's language. `auto`, the server default, answers in the language the crew spoke. */
-  replyLanguage?: 'auto' | 'en-IN' | 'ml-IN';
+  replyLanguage?: 'auto' | 'en-IN' | 'ml-IN' | 'ta-IN' | 'hi-IN';
 }
 
 /** status 0 means the request never reached the server. `body` holds any reply the server sent with the error. */

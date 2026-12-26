@@ -11,7 +11,7 @@ export function Shell({ children, headerBelow }: { children: ReactNode; headerBe
         <div className="mx-auto flex max-w-[36rem] items-center justify-between gap-2 px-4 py-2">
           <Link to="/" className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-md text-ink-inverse">
             <BrandMark className="size-7 text-gold" />
-            <span className="font-display text-[1.125rem] font-semibold tracking-[-0.01em]">Kayal Log</span>
+            <span className="font-display text-[1.125rem] font-semibold tracking-[-0.01em]">Sagar Log</span>
           </Link>
           <LanguageSwitch />
         </div>

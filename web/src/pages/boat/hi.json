@@ -1,0 +1,318 @@
+{
+  "noPlaceNamed": {
+    "en": "No place named",
+    "hi": "कोई जगह दर्ज नहीं"
+  },
+  "sticker": {
+    "en": "Printable sticker",
+    "hi": "प्रिंट करने योग्य स्टिकर"
+  },
+  "stickerScan": {
+    "en": "Scan to see this boat’s waste record",
+    "hi": "इस नाव का कचरा रिकॉर्ड देखने के लिए स्कैन करें"
+  },
+  "stickerLoading": {
+    "en": "Preparing the sticker…",
+    "hi": "स्टिकर तैयार हो रहा है…"
+  },
+  "stickerError": {
+    "en": "Could not prepare this sticker. Check the boat link and try again.",
+    "hi": "यह स्टिकर तैयार नहीं हो सका। नाव का लिंक जाँचें और फिर से कोशिश करें।"
+  },
+  "print": {
+    "en": "Print",
+    "hi": "प्रिंट करें"
+  },
+  "retrySticker": {
+    "en": "Try again",
+    "hi": "फिर से कोशिश करें"
+  },
+  "recordLabel": {
+    "en": "Public waste record",
+    "hi": "सार्वजनिक कचरा रिकॉर्ड"
+  },
+  "registration": {
+    "en": "Registration",
+    "hi": "पंजीकरण"
+  },
+  "sealVerified": {
+    "en": "Verified",
+    "hi": "सत्यापित"
+  },
+  "sealDeclared": {
+    "en": "Declared only",
+    "hi": "केवल घोषित"
+  },
+  "sealOverdue": {
+    "en": "Overdue",
+    "hi": "समय सीमा पार"
+  },
+  "sentenceVerified": {
+    "en": "This boat emptied its sewage tank at a treatment plant, and the crew’s phone was there when they logged it.",
+    "hi": "इस नाव ने अपना सीवेज टैंक शोधन संयंत्र में खाली किया, और दर्ज करते समय चालक दल का फ़ोन वहीं था।"
+  },
+  "sentenceVerifiedSlip": {
+    "en": "This boat handed its sewage to a truck or pump, and a photo of the operator’s slip or number plate backs it up.",
+    "hi": "इस नाव ने अपना सीवेज ट्रक या पंप को सौंपा, और ऑपरेटर की पर्ची या नंबर प्लेट की फ़ोटो इसका प्रमाण है।"
+  },
+  "sentenceDeclared": {
+    "en": "The crew says they emptied the sewage tank, but nothing confirms where the waste went.",
+    "hi": "चालक दल का कहना है कि उन्होंने सीवेज टैंक खाली किया, पर कचरा कहाँ गया इसकी कोई पुष्टि नहीं है।"
+  },
+  "sentenceOverdue": {
+    "en": "This boat has not logged emptying its sewage tank in the last 90 days.",
+    "hi": "पिछले 90 दिनों में इस नाव ने सीवेज टैंक खाली करने की प्रविष्टि दर्ज नहीं की है।"
+  },
+  "sentenceConfirmedPlant": {
+    "en": "The treatment plant confirmed it received this boat’s sewage.",
+    "hi": "शोधन संयंत्र ने पुष्टि की है कि उसे इस नाव का सीवेज मिला।"
+  },
+  "sentenceConfirmedTruck": {
+    "en": "The suction truck operator confirmed they took this boat’s sewage.",
+    "hi": "सक्शन ट्रक ऑपरेटर ने पुष्टि की है कि उन्होंने इस नाव का सीवेज लिया।"
+  },
+  "sentenceConfirmedPump": {
+    "en": "The pump boat operator confirmed they took this boat’s sewage.",
+    "hi": "पंप बोट ऑपरेटर ने पुष्टि की है कि उन्होंने इस नाव का सीवेज लिया।"
+  },
+  "sentenceConfirmedCollector": {
+    "en": "The waste collector confirmed they took this boat’s waste.",
+    "hi": "कचरा संग्राहक ने पुष्टि की है कि उन्होंने इस नाव का कचरा लिया।"
+  },
+  "lastEmptied": {
+    "en": "Sewage last emptied",
+    "hi": "सीवेज पिछली बार खाली किया"
+  },
+  "where": {
+    "en": "Where",
+    "hi": "कहाँ"
+  },
+  "proof": {
+    "en": "Proof",
+    "hi": "प्रमाण"
+  },
+  "daysLeft": {
+    "en": "Days left before overdue",
+    "hi": "समय सीमा पार होने में शेष दिन"
+  },
+  "overdueBy": {
+    "en": "Overdue by",
+    "hi": "कितने दिन पार"
+  },
+  "lastEntryProof": {
+    "en": "Proof of last sewage entry",
+    "hi": "पिछली सीवेज प्रविष्टि का प्रमाण"
+  },
+  "daysOverdue": {
+    "en": "{days} days overdue",
+    "hi": "{days} दिन समय सीमा पार"
+  },
+  "emptyEvery": {
+    "en": "Must empty every {days} days",
+    "hi": "हर {days} दिन में खाली करना ज़रूरी"
+  },
+  "logTitle": {
+    "en": "Waste log",
+    "hi": "कचरा लॉग"
+  },
+  "kindSewage": {
+    "en": "Sewage tank emptied",
+    "hi": "सीवेज टैंक खाली किया गया"
+  },
+  "kindSolid": {
+    "en": "Nets, gear and dry waste handed over",
+    "hi": "जाल, मछली पकड़ने के उपकरण और सूखा कचरा सौंपा गया"
+  },
+  "kindOil": {
+    "en": "Used engine oil handed over",
+    "hi": "पुराना इंजन ऑयल सौंपा गया"
+  },
+  "levelConfirmed": {
+    "en": "Confirmed",
+    "hi": "पुष्ट"
+  },
+  "levelReceipt": {
+    "en": "Receipt",
+    "hi": "रसीद"
+  },
+  "levelLocation": {
+    "en": "Location",
+    "hi": "लोकेशन"
+  },
+  "levelDeclared": {
+    "en": "Declared",
+    "hi": "घोषित"
+  },
+  "levelDisputed": {
+    "en": "Disputed",
+    "hi": "विवादित"
+  },
+  "meaningConfirmed": {
+    "en": "The plant, truck or collector that took the waste confirmed they received it.",
+    "hi": "कचरा लेने वाले संयंत्र, ट्रक या संग्राहक ने प्राप्ति की पुष्टि की है।"
+  },
+  "meaningReceipt": {
+    "en": "The phone was at an open collection point and the receipt photo was read.",
+    "hi": "फ़ोन किसी खुले संग्रह केंद्र पर था और रसीद की फ़ोटो पढ़ी गई।"
+  },
+  "meaningLocation": {
+    "en": "The phone was at an open collection point when the crew logged it.",
+    "hi": "दर्ज करते समय फ़ोन किसी खुले संग्रह केंद्र पर था।"
+  },
+  "meaningDeclared": {
+    "en": "The crew said it. Nothing else confirms it.",
+    "hi": "चालक दल ने यह बताया है। कोई अन्य प्रमाण नहीं है।"
+  },
+  "meaningDisputed": {
+    "en": "The receiver said the waste never reached them. It does not count toward the seal.",
+    "hi": "प्राप्तकर्ता ने कहा कि कचरा उन तक नहीं पहुँचा। यह मुहर में नहीं गिना जाता।"
+  },
+  "legendLevels": {
+    "en": "Proof on each entry, strongest first",
+    "hi": "हर प्रविष्टि का प्रमाण, सबसे मज़बूत पहले"
+  },
+  "confirmedBy": {
+    "en": "Confirmed by {name}",
+    "hi": "{name} द्वारा पुष्ट"
+  },
+  "receivedQuantity": {
+    "en": "Quantity received",
+    "hi": "प्राप्त मात्रा"
+  },
+  "disputedBy": {
+    "en": "{name} said they did not receive this waste.",
+    "hi": "{name} ने कहा कि उन्हें यह कचरा नहीं मिला।"
+  },
+  "disputedNote": {
+    "en": "This entry does not count toward the seal.",
+    "hi": "यह प्रविष्टि मुहर में नहीं गिनी जाती।"
+  },
+  "handoverCode": {
+    "en": "Handover code",
+    "hi": "सुपुर्दगी कोड"
+  },
+  "corrected": {
+    "en": "Quantity corrected",
+    "hi": "मात्रा सुधारी गई"
+  },
+  "withdrawnBy": {
+    "en": "Withdrawn by the inspector: {reason}",
+    "hi": "निरीक्षक द्वारा हटाई गई: {reason}"
+  },
+  "withdrawnNoReason": {
+    "en": "Withdrawn by the inspector",
+    "hi": "निरीक्षक द्वारा हटाई गई"
+  },
+  "withdrawnNote": {
+    "en": "This entry is not counted in the seal. It stays here so the record shows every change.",
+    "hi": "यह प्रविष्टि मुहर में नहीं गिनी जाती। हर बदलाव दिखाने के लिए यह यहाँ रहती है।"
+  },
+  "receiptPhoto": {
+    "en": "Receipt photo",
+    "hi": "रसीद फ़ोटो"
+  },
+  "methodPoint": {
+    "en": "Collection point",
+    "hi": "संग्रह केंद्र"
+  },
+  "methodTruck": {
+    "en": "Suction truck",
+    "hi": "सक्शन ट्रक"
+  },
+  "methodPump": {
+    "en": "Mobile pump",
+    "hi": "मोबाइल पंप"
+  },
+  "methodCollector": {
+    "en": "Waste collector",
+    "hi": "कचरा संग्राहक"
+  },
+  "methodBin": {
+    "en": "Waste bin",
+    "hi": "कचरा डिब्बा"
+  },
+  "vehicle": {
+    "en": "Vehicle",
+    "hi": "वाहन"
+  },
+  "receivedBy": {
+    "en": "Received by",
+    "hi": "प्राप्तकर्ता"
+  },
+  "reasonNoFixedPoint": {
+    "en": "Handed over away from a plant, so the phone’s location cannot confirm it. No photo of a slip or number plate backs it up.",
+    "hi": "संयंत्र से दूर सौंपा गया, इसलिए फ़ोन की लोकेशन इसे सत्यापित नहीं कर सकती। पर्ची या नंबर प्लेट की फ़ोटो भी नहीं है।"
+  },
+  "reasonHandoverSlip": {
+    "en": "A photo of the operator’s slip or the vehicle’s number plate backs this handover.",
+    "hi": "ऑपरेटर की पर्ची या वाहन की नंबर प्लेट की फ़ोटो इस सुपुर्दगी का प्रमाण है।"
+  },
+  "reasonWasteBin": {
+    "en": "Put in a public waste bin. Nobody receives it there, so it stays Declared.",
+    "hi": "सार्वजनिक कचरा डिब्बे में डाला गया। वहाँ कोई प्राप्त नहीं करता, इसलिए यह घोषित ही रहती है।"
+  },
+  "legendTruckTitle": {
+    "en": "Handed to a truck, pump or collector",
+    "hi": "ट्रक, पंप या संग्राहक को सौंपा गया"
+  },
+  "legendTruckBody": {
+    "en": "Some boats hand their waste to a septic truck on the shore, a pump boat or a waste collector instead of a plant. Such an entry stays Declared until a photo of the operator’s slip or the vehicle’s number plate backs it up. Then it counts as Receipt. When the operator confirms it on Sagar Log, it becomes Confirmed.",
+    "hi": "कुछ नावें अपना कचरा संयंत्र के बजाय किनारे पर सेप्टिक ट्रक, पंप बोट या कचरा संग्राहक को सौंपती हैं। ऑपरेटर की पर्ची या नंबर प्लेट की फ़ोटो जुड़ने तक ऐसी प्रविष्टि घोषित रहती है। फिर यह रसीद मानी जाती है। जब ऑपरेटर सागर लॉग पर पुष्टि कर देता है, तो यह पुष्ट हो जाती है।"
+  },
+  "chainOk": {
+    "en": "Record intact",
+    "hi": "रिकॉर्ड सुरक्षित है"
+  },
+  "chainBroken": {
+    "en": "Record altered",
+    "hi": "रिकॉर्ड में बदलाव हुआ"
+  },
+  "boatChainIntact": {
+    "en": "This boat’s {count} entries are sealed and intact. Each entry is sealed to the one before it so old entries cannot be quietly changed.",
+    "hi": "इस नाव की {count} प्रविष्टियाँ मुहरबंद और सुरक्षित हैं। हर प्रविष्टि पिछली से जुड़ी है ताकि पुरानी प्रविष्टियाँ चुपचाप न बदली जा सकें।"
+  },
+  "share": {
+    "en": "Share",
+    "hi": "साझा करें"
+  },
+  "linkCopied": {
+    "en": "Link copied",
+    "hi": "लिंक कॉपी हुआ"
+  },
+  "shareFailed": {
+    "en": "Could not share the link. Copy the address from your browser.",
+    "hi": "लिंक साझा नहीं हो सका। अपने ब्राउज़र से पता कॉपी करें।"
+  },
+  "sealHelp": {
+    "en": "What does this mean?",
+    "hi": "इसका क्या मतलब है?"
+  },
+  "reportTitle": {
+    "en": "Report dumping",
+    "hi": "कचरा फेंकने की शिकायत करें"
+  },
+  "reportPrompt": {
+    "en": "Did you see waste going into the water?",
+    "hi": "क्या आपने पानी में कचरा जाते देखा?"
+  },
+  "sendReport": {
+    "en": "Send report",
+    "hi": "रिपोर्ट भेजें"
+  },
+  "reportSent": {
+    "en": "Report sent",
+    "hi": "रिपोर्ट भेजी गई"
+  },
+  "howToRead": {
+    "en": "How to read the seal",
+    "hi": "मुहर कैसे समझें"
+  },
+  "notFound": {
+    "en": "Boat not found",
+    "hi": "नाव नहीं मिली"
+  },
+  "goHome": {
+    "en": "Go to the start",
+    "hi": "शुरुआत पर जाएँ"
+  }
+}

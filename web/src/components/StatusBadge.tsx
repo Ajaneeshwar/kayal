@@ -1,7 +1,7 @@
 import type { SVGProps } from 'react';
 import type { BoatState } from '../lib/api.ts';
 import { t } from '../i18n/index.ts';
-import { useLang } from '../i18n/language.ts';
+import { FONT_CLASS, pickEntry, useLang } from '../i18n/language.ts';
 
 /**
  * A boat's state, or an entry's receiver answer. `confirmed`: the plant, truck or collector said
@@ -94,7 +94,7 @@ interface StatusBadgeProps {
 export function StatusBadge({ state, bilingual = true, className = '' }: StatusBadgeProps) {
   const lang = useLang();
   const label = t(state);
-  const mlOnly = lang === 'ml' && label.ml !== '';
+  const picked = pickEntry(label, lang);
   const both = lang === 'both' && bilingual && label.ml !== '';
   return (
     <span
@@ -103,13 +103,9 @@ export function StatusBadge({ state, bilingual = true, className = '' }: StatusB
       } ${STYLES[state]} ${className}`}
     >
       <StateIcon state={state} />
-      {mlOnly ? (
-        <span lang="ml" className="font-ml">
-          {label.ml}
-        </span>
-      ) : (
-        <span lang="en">{label.en}</span>
-      )}
+      <span lang={picked.lang} className={picked.lang !== 'en' ? FONT_CLASS[picked.lang] : undefined}>
+        {picked.text}
+      </span>
       {both && (
         <span lang="ml" className="font-normal opacity-85">
           {label.ml}

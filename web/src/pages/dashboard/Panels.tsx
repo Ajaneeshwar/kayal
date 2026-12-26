@@ -5,7 +5,7 @@ import { Select } from '../../components/Select.tsx';
 import { ShowMore, usePaged } from '../../components/ShowMore.tsx';
 import { DisputedIcon, StampIcon, StatusBadge } from '../../components/StatusBadge.tsx';
 import type { Text } from '../../i18n/index.ts';
-import { useLang, usePick } from '../../i18n/language.ts';
+import { fillText, useLang, usePick } from '../../i18n/language.ts';
 import { t } from '../../i18n/index.ts';
 import { boatsCsv, filterBoats } from '../../lib/boatTools.ts';
 import type { Boat, Custody, Entry, Facility, Operator, ReminderCall, Report } from './api.ts';
@@ -283,7 +283,7 @@ export function BoatTable({
     const url = URL.createObjectURL(new Blob([boatsCsv(filtered)], { type: 'text/csv;charset=utf-8' }));
     const a = document.createElement('a');
     a.href = url;
-    a.download = `kayal-boats-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.download = `sagar-boats-${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
@@ -297,11 +297,11 @@ export function BoatTable({
           <Select id={`${id}-state`} value={state} onChange={setState} className="mt-2" options={(['all', 'overdue', 'declared', 'verified'] as const).map((value) => ({
             value,
             label: `${pick(value === 'all' ? d('filterAll') : t(value))} (${value === 'all' ? searched.length : searched.filter((b) => b.status.state === value).length})`,
-            lang: lang === 'ml' ? 'ml' : 'en',
+            lang: lang === 'ml' || lang === 'ta' || lang === 'hi' ? lang : 'en',
           }))} />
         </div>
         <button type="button" onClick={exportCsv} className="min-h-12 rounded-control bg-gold px-4 text-small font-semibold text-teak"><Bi text={d('exportCsv')} /></button>
-        <p role="status" className="text-small text-ink-muted sm:col-span-full"><Bi text={{ en: count.en.replace('{count}', String(filtered.length)), ml: count.ml.replace('{count}', String(filtered.length)) }} /></p>
+        <p role="status" className="text-small text-ink-muted sm:col-span-full"><Bi text={fillText(count, { count: String(filtered.length) })} /></p>
       </div>
       <div className="relative overflow-x-auto px-2 pb-2">
         <table className="w-full min-w-[40rem] border-separate border-spacing-0 text-small">

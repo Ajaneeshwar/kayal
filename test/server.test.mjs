@@ -35,7 +35,7 @@ async function startServer(t, populate = async () => {}, { env = {}, preload } =
     child.once('error', reject);
     child.once('exit', (code) => reject(new Error(`Server exited with ${code}`)));
     child.stdout.on('data', (data) => {
-      if (data.toString().includes('Kayal Log is running')) resolve();
+      if (data.toString().includes('Sagar Log is running')) resolve();
     });
   });
   return `http://127.0.0.1:${port}`;

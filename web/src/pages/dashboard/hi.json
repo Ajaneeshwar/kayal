@@ -1,0 +1,358 @@
+{
+  "boatSearch": {
+    "en": "Search boats by name or registration",
+    "hi": "नाम या पंजीकरण से नाव खोजें"
+  },
+  "stateFilter": {
+    "en": "Boat state",
+    "hi": "नाव की स्थिति"
+  },
+  "filterAll": {
+    "en": "All",
+    "hi": "सभी"
+  },
+  "exportCsv": {
+    "en": "Export CSV",
+    "hi": "CSV निर्यात करें"
+  },
+  "csvName": {
+    "en": "Name",
+    "hi": "नाम"
+  },
+  "csvRegistration": {
+    "en": "Registration",
+    "hi": "पंजीकरण"
+  },
+  "csvState": {
+    "en": "State",
+    "hi": "स्थिति"
+  },
+  "csvDays": {
+    "en": "Days since counted sewage pump-out",
+    "hi": "मान्य सीवेज निकासी से बीते दिन"
+  },
+  "csvSewageDate": {
+    "en": "Counted sewage pump-out date",
+    "hi": "मान्य सीवेज निकासी तिथि"
+  },
+  "csvSewageProof": {
+    "en": "Counted sewage pump-out proof",
+    "hi": "मान्य सीवेज निकासी प्रमाण"
+  },
+  "csvSewagePlace": {
+    "en": "Counted sewage pump-out place",
+    "hi": "मान्य सीवेज निकासी स्थान"
+  },
+  "countedPumpOut": {
+    "en": "Counted sewage pump-out",
+    "hi": "मान्य सीवेज निकासी"
+  },
+  "csvSolidDate": {
+    "en": "Last solid date",
+    "hi": "पिछली ठोस कचरा तिथि"
+  },
+  "csvSolidProof": {
+    "en": "Solid proof",
+    "hi": "ठोस कचरा प्रमाण"
+  },
+  "csvSolidPlace": {
+    "en": "Solid place",
+    "hi": "ठोस कचरा स्थान"
+  },
+  "title": {
+    "en": "Inspector dashboard",
+    "hi": "निरीक्षक डैशबोर्ड"
+  },
+  "statVerified": {
+    "en": "Boats verified",
+    "hi": "सत्यापित नावें"
+  },
+  "statDeclared": {
+    "en": "Declared only",
+    "hi": "केवल घोषित"
+  },
+  "statOverdue": {
+    "en": "Boats overdue",
+    "hi": "समय सीमा पार नावें"
+  },
+  "statToday": {
+    "en": "Entries today",
+    "hi": "आज की प्रविष्टियाँ"
+  },
+  "statWeek": {
+    "en": "Entries this week",
+    "hi": "इस सप्ताह की प्रविष्टियाँ"
+  },
+  "unlinkedReport": {
+    "en": "Unlinked report",
+    "hi": "असंबद्ध रिपोर्ट"
+  },
+  "statReports": {
+    "en": "Open reports",
+    "hi": "खुली रिपोर्टें"
+  },
+  "statConfirmed": {
+    "en": "Handovers confirmed",
+    "hi": "पुष्ट सुपुर्दगी"
+  },
+  "mapTitle": {
+    "en": "Collection points and recent entries",
+    "hi": "संग्रह केंद्र और हालिया प्रविष्टियाँ"
+  },
+  "boatsTitle": {
+    "en": "Boats, longest wait first",
+    "hi": "नावें, सबसे लंबे इंतज़ार से पहले"
+  },
+  "feedTitle": {
+    "en": "Live log",
+    "hi": "लाइव लॉग"
+  },
+  "pointsTitle": {
+    "en": "Collection points",
+    "hi": "संग्रह केंद्र"
+  },
+  "reportsTitle": {
+    "en": "Tourist reports",
+    "hi": "पर्यटक रिपोर्टें"
+  },
+  "addBoat": {
+    "en": "Add boat",
+    "hi": "नाव जोड़ें"
+  },
+  "addPoint": {
+    "en": "Add collection point",
+    "hi": "संग्रह केंद्र जोड़ें"
+  },
+  "qrCodes": {
+    "en": "QR codes",
+    "hi": "QR कोड"
+  },
+  "open": {
+    "en": "Open now",
+    "hi": "अभी खुला"
+  },
+  "closed": {
+    "en": "Closed now",
+    "hi": "अभी बंद"
+  },
+  "chainOk": {
+    "en": "Chain intact",
+    "hi": "श्रृंखला सुरक्षित"
+  },
+  "chainBroken": {
+    "en": "Chain broken",
+    "hi": "श्रृंखला टूटी हुई"
+  },
+  "crewLink": {
+    "en": "Crew link",
+    "hi": "चालक दल लिंक"
+  },
+  "publicRecord": {
+    "en": "Public record",
+    "hi": "सार्वजनिक रिकॉर्ड"
+  },
+  "signOut": {
+    "en": "Sign out",
+    "hi": "साइन आउट"
+  },
+  "methodTruck": {
+    "en": "Suction truck",
+    "hi": "सक्शन ट्रक"
+  },
+  "methodPump": {
+    "en": "Mobile pump",
+    "hi": "मोबाइल पंप"
+  },
+  "methodCollector": {
+    "en": "Waste collector",
+    "hi": "कचरा संग्राहक"
+  },
+  "methodBin": {
+    "en": "Waste bin",
+    "hi": "कचरा डिब्बा"
+  },
+  "receivedBy": {
+    "en": "Received by",
+    "hi": "प्राप्तकर्ता"
+  },
+  "feedReceived": {
+    "en": "{name} received {quantity}",
+    "hi": "{name} को {quantity} मिला"
+  },
+  "feedReceivedNoQty": {
+    "en": "{name} confirmed receiving it",
+    "hi": "{name} ने प्राप्ति की पुष्टि की"
+  },
+  "feedNotReceived": {
+    "en": "{name} says it did not arrive",
+    "hi": "{name} ने कहा कि यह नहीं पहुँचा"
+  },
+  "custodyTitle": {
+    "en": "Trucks: picked up vs delivered",
+    "hi": "ट्रक: उठाया बनाम पहुँचाया"
+  },
+  "custodyVehicle": {
+    "en": "Vehicle",
+    "hi": "वाहन"
+  },
+  "custodyPicked": {
+    "en": "Picked up",
+    "hi": "उठाया गया"
+  },
+  "custodyDelivered": {
+    "en": "Delivered",
+    "hi": "पहुँचाया गया"
+  },
+  "custodyGap": {
+    "en": "Gap",
+    "hi": "अंतर"
+  },
+  "custodyNoGap": {
+    "en": "None",
+    "hi": "कोई नहीं"
+  },
+  "custodyGapLine": {
+    "en": "{litres} litres picked up from boats are not accounted for at a plant.",
+    "hi": "नावों से उठाया गया {litres} लीटर किसी संयंत्र में दर्ज नहीं है।"
+  },
+  "custodyEmpty": {
+    "en": "No trucks or pump boats are registered yet.",
+    "hi": "अभी तक कोई ट्रक या पंप बोट पंजीकृत नहीं है।"
+  },
+  "withdraw": {
+    "en": "Withdraw entry",
+    "hi": "प्रविष्टि हटाएँ"
+  },
+  "withdrawTitle": {
+    "en": "Withdraw this entry from {boat}?",
+    "hi": "क्या {boat} से यह प्रविष्टि हटाएँ?"
+  },
+  "withdrawBody": {
+    "en": "The entry stays in the record, struck through, with your reason beside it. It stops counting toward the boat’s status. You cannot undo this.",
+    "hi": "प्रविष्टि आपके कारण के साथ रिकॉर्ड में कटी हुई रहेगी। यह नाव की स्थिति में नहीं गिनी जाएगी। इसे वापस नहीं किया जा सकता।"
+  },
+  "withdrawReason": {
+    "en": "Reason",
+    "hi": "कारण"
+  },
+  "withdrawReasonHint": {
+    "en": "Shown on the boat’s public record. Up to 200 characters.",
+    "hi": "नाव के सार्वजनिक रिकॉर्ड पर दिखेगा। अधिकतम 200 अक्षर।"
+  },
+  "withdrawSuggestion": {
+    "en": "Test entry",
+    "hi": "परीक्षण प्रविष्टि"
+  },
+  "withdrawn": {
+    "en": "Withdrawn",
+    "hi": "हटाई गई"
+  },
+  "withdrawnToast": {
+    "en": "Entry withdrawn",
+    "hi": "प्रविष्टि हटाई गई"
+  },
+  "withdrawnToastBody": {
+    "en": "It no longer counts toward {boat}’s status.",
+    "hi": "यह अब {boat} की स्थिति में नहीं गिनी जाती।"
+  },
+  "cancel": {
+    "en": "Cancel",
+    "hi": "रद्द करें"
+  },
+  "callOwner": {
+    "en": "Call owner",
+    "hi": "मालिक को कॉल करें"
+  },
+  "callTitle": {
+    "en": "Call the owner of {boat}?",
+    "hi": "क्या {boat} के मालिक को कॉल करें?"
+  },
+  "callBody": {
+    "en": "Sagar Log phones the owner and plays a recorded pump-out reminder. The phone rings as soon as you start the call.",
+    "hi": "सागर लॉग मालिक को कॉल करके रिकॉर्ड किया गया रिमाइंडर सुनाता है। कॉल शुरू होते ही फ़ोन बजता है।"
+  },
+  "callMessage": {
+    "en": "What the call says",
+    "hi": "कॉल का संदेश"
+  },
+  "callMessageNote": {
+    "en": "The owner’s name is added at the start. A Malayalam call says the same in Malayalam.",
+    "hi": "शुरुआत में मालिक का नाम जोड़ा जाता है। मलयालम कॉल यही संदेश मलयालम में सुनाती है।"
+  },
+  "callLanguage": {
+    "en": "Language of the call",
+    "hi": "कॉल की भाषा"
+  },
+  "callMalayalam": {
+    "en": "Malayalam",
+    "hi": "मलयालम"
+  },
+  "callEnglish": {
+    "en": "English",
+    "hi": "अंग्रेज़ी"
+  },
+  "callStart": {
+    "en": "Start the call",
+    "hi": "कॉल शुरू करें"
+  },
+  "callCalling": {
+    "en": "Calling {number}",
+    "hi": "{number} पर कॉल हो रही है"
+  },
+  "callCallingBody": {
+    "en": "The phone service accepted the call. The owner’s phone should ring within a minute.",
+    "hi": "फ़ोन सेवा ने कॉल स्वीकार कर ली है। एक मिनट में मालिक का फ़ोन बजना चाहिए।"
+  },
+  "callDone": {
+    "en": "Done",
+    "hi": "हो गया"
+  },
+  "callAgo": {
+    "en": "Called {ago}",
+    "hi": "{ago} कॉल की गई"
+  },
+  "callWait": {
+    "en": "A call was placed a moment ago. Try again in {seconds} seconds.",
+    "hi": "अभी-अभी एक कॉल की गई थी। {seconds} सेकंड बाद फिर से कोशिश करें।"
+  },
+  "callNotSetUp": {
+    "en": "Calling is not set up on this server.",
+    "hi": "इस सर्वर पर कॉलिंग सेट अप नहीं है।"
+  },
+  "callFailed": {
+    "en": "The phone service did not take the call. Try again in a minute.",
+    "hi": "फ़ोन सेवा ने कॉल स्वीकार नहीं की। एक मिनट बाद फिर से कोशिश करें।"
+  },
+  "addReceiver": {
+    "en": "Add receiver",
+    "hi": "प्राप्तकर्ता जोड़ें"
+  },
+  "receiversTitle": {
+    "en": "Receivers",
+    "hi": "प्राप्तकर्ता"
+  },
+  "receiversMeta": {
+    "en": "Who can confirm a handover",
+    "hi": "सुपुर्दगी की पुष्टि कौन कर सकता है"
+  },
+  "receiversEmpty": {
+    "en": "No receivers yet. Add a plant desk, truck or collector so they can confirm handovers.",
+    "hi": "अभी कोई प्राप्तकर्ता नहीं है। पुष्टि के लिए संयंत्र डेस्क, ट्रक या संग्राहक जोड़ें।"
+  },
+  "receiverPlant": {
+    "en": "Plant desk",
+    "hi": "संयंत्र डेस्क"
+  },
+  "receiverPump": {
+    "en": "Pump boat",
+    "hi": "पंप बोट"
+  },
+  "receiverAdded": {
+    "en": "{name} can now confirm handovers",
+    "hi": "{name} अब सुपुर्दगी की पुष्टि कर सकते हैं"
+  },
+  "receiverCodeNote": {
+    "en": "Give this sign-in code to the receiver now. Sagar Log does not show it again.",
+    "hi": "यह साइन-इन कोड अभी प्राप्तकर्ता को दे दें। सागर लॉग इसे दोबारा नहीं दिखाता।"
+  }
+}

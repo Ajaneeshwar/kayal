@@ -243,7 +243,7 @@ export const Icon = {
   ),
 };
 
-/** Relative time in English and in Malayalam from Intl, beside each other in the mixed setting. */
+/** Relative time in English, Malayalam, Tamil and Hindi from Intl. */
 export function ago(iso: string, now: number): Pair {
   const minutes = Math.round((Date.parse(iso) - now) / 60_000);
   const fmt = (locale: string) => {
@@ -253,7 +253,7 @@ export function ago(iso: string, now: number): Pair {
     if (minutes > -1440) return rtf.format(Math.round(minutes / 60), 'hour');
     return rtf.format(Math.round(minutes / 1440), 'day');
   };
-  return { en: fmt('en'), ml: fmt('ml') };
+  return { en: fmt('en'), ml: fmt('ml'), ta: fmt('ta'), hi: fmt('hi') };
 }
 
 const clock = new Intl.DateTimeFormat('en-IN', { hour: '2-digit', minute: '2-digit', hour12: false });

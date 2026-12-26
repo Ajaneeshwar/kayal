@@ -30,7 +30,7 @@ async function load() {
     const { boat, entries } = await api(`/api/boats/${encodeURIComponent(boatId)}`);
     const hero = heroText(boat.status);
     const solid = boat.status.lastSolid;
-    document.title = `Kayal Log: ${boat.name}`;
+    document.title = `Sagar Log: ${boat.name}`;
     $('hero').className = `hero ${hero.tone}`;
     $('hero').innerHTML = `
       <p class="small">${esc(boat.name)} · ${esc(boat.registration)}</p>

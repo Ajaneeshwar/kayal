@@ -1,0 +1,374 @@
+{
+  "signInTitle": {
+    "en": "Confirm the waste you received",
+    "hi": "प्राप्त कचरे की पुष्टि करें"
+  },
+  "signInBody": {
+    "en": "For treatment plants, suction trucks, pump boats and waste collectors. Your confirmation is the strongest proof on a boat’s record.",
+    "hi": "शोधन संयंत्रों, सक्शन ट्रकों, पंप बोटों और कचरा संग्राहकों के लिए। आपकी पुष्टि नाव के रिकॉर्ड पर सबसे मज़बूत प्रमाण है।"
+  },
+  "scannedNote": {
+    "en": "Sign in to confirm the handover you scanned.",
+    "hi": "स्कैन की गई सुपुर्दगी की पुष्टि के लिए साइन इन करें।"
+  },
+  "whoAreYou": {
+    "en": "Who are you?",
+    "hi": "आप कौन हैं?"
+  },
+  "codeLabel": {
+    "en": "Your code",
+    "hi": "आपका कोड"
+  },
+  "continue": {
+    "en": "Continue",
+    "hi": "आगे बढ़ें"
+  },
+  "codeWrong": {
+    "en": "That code is wrong. Check it and try again.",
+    "hi": "यह कोड गलत है। जाँच करें और फिर से कोशिश करें।"
+  },
+  "codeEmpty": {
+    "en": "Enter your code first.",
+    "hi": "पहले अपना कोड दर्ज करें।"
+  },
+  "pickFirst": {
+    "en": "Pick your name first.",
+    "hi": "पहले अपना नाम चुनें।"
+  },
+  "noOperators": {
+    "en": "No receivers are registered yet. Ask the inspector to add you.",
+    "hi": "अभी कोई प्राप्तकर्ता पंजीकृत नहीं है। खुद को जोड़ने के लिए निरीक्षक से कहें।"
+  },
+  "loadFail": {
+    "en": "Could not reach Sagar Log. Check your connection and try again.",
+    "hi": "सागर लॉग से संपर्क नहीं हो सका। कनेक्शन जाँचें और फिर से कोशिश करें।"
+  },
+  "tryAgain": {
+    "en": "Try again",
+    "hi": "फिर से कोशिश करें"
+  },
+  "demoNote": {
+    "en": "This is a synthetic demo sign-in, not a real account.",
+    "hi": "यह एक सिंथेटिक डेमो साइन-इन है, असली खाता नहीं।"
+  },
+  "signOut": {
+    "en": "Sign out",
+    "hi": "साइन आउट"
+  },
+  "signedOut": {
+    "en": "Your code no longer works. Sign in again.",
+    "hi": "आपका कोड अब काम नहीं करता। फिर से साइन इन करें।"
+  },
+  "groupPlant": {
+    "en": "Treatment plants",
+    "hi": "शोधन संयंत्र"
+  },
+  "groupTruck": {
+    "en": "Suction trucks",
+    "hi": "सक्शन ट्रक"
+  },
+  "groupPump": {
+    "en": "Mobile pump boats",
+    "hi": "मोबाइल पंप बोट"
+  },
+  "groupCollector": {
+    "en": "Waste collectors",
+    "hi": "कचरा संग्राहक"
+  },
+  "typePlant": {
+    "en": "Treatment plant",
+    "hi": "शोधन संयंत्र"
+  },
+  "typeTruck": {
+    "en": "Suction truck",
+    "hi": "सक्शन ट्रक"
+  },
+  "typePump": {
+    "en": "Mobile pump boat",
+    "hi": "मोबाइल पंप बोट"
+  },
+  "typeCollector": {
+    "en": "Waste collector",
+    "hi": "कचरा संग्राहक"
+  },
+  "byCodeTitle": {
+    "en": "Have a handover code?",
+    "hi": "क्या आपके पास सुपुर्दगी कोड है?"
+  },
+  "byCodeHelp": {
+    "en": "The crew’s phone shows a 6-character code after they log a handover.",
+    "hi": "सुपुर्दगी दर्ज करने के बाद चालक दल के फ़ोन पर 6 अक्षरों का कोड दिखता है।"
+  },
+  "byCodeLabel": {
+    "en": "Handover code",
+    "hi": "सुपुर्दगी कोड"
+  },
+  "find": {
+    "en": "Find",
+    "hi": "खोजें"
+  },
+  "codeFormat": {
+    "en": "A handover code has 6 letters and numbers, as shown on the crew’s phone.",
+    "hi": "सुपुर्दगी कोड में 6 अक्षर और अंक होते हैं, जैसा चालक दल के फ़ोन पर दिखता है।"
+  },
+  "codeNotFound": {
+    "en": "That code does not match any handover. Check the code on the crew’s phone.",
+    "hi": "यह कोड किसी सुपुर्दगी से मेल नहीं खाता। चालक दल के फ़ोन पर कोड जाँचें।"
+  },
+  "waitingTitle": {
+    "en": "Waiting for you",
+    "hi": "आपकी पुष्टि का इंतज़ार"
+  },
+  "waitingHelp": {
+    "en": "Handovers from the last 3 days that you can confirm. Newest first.",
+    "hi": "पिछले 3 दिनों की सुपुर्दगियाँ जिनकी आप पुष्टि कर सकते हैं। सबसे नई पहले।"
+  },
+  "refresh": {
+    "en": "Refresh",
+    "hi": "ताज़ा करें"
+  },
+  "updated": {
+    "en": "Last updated",
+    "hi": "पिछला अपडेट"
+  },
+  "refreshFailed": {
+    "en": "Could not refresh. This is the last list we loaded.",
+    "hi": "ताज़ा नहीं हो सका। यह पिछली लोड की गई सूची है।"
+  },
+  "emptyTitle": {
+    "en": "Nothing is waiting",
+    "hi": "कुछ भी लंबित नहीं है"
+  },
+  "emptyBody": {
+    "en": "When a boat crew logs a handover to you, it appears here within seconds. You can also type the code from the crew’s phone.",
+    "hi": "जब कोई नाव आपके लिए सुपुर्दगी दर्ज करती है, तो वह कुछ सेकंड में यहाँ दिखती है। आप कोड भी टाइप कर सकते हैं।"
+  },
+  "checkAndConfirm": {
+    "en": "Check and confirm",
+    "hi": "जाँचें और पुष्टि करें"
+  },
+  "back": {
+    "en": "Back to the list",
+    "hi": "सूची पर लौटें"
+  },
+  "handoverFrom": {
+    "en": "Boat",
+    "hi": "नाव"
+  },
+  "waste": {
+    "en": "Waste",
+    "hi": "कचरा"
+  },
+  "crewSaid": {
+    "en": "Crew said",
+    "hi": "चालक दल ने कहा"
+  },
+  "how": {
+    "en": "How",
+    "hi": "माध्यम"
+  },
+  "vehicle": {
+    "en": "Vehicle",
+    "hi": "वाहन"
+  },
+  "namedReceiver": {
+    "en": "Receiver named",
+    "hi": "दर्ज प्राप्तकर्ता"
+  },
+  "when": {
+    "en": "When",
+    "hi": "कब"
+  },
+  "proofNow": {
+    "en": "Proof now",
+    "hi": "अभी का प्रमाण"
+  },
+  "notSaid": {
+    "en": "Not said",
+    "hi": "नहीं बताया"
+  },
+  "kindSewage": {
+    "en": "Toilet tank waste",
+    "hi": "शौचालय टैंक कचरा"
+  },
+  "kindSolid": {
+    "en": "Nets, gear and dry waste",
+    "hi": "जाल, मछली पकड़ने के उपकरण और सूखा कचरा"
+  },
+  "kindOil": {
+    "en": "Used engine oil",
+    "hi": "पुराना इंजन ऑयल"
+  },
+  "methodPoint": {
+    "en": "At a collection point",
+    "hi": "संग्रह केंद्र पर"
+  },
+  "methodTruck": {
+    "en": "Suction truck",
+    "hi": "सक्शन ट्रक"
+  },
+  "methodPump": {
+    "en": "Mobile pump boat",
+    "hi": "मोबाइल पंप बोट"
+  },
+  "methodCollector": {
+    "en": "Waste collector",
+    "hi": "कचरा संग्राहक"
+  },
+  "methodBin": {
+    "en": "Waste bin",
+    "hi": "कचरा डिब्बा"
+  },
+  "levelDeclared": {
+    "en": "Declared",
+    "hi": "घोषित"
+  },
+  "levelLocation": {
+    "en": "Location",
+    "hi": "लोकेशन"
+  },
+  "levelReceipt": {
+    "en": "Receipt",
+    "hi": "रसीद"
+  },
+  "levelConfirmed": {
+    "en": "Confirmed",
+    "hi": "पुष्ट"
+  },
+  "qtyLabel": {
+    "en": "Quantity you received",
+    "hi": "प्राप्त मात्रा"
+  },
+  "qtyHelp": {
+    "en": "Change it if you received a different amount.",
+    "hi": "यदि आपको अलग मात्रा मिली हो तो इसे बदलें।"
+  },
+  "qtyInvalid": {
+    "en": "Enter the quantity as a number with its unit, such as 300 litres.",
+    "hi": "मात्रा संख्या और इकाई के साथ लिखें, जैसे 300 litres।"
+  },
+  "noteLabel": {
+    "en": "Comments (optional)",
+    "hi": "टिप्पणी (वैकल्पिक)"
+  },
+  "comments": {
+    "en": "Comments",
+    "hi": "टिप्पणी"
+  },
+  "received": {
+    "en": "Confirm received",
+    "hi": "प्राप्ति की पुष्टि करें"
+  },
+  "notReceived": {
+    "en": "Not received",
+    "hi": "नहीं मिला"
+  },
+  "disputeTitle": {
+    "en": "Report this handover as not received?",
+    "hi": "क्या इस सुपुर्दगी को 'नहीं मिला' दर्ज करें?"
+  },
+  "disputeBody": {
+    "en": "The boat’s public record will show that you did not receive this waste, and the entry stays at Declared. You cannot change this answer later.",
+    "hi": "नाव के सार्वजनिक रिकॉर्ड पर दिखेगा कि आपको यह कचरा नहीं मिला और प्रविष्टि घोषित रहेगी। इसे बाद में बदला नहीं जा सकता।"
+  },
+  "disputeNoteLabel": {
+    "en": "What happened? (optional)",
+    "hi": "क्या हुआ? (वैकल्पिक)"
+  },
+  "disputeConfirm": {
+    "en": "Confirm not received",
+    "hi": "नहीं मिला की पुष्टि करें"
+  },
+  "cancel": {
+    "en": "Cancel",
+    "hi": "रद्द करें"
+  },
+  "doneTitle": {
+    "en": "Handover confirmed",
+    "hi": "सुपुर्दगी की पुष्टि हुई"
+  },
+  "doneBody": {
+    "en": "Your confirmation is now on the boat’s public record. Confirmed is the strongest proof level.",
+    "hi": "आपकी पुष्टि अब नाव के सार्वजनिक रिकॉर्ड पर है। पुष्ट सबसे मज़बूत प्रमाण स्तर है।"
+  },
+  "doneReceived": {
+    "en": "You received",
+    "hi": "आपको मिला"
+  },
+  "disputedTitle": {
+    "en": "Recorded as not received",
+    "hi": "नहीं मिला के रूप में दर्ज"
+  },
+  "disputedBody": {
+    "en": "The boat’s public record shows your answer. The entry stays at Declared.",
+    "hi": "नाव के सार्वजनिक रिकॉर्ड पर आपका जवाब दिखता है। प्रविष्टि घोषित रहती है।"
+  },
+  "seeRecord": {
+    "en": "See the boat’s record",
+    "hi": "नाव का रिकॉर्ड देखें"
+  },
+  "alreadyConfirmed": {
+    "en": "Already confirmed",
+    "hi": "पहले ही पुष्ट"
+  },
+  "alreadyConfirmedBody": {
+    "en": "{name} confirmed this handover.",
+    "hi": "{name} ने इस सुपुर्दगी की पुष्टि कर दी है।"
+  },
+  "alreadyDisputed": {
+    "en": "Already reported as not received",
+    "hi": "पहले ही 'नहीं मिला' दर्ज"
+  },
+  "alreadyDisputedBody": {
+    "en": "{name} reported that this waste did not arrive.",
+    "hi": "{name} ने बताया कि यह कचरा नहीं पहुँचा।"
+  },
+  "conflict": {
+    "en": "Another answer is already recorded for this handover.",
+    "hi": "इस सुपुर्दगी के लिए पहले ही दूसरा जवाब दर्ज है।"
+  },
+  "forbidden": {
+    "en": "You cannot confirm this handover. It names a different plant or vehicle, or it is more than 3 days old.",
+    "hi": "आप इसकी पुष्टि नहीं कर सकते। इसमें अलग संयंत्र या वाहन है, या यह 3 दिन से पुरानी है।"
+  },
+  "notFound": {
+    "en": "Could not find that handover. It may be more than 3 days old.",
+    "hi": "वह सुपुर्दगी नहीं मिली। संभव है यह 3 दिन से पुरानी हो।"
+  },
+  "saveFailed": {
+    "en": "Could not save your answer. Check your connection and try again.",
+    "hi": "आपका जवाब सेव नहीं हो सका। कनेक्शन जाँचें और फिर से कोशिश करें।"
+  },
+  "unloadTitle": {
+    "en": "Truck unloaded here",
+    "hi": "ट्रक यहाँ खाली हुआ"
+  },
+  "unloadHelp": {
+    "en": "Record a suction truck that emptied its tank at your plant.",
+    "hi": "अपने संयंत्र में टैंक खाली करने वाले सक्शन ट्रक को दर्ज करें।"
+  },
+  "unloadVehicle": {
+    "en": "Vehicle number",
+    "hi": "वाहन नंबर"
+  },
+  "unloadQty": {
+    "en": "Quantity unloaded",
+    "hi": "खाली की गई मात्रा"
+  },
+  "unloadSave": {
+    "en": "Save this unload",
+    "hi": "इसे सेव करें"
+  },
+  "unloadDone": {
+    "en": "Unload recorded",
+    "hi": "उतराई दर्ज हुई"
+  },
+  "unloadFailed": {
+    "en": "Could not record the unload. Check the vehicle number and quantity, then try again.",
+    "hi": "उतराई दर्ज नहीं हो सकी। वाहन नंबर और मात्रा जाँचें और फिर से कोशिश करें।"
+  },
+  "unloadUnknownVehicle": {
+    "en": "This vehicle is not registered with Sagar Log. Check the number plate.",
+    "hi": "यह वाहन सागर लॉग में पंजीकृत नहीं है। नंबर प्लेट जाँचें।"
+  }
+}

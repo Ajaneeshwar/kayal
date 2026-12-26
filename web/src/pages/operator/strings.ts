@@ -1,10 +1,8 @@
 /*
   English source strings for the operator page (/operator), where a plant desk, a suction truck, a
-  pump boat or a waste collector confirms a handover. The Malayalam lives in ./ml.json and comes
-  from sarvam-translate:v1. After adding or changing a string, deploy, then on the laptop run:
-    ssh gon 'cd ~/hackathoni && node web/src/pages/operator/translate.mjs'
-    scp gon:hackathoni/web/src/pages/operator/ml.json web/src/pages/operator/
-  Never write Malayalam by hand. This file must stay plain data (Node strips the types).
+  pump boat or a waste collector confirms a handover. Translations live in ml.json, ta.json and
+  hi.json beside this file. Each entry stores the English source text it translates; stale entries
+  are dropped automatically. This file must stay plain data (Node strips the types).
 */
 export const en = {
   signInTitle: 'Confirm the waste you received',
@@ -17,7 +15,7 @@ export const en = {
   codeEmpty: 'Enter your code first.',
   pickFirst: 'Pick your name first.',
   noOperators: 'No receivers are registered yet. Ask the inspector to add you.',
-  loadFail: 'Could not reach Kayal Log. Check your connection and try again.',
+  loadFail: 'Could not reach Sagar Log. Check your connection and try again.',
   tryAgain: 'Try again',
   demoNote: 'This is a synthetic demo sign-in, not a real account.',
   signOut: 'Sign out',
@@ -60,7 +58,7 @@ export const en = {
   notSaid: 'Not said',
 
   kindSewage: 'Toilet tank waste',
-  kindSolid: 'Dry waste',
+  kindSolid: 'Nets, gear and dry waste',
   kindOil: 'Used engine oil',
   methodPoint: 'At a collection point',
   methodTruck: 'Suction truck',
@@ -109,7 +107,7 @@ export const en = {
   unloadSave: 'Save this unload',
   unloadDone: 'Unload recorded',
   unloadFailed: 'Could not record the unload. Check the vehicle number and quantity, then try again.',
-  unloadUnknownVehicle: 'This vehicle is not registered with Kayal Log. Check the number plate.',
+  unloadUnknownVehicle: 'This vehicle is not registered with Sagar Log. Check the number plate.',
 } as const;
 
 export type OperatorKey = keyof typeof en;

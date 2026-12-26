@@ -4,7 +4,7 @@ import { AccessNotice } from '../../components/AccessNotice.tsx';
 import { AnimatePresence, motion } from 'motion/react';
 import { LanguageSwitch } from '../../components/LanguageSwitch.tsx';
 import { StatusBadge } from '../../components/StatusBadge.tsx';
-import { pick, useLang, usePick } from '../../i18n/language.ts';
+import { FONT_CLASS, pick, pickEntry, useLang, usePick } from '../../i18n/language.ts';
 import { rememberCrewBoat } from '../../lib/api.ts';
 import {
   ApiError,
@@ -479,6 +479,7 @@ function Crew({ boatId }: { boatId: string }) {
 function SideButton({ icon, k, aria, onClick, disabled = false }: { icon: ReactNode; k: CrewKey; aria?: CrewKey; onClick: () => void; disabled?: boolean }) {
   const lang = useLang();
   const label = t(k);
+  const picked = pickEntry(label, lang);
   return (
     <button
       type="button"
@@ -501,8 +502,8 @@ function SideButton({ icon, k, aria, onClick, disabled = false }: { icon: ReactN
             <span lang="en" className="text-[0.75rem] text-ink-inverse-muted">{label.en}</span>
           </>
         ) : (
-          <span lang={lang === 'ml' && label.ml ? 'ml' : 'en'} className={`whitespace-nowrap text-caption text-ink-inverse ${lang === 'ml' && label.ml ? 'font-ml' : ''}`}>
-            {pick(label, lang)}
+          <span lang={picked.lang} className={`whitespace-nowrap text-caption text-ink-inverse ${picked.lang !== 'en' ? FONT_CLASS[picked.lang] : ''}`}>
+            {picked.text}
           </span>
         )}
       </span>

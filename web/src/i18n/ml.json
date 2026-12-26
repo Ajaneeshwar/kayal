@@ -48,8 +48,8 @@
     "ml": "പറയുക"
   },
   "sayBody": {
-    "en": "The crew says in Malayalam which waste they handed over, and where.",
-    "ml": "മലയാളത്തിൽ, ജീവനക്കാർ ഏത് തരത്തിലുള്ള മാലിന്യമാണ് കൈമാറിയതെന്നും എവിടെയാണ് കൈമാറിയതെന്നും പറയുന്നു."
+    "en": "The crew speaks in their own Indian language about which waste they handed over, and where.",
+    "ml": "തങ്ങളുടെ സ്വന്തം ഇന്ത്യൻ ഭാഷയിൽ, ജീവനക്കാർ ഏത് തരത്തിലുള്ള മാലിന്യമാണ് കൈമാറിയതെന്നും എവിടെയാണ് കൈമാറിയതെന്നും പറയുന്നു."
   },
   "proveTitle": {
     "en": "Prove it",
@@ -92,16 +92,16 @@
     "ml": "ഹാക്കത്തോൺ പങ്കാളി"
   },
   "partnerSarvamNote": {
-    "en": "Runs speech, translation, Bulbul v4 Flash voice and model hosting in Kayal Log",
-    "ml": "കായൽ ലോഗിലെ സംഭാഷണം, വിവർത്തനം, ബുൾബുൾ v4 ഫ്ലാഷ് ശബ്ദം, മോഡൽ ഹോസ്റ്റിംഗ് എന്നിവ പ്രവർത്തിപ്പിക്കുന്നു."
+    "en": "Runs speech, translation, Bulbul v4 Flash voice and model hosting in Sagar Log",
+    "ml": "സാഗർ ലോഗിലെ സംഭാഷണം, വിവർത്തനം, ബുൾബുൾ v4 ഫ്ലാഷ് ശബ്ദം, മോഡൽ ഹോസ്റ്റിംഗ് എന്നിവ പ്രവർത്തിപ്പിക്കുന്നു."
   },
   "signinTitle": {
     "en": "Choose your door",
     "ml": "നിങ്ങളുടെ വാതിൽ തിരഞ്ഞെടുക്കുക"
   },
   "signinSheetTitle": {
-    "en": "Sign in to Kayal Log",
-    "ml": "കയാൽ ലോഗിന് സൈൻ ഇൻ ചെയ്യുക"
+    "en": "Sign in to Sagar Log",
+    "ml": "സാഗർ ലോഗിന് സൈൻ ഇൻ ചെയ്യുക"
   },
   "close": {
     "en": "Close",
@@ -179,6 +179,14 @@
     "en": "Everything in Malayalam",
     "ml": "എല്ലാം മലയാളത്തിൽ"
   },
+  "langTaNote": {
+    "en": "Everything in Tamil",
+    "ml": "എല്ലാം തമിഴിൽ"
+  },
+  "langHiNote": {
+    "en": "Everything in Hindi",
+    "ml": "എല്ലാം ഹിന്ദിയിൽ"
+  },
   "langBothNote": {
     "en": "English, with Malayalam beside it",
     "ml": "ഇംഗ്ലീഷ്, അതിനൊപ്പം മലയാളം"
@@ -252,11 +260,11 @@
     "ml": "ആ സ്വീകർത്താവ് ഇനി രജിസ്റ്റർ ചെയ്തിട്ടില്ല. നിങ്ങളുടെ പേര് വീണ്ടും തിരഞ്ഞെടുക്കുക."
   },
   "receiverOffline": {
-    "en": "Could not reach Kayal Log. Check the connection and try again.",
-    "ml": "കായൽ ലോഗിൽ എത്താൻ കഴിഞ്ഞില്ല. കണക്ഷൻ പരിശോധിച്ച ശേഷം വീണ്ടും ശ്രമിക്കുക."
+    "en": "Could not reach Sagar Log. Check the connection and try again.",
+    "ml": "സാഗർ ലോഗിൽ എത്താൻ കഴിഞ്ഞില്ല. കണക്ഷൻ പരിശോധിച്ച ശേഷം വീണ്ടും ശ്രമിക്കുക."
   },
   "receiverSlow": {
-    "en": "Kayal Log took too long to answer. Check the connection and try again.",
-    "ml": "കായൽ ലോഗ് മറുപടി നൽകാൻ വൈകി. കണക്ഷൻ പരിശോധിച്ച ശേഷം വീണ്ടും ശ്രമിക്കുക."
+    "en": "Sagar Log took too long to answer. Check the connection and try again.",
+    "ml": "സാഗർ ലോഗ് മറുപടി നൽകാൻ വൈകി. കണക്ഷൻ പരിശോധിച്ച ശേഷം വീണ്ടും ശ്രമിക്കുക."
   }
 }

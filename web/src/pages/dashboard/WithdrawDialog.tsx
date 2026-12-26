@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { Bi } from '../../components/Bi.tsx';
 import { Button } from '../../components/Button.tsx';
-import { usePick } from '../../i18n/language.ts';
+import { fillText, usePick } from '../../i18n/language.ts';
 import { ApiError, voidEntry, type Entry } from './api.ts';
 import { Dialog, FormError, inputClass } from './Dialog.tsx';
 import { KIND_LABELS, ago } from './format.ts';
@@ -55,11 +55,10 @@ export function WithdrawDialog({
   }
 
   const title = d('withdrawTitle');
-  const fill = (s: string) => s.replace('{boat}', boatName);
   const summary = [KIND_LABELS[entry.kind], entry.quantity, ago(entry.at)].filter(Boolean).join(' · ');
 
   return (
-    <Dialog title={{ en: fill(title.en), ml: fill(title.ml) }} subtitle={summary} onClose={onClose}>
+    <Dialog title={fillText(title, { boat: boatName })} subtitle={summary} onClose={onClose}>
       <form onSubmit={submit} className="space-y-4">
         <Bi as="p" text={d('withdrawBody')} className="text-small text-ink" mlClassName="mt-1 text-ink-muted" />
         <label className="block">

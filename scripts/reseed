@@ -32,4 +32,4 @@ for (const { photo } of sampleRecords) {
 }
 
 await unlink(dbFile);
-console.log('Reset complete. Start Kayal Log to load fresh sample data.');
+console.log('Reset complete. Start Sagar Log to load fresh sample data.');

@@ -54,6 +54,16 @@
     line-height: 1.6;
   }
 
+  [lang='ta'] {
+    font-family: var(--font-ta);
+    line-height: 1.6;
+  }
+
+  [lang='hi'] {
+    font-family: var(--font-hi);
+    line-height: 1.6;
+  }
+
   h1,
   h2,
   h3 {

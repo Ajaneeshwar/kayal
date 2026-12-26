@@ -5,7 +5,7 @@ import { Button } from '../../components/Button.tsx';
 import { Card } from '../../components/Card.tsx';
 import { StatusBadge } from '../../components/StatusBadge.tsx';
 import { Select } from '../../components/Select.tsx';
-import { usePick } from '../../i18n/language.ts';
+import { fillText, usePick } from '../../i18n/language.ts';
 import { goTo, lastCrewBoat, rememberCrewBoat, saveAdminPin, signInInspector, type Boat } from '../../lib/api.ts';
 import { usePageRestore } from '../../lib/usePageRestore.ts';
 import type { BoatsState } from '../../lib/useBoats.ts';
@@ -162,7 +162,7 @@ export function InspectorDoor() {
         <div id={`${id}-msg`} role="alert" className="min-h-0 text-small text-overdue">
           {state === 'wrong' && <Bi k="pinWrong" as="p" className="mt-2" mlClassName="mt-0.5" />}
           {state === 'empty' && <p className="mt-2">Enter the PIN first.</p>}
-          {state === 'error' && <p className="mt-2">Could not reach Kayal Log. Check the connection and try again.</p>}
+          {state === 'error' && <p className="mt-2">Could not reach Sagar Log. Check the connection and try again.</p>}
         </div>
         <Button type="submit" variant="secondary" block busy={state === 'busy'} className="mt-4">
           <Bi k="signIn" className="text-center leading-tight" mlClassName="mt-0.5 font-medium opacity-70" />
@@ -186,7 +186,7 @@ export function GuestDoor({ status, boats, retry }: BoatsProps) {
         <label htmlFor={`${id}-search`} className="block text-small font-semibold text-ink"><Bi k="boatSearch" /></label>
         <input id={`${id}-search`} type="search" value={query} onChange={(e) => setQuery(e.target.value)} className="mt-2 min-h-12 w-full rounded-control border border-field-border bg-kasavu px-3 text-ink" />
         <p role="status" aria-live="polite" className="my-3 text-small text-ink-muted">
-          {status === 'ready' && <Bi text={{ en: count.en.replace('{count}', String(matching.length)), ml: count.ml.replace('{count}', String(matching.length)) }} />}
+          {status === 'ready' && <Bi text={fillText(count, { count: String(matching.length) })} />}
         </p>
         {status === 'error' && !boats.length ? (
           <LoadError retry={retry} />

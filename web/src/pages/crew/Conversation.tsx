@@ -64,7 +64,7 @@ export function Intro({ boat }: { boat: Boat }) {
   const lang = useLang();
   const pick = usePick();
   const last = boat.status.lastSewage;
-  const ago = last ? new Intl.RelativeTimeFormat(lang === 'ml' ? 'ml' : 'en', { numeric: 'auto' }).format(-last.daysAgo, 'day') : null;
+  const ago = last ? new Intl.RelativeTimeFormat(lang === 'ml' || lang === 'ta' || lang === 'hi' ? lang : 'en', { numeric: 'auto' }).format(-last.daysAgo, 'day') : null;
   return (
     <KayalBubble>
       <MlEn text={t('introTitle')} className="font-semibold" mlClassName="text-body" enClassName="!text-small font-normal" />

@@ -6,7 +6,7 @@ import { Bi } from '../../components/Bi.tsx';
 import { Button } from '../../components/Button.tsx';
 import { Card } from '../../components/Card.tsx';
 import { MethodIcon, methodOf, type Method } from '../../components/MethodIcon.tsx';
-import { pick, useLang } from '../../i18n/language.ts';
+import { FONT_CLASS, fillText, pick, pickEntry, useLang } from '../../i18n/language.ts';
 import { Seal } from './Seal.tsx';
 import { LevelChip, Timeline } from './Timeline.tsx';
 import { ReportSheet } from './ReportSheet.tsx';
@@ -166,7 +166,7 @@ function ChainLine({ chain, count }: { chain: Chain | null; count: number }) {
       <div className="text-small">
         <Bi text={word} className={`font-semibold ${chain.ok ? 'text-verified' : 'text-overdue'}`} />
         {chain.ok ? (
-          <Bi as="p" text={{ en: bt('boatChainIntact').en.replace('{count}', String(count)), ml: bt('boatChainIntact').ml.replace('{count}', String(count)) }} className="text-ink-muted" />
+          <Bi as="p" text={fillText(bt('boatChainIntact'), { count: String(count) })} className="text-ink-muted" />
         ) : (
           <p className="text-ink-muted">{`An entry was changed after it was written${chain.brokenAt != null ? ` (entry ${chain.brokenAt + 1} of ${chain.count})` : ''}. Treat this record with care and tell an inspector.`}</p>
         )}
@@ -190,10 +190,12 @@ function Certificate({ boat, entries, chain }: { boat: BoatRecord; entries: Entr
   const sentence = bt(
     confirmedBy ? CONFIRMED_SENTENCE[confirmedBy] : state === 'verified' && lastMethod !== 'collection_point' ? 'sentenceVerifiedSlip' : seal.sentence,
   );
-  // The overdue sentence names 90 days, so its Malayalam only holds for the default window.
+  // The overdue sentence names 90 days, so translations only hold for the default window.
   const sentenceText = state === 'overdue' && overdueDays !== 90
-    ? { en: `This boat has not logged emptying its sewage tank in the last ${overdueDays} days.`, ml: '' }
+    ? { en: `This boat has not logged emptying its sewage tank in the last ${overdueDays} days.`, ml: '', ta: '', hi: '' }
     : sentence;
+  const pickedWord = pickEntry(word, lang);
+  const pickedSentence = pickEntry(sentenceText, lang);
 
   const place = lastMethod === 'collection_point' ? (lastSewage?.facilityName ?? lastEntry?.facilityMentioned ?? null) : null;
   const left = lastSewage ? overdueDays - lastSewage.daysAgo : 0;
@@ -224,10 +226,10 @@ function Certificate({ boat, entries, chain }: { boat: BoatRecord; entries: Entr
           <Bi text={bt('sealHelp')} />
         </a>
         <motion.div {...enter(0.35)} className="mt-3">
-          {lang === 'ml' && word.ml ? (
-            <p lang="ml" className={`font-ml text-[1.75rem] font-semibold leading-tight ${seal.tone}`}>
+          {pickedWord.lang !== 'en' ? (
+            <p lang={pickedWord.lang} className={`${FONT_CLASS[pickedWord.lang]} text-[1.75rem] font-semibold leading-tight ${seal.tone}`}>
               <span lang="en" className="sr-only">Status: </span>
-              {word.ml}
+              {pickedWord.text}
             </p>
           ) : (
             <p lang="en" className={`font-display text-[2rem] font-semibold leading-none tracking-[-0.015em] ${seal.tone}`}>
@@ -240,9 +242,9 @@ function Certificate({ boat, entries, chain }: { boat: BoatRecord; entries: Entr
               {word.ml}
             </p>
           )}
-          {lang === 'ml' && sentenceText.ml ? (
-            <p lang="ml" className="mx-auto mt-3 max-w-[38ch] font-ml text-body text-ink">
-              {sentenceText.ml}
+          {pickedSentence.lang !== 'en' ? (
+            <p lang={pickedSentence.lang} className={`mx-auto mt-3 max-w-[38ch] ${FONT_CLASS[pickedSentence.lang]} text-body text-ink`}>
+              {pickedSentence.text}
             </p>
           ) : (
             <p lang="en" className="mx-auto mt-3 max-w-[34ch] text-body text-ink">{sentenceText.en}</p>
@@ -309,8 +311,8 @@ function DaysLeft({ state, left, overdueDays, hasSewage, daysSince }: { state: B
   if (state === 'overdue') {
     return (
       <>
-        <Bi text={hasSewage && daysSince != null ? { en: bt('daysOverdue').en.replace('{days}', String(daysSince - overdueDays)), ml: bt('daysOverdue').ml.replace('{days}', String(daysSince - overdueDays)) } : bt('sealOverdue')} className="block font-semibold text-overdue" />
-        <Bi text={{ en: bt('emptyEvery').en.replace('{days}', String(overdueDays)), ml: bt('emptyEvery').ml.replace('{days}', String(overdueDays)) }} className="block text-small text-ink-muted" />
+        <Bi text={hasSewage && daysSince != null ? fillText(bt('daysOverdue'), { days: String(daysSince - overdueDays) }) : bt('sealOverdue')} className="block font-semibold text-overdue" />
+        <Bi text={fillText(bt('emptyEvery'), { days: String(overdueDays) })} className="block text-small text-ink-muted" />
       </>
     );
   }
@@ -367,20 +369,19 @@ function CameraIcon() {
   );
 }
 
-const LEGEND: { state: BoatState; text: string }[] = [
-  { state: 'verified', text: 'The crew logged emptying the sewage tank in the last 90 days, and the receiver confirmed it or the phone was at an open treatment plant.' },
-  { state: 'declared', text: 'The crew logged it, but the phone was not at an open plant, or did not share its location.' },
-  { state: 'overdue', text: 'No sewage emptying logged in the last 90 days. Boats must empty the tank every three months.' },
-];
-
-function Legend() {
+function Legend({ overdueDays }: { overdueDays: number }) {
+  const legend: { state: BoatState; text: string }[] = [
+    { state: 'verified', text: `The crew logged emptying the sewage tank in the last ${overdueDays} days, and the receiver confirmed it or the phone was at an open treatment plant.` },
+    { state: 'declared', text: 'The crew logged it, but the phone was not at an open plant, or did not share its location.' },
+    { state: 'overdue', text: `No sewage emptying logged in the last ${overdueDays} days. Boats must empty the tank every ${overdueDays} days.` },
+  ];
   return (
     <section aria-labelledby="legend-heading" className="rounded-card border border-line bg-kasavu p-5 shadow-[var(--shadow-card)] sm:p-6">
       <h2 id="legend-heading" className="font-display text-heading font-semibold text-ink">
         <Bi text={bt('howToRead')} />
       </h2>
       <ul className="mt-4 grid gap-4">
-        {LEGEND.map(({ state, text }) => (
+        {legend.map(({ state, text }) => (
           <li key={state} className="flex items-start gap-3">
             <Seal state={state} className="size-10 shrink-0" />
             <div className="text-small">
@@ -429,12 +430,12 @@ function Missing({ id, boats }: { id: string; boats: BoatRecord[] }) {
   const lang = useLang();
   return (
     <Card className="mx-auto w-full max-w-xl px-5 py-8 text-center sm:px-9">
-      <Seal state="unknown" ring="Kayal Log · No record found · Indian coast · " className="mx-auto size-28" />
+      <Seal state="unknown" ring="Sagar Log · No record found · Indian coast · " className="mx-auto size-28" />
       <h1 className="mt-4 font-display text-title font-semibold text-ink">
         <Bi text={bt('notFound')} />
       </h1>
       <p className="mx-auto mt-3 max-w-[36ch] text-body text-ink">
-        No boat with the code <span className="font-semibold [overflow-wrap:anywhere]">“{id}”</span> is registered with Kayal Log.
+        No boat with the code <span className="font-semibold [overflow-wrap:anywhere]">“{id}”</span> is registered with Sagar Log.
       </p>
       <p className="mx-auto mt-2 max-w-[36ch] text-small text-ink-muted">
         The QR code may be old or damaged. Ask the crew for the boat’s name, or pick it below.
@@ -513,10 +514,10 @@ export default function BoatPage() {
 
   useEffect(() => {
     if (load.status === 'ready' && !titled.current) {
-      document.title = `${load.boat.name}: waste record · Kayal Log`;
+      document.title = `${load.boat.name}: waste record · Sagar Log`;
       titled.current = true;
     } else if (load.status === 'missing') {
-      document.title = 'Boat not found · Kayal Log';
+      document.title = 'Boat not found · Sagar Log';
     }
   }, [load]);
 
@@ -578,7 +579,7 @@ export default function BoatPage() {
               <div className="hidden lg:block">
                 <ReportCard onOpen={() => setReporting(true)} />
               </div>
-              <Legend />
+              <Legend overdueDays={ready.boat.status.overdueDays} />
             </aside>
           </div>
         </div>

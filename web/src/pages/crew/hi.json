@@ -1,0 +1,502 @@
+{
+  "pastEntries": {
+    "en": "My past entries",
+    "hi": "मेरी पिछली प्रविष्टियाँ"
+  },
+  "pastLoading": {
+    "en": "Loading your entries…",
+    "hi": "आपकी प्रविष्टियाँ लोड हो रही हैं…"
+  },
+  "pastEmpty": {
+    "en": "No entries for this boat yet.",
+    "hi": "इस नाव की अभी कोई प्रविष्टि नहीं है।"
+  },
+  "pastError": {
+    "en": "Could not load your entries. Check your connection and try again.",
+    "hi": "आपकी प्रविष्टियाँ लोड नहीं हो सकीं। कनेक्शन जाँचें और फिर से कोशिश करें।"
+  },
+  "pastRetry": {
+    "en": "Try again",
+    "hi": "फिर से कोशिश करें"
+  },
+  "pastClose": {
+    "en": "Close past entries",
+    "hi": "पिछली प्रविष्टियाँ बंद करें"
+  },
+  "pastNoPlace": {
+    "en": "No place named",
+    "hi": "कोई जगह दर्ज नहीं"
+  },
+  "qrOpen": {
+    "en": "QR codes",
+    "hi": "QR कोड"
+  },
+  "qrTitle": {
+    "en": "QR codes for this boat",
+    "hi": "इस नाव के QR कोड"
+  },
+  "qrClose": {
+    "en": "Close QR codes",
+    "hi": "QR कोड बंद करें"
+  },
+  "qrCrew": {
+    "en": "Crew link",
+    "hi": "चालक दल लिंक"
+  },
+  "qrCrewNote": {
+    "en": "For the crew. Keep it inside the cabin.",
+    "hi": "चालक दल के लिए। इसे केबिन के अंदर रखें।"
+  },
+  "qrGuest": {
+    "en": "Public record",
+    "hi": "सार्वजनिक रिकॉर्ड"
+  },
+  "qrGuestNote": {
+    "en": "For guests. Put it where they board.",
+    "hi": "अतिथियों के लिए। चढ़ने की जगह पर लगाएँ।"
+  },
+  "back": {
+    "en": "Back to start",
+    "hi": "शुरुआत पर लौटें"
+  },
+  "locAccurate": {
+    "en": "Accurate",
+    "hi": "सटीक"
+  },
+  "stateReady": {
+    "en": "Tap to speak",
+    "hi": "बोलने के लिए टैप करें"
+  },
+  "stateListening": {
+    "en": "Tap to send",
+    "hi": "भेजने के लिए टैप करें"
+  },
+  "stateSending": {
+    "en": "Sending",
+    "hi": "भेज रहे हैं"
+  },
+  "stateAnswered": {
+    "en": "Answered. Tap to log another.",
+    "hi": "जवाब मिल गया। अगला दर्ज करने के लिए टैप करें।"
+  },
+  "recordStart": {
+    "en": "Start recording",
+    "hi": "रिकॉर्डिंग शुरू करें"
+  },
+  "recordStop": {
+    "en": "Send recording",
+    "hi": "रिकॉर्डिंग भेजें"
+  },
+  "recordCancel": {
+    "en": "Cancel recording",
+    "hi": "रिकॉर्डिंग रद्द करें"
+  },
+  "introTitle": {
+    "en": "Say what you emptied, how much, and where or who took it",
+    "hi": "बताएँ कि क्या खाली किया, कितना, और कहाँ या किसे सौंपा"
+  },
+  "introAnyLanguage": {
+    "en": "Speak in Malayalam, Tamil, Hindi, Bengali or your own language.",
+    "hi": "हिन्दी, मलयालम, तमिल, बंगाली या अपनी भाषा में बोलें।"
+  },
+  "introExample": {
+    "en": "We emptied 800 litres from the holding tank at Harbour North STP.",
+    "hi": "हमने Harbour North STP में टैंक से 800 लीटर खाली किया।"
+  },
+  "introExampleTruck": {
+    "en": "A septic truck, KL-07-AB-1234, took 300 litres.",
+    "hi": "KL-07-AB-1234 सेप्टिक ट्रक 300 लीटर ले गया।"
+  },
+  "forExample": {
+    "en": "For example",
+    "hi": "उदाहरण के लिए"
+  },
+  "lastSewage": {
+    "en": "Tank last emptied",
+    "hi": "टैंक पिछली बार खाली किया"
+  },
+  "notYet": {
+    "en": "Not logged yet",
+    "hi": "अभी दर्ज नहीं"
+  },
+  "you": {
+    "en": "You",
+    "hi": "आप"
+  },
+  "replyFrom": {
+    "en": "Sagar Log",
+    "hi": "सागर लॉग"
+  },
+  "playAgain": {
+    "en": "Play again",
+    "hi": "फिर से सुनें"
+  },
+  "speaking": {
+    "en": "Speaking",
+    "hi": "बोल रहा है"
+  },
+  "type": {
+    "en": "Type",
+    "hi": "लिखें"
+  },
+  "speak": {
+    "en": "Speak",
+    "hi": "बोलें"
+  },
+  "typeLabel": {
+    "en": "Type what you emptied and where",
+    "hi": "लिखें कि क्या और कहाँ खाली किया"
+  },
+  "send": {
+    "en": "Send",
+    "hi": "भेजें"
+  },
+  "photoFailTitle": {
+    "en": "That photo could not be read",
+    "hi": "यह फ़ोटो पढ़ी नहीं जा सकी"
+  },
+  "photoFailBody": {
+    "en": "Take the photo again.",
+    "hi": "फ़ोटो फिर से लें।"
+  },
+  "addPhoto": {
+    "en": "Add photo",
+    "hi": "फ़ोटो जोड़ें"
+  },
+  "photoReading": {
+    "en": "Reading the photo",
+    "hi": "फ़ोटो पढ़ी जा रही है"
+  },
+  "photoAddFailed": {
+    "en": "Could not add the photo",
+    "hi": "फ़ोटो जोड़ी नहीं जा सकी"
+  },
+  "savedTitle": {
+    "en": "Saved to the boat’s record",
+    "hi": "नाव के रिकॉर्ड में सेव हुआ"
+  },
+  "waste": {
+    "en": "Waste",
+    "hi": "कचरा"
+  },
+  "quantity": {
+    "en": "Quantity",
+    "hi": "मात्रा"
+  },
+  "place": {
+    "en": "Place",
+    "hi": "जगह"
+  },
+  "proof": {
+    "en": "Proof",
+    "hi": "प्रमाण"
+  },
+  "notSaid": {
+    "en": "Not said",
+    "hi": "नहीं बताया"
+  },
+  "fix": {
+    "en": "Fix",
+    "hi": "सुधारें"
+  },
+  "fixTitle": {
+    "en": "Pick the right quantity",
+    "hi": "सही मात्रा चुनें"
+  },
+  "fixOther": {
+    "en": "Or type the quantity",
+    "hi": "या मात्रा टाइप करें"
+  },
+  "fixSave": {
+    "en": "Save quantity",
+    "hi": "मात्रा सेव करें"
+  },
+  "cancel": {
+    "en": "Cancel",
+    "hi": "रद्द करें"
+  },
+  "corrected": {
+    "en": "Corrected",
+    "hi": "सुधारा गया"
+  },
+  "kindSewage": {
+    "en": "Toilet tank emptied",
+    "hi": "शौचालय टैंक खाली किया गया"
+  },
+  "kindSolid": {
+    "en": "Nets, gear and dry waste handed over",
+    "hi": "जाल, मछली पकड़ने के उपकरण और सूखा कचरा सौंपा गया"
+  },
+  "kindOil": {
+    "en": "Engine oil handed over",
+    "hi": "इंजन ऑयल सौंपा गया"
+  },
+  "levelDeclared": {
+    "en": "Declared",
+    "hi": "घोषित"
+  },
+  "levelLocation": {
+    "en": "Location",
+    "hi": "लोकेशन"
+  },
+  "levelReceipt": {
+    "en": "Receipt",
+    "hi": "रसीद"
+  },
+  "levelConfirmed": {
+    "en": "Confirmed",
+    "hi": "पुष्ट"
+  },
+  "levelDisputed": {
+    "en": "Disputed",
+    "hi": "विवादित"
+  },
+  "reasonConfirmed": {
+    "en": "The receiver confirmed they took this waste.",
+    "hi": "प्राप्तकर्ता ने पुष्टि की कि उन्होंने यह कचरा लिया।"
+  },
+  "reasonDisputed": {
+    "en": "The receiver said they did not receive this waste.",
+    "hi": "प्राप्तकर्ता ने कहा कि उन्हें यह कचरा नहीं मिला।"
+  },
+  "reasonLocation": {
+    "en": "The phone was at an open collection point that takes this waste.",
+    "hi": "फ़ोन इस कचरे को लेने वाले खुले संग्रह केंद्र पर था।"
+  },
+  "reasonReceipt": {
+    "en": "The phone was at the collection point, and the photo was read as a receipt.",
+    "hi": "फ़ोन संग्रह केंद्र पर था और फ़ोटो रसीद के रूप में पढ़ी गई।"
+  },
+  "reasonNoLocation": {
+    "en": "The phone’s location was not known, so only your word backs this entry.",
+    "hi": "फ़ोन की लोकेशन ज्ञात नहीं थी, इसलिए केवल आपकी बात इसका प्रमाण है।"
+  },
+  "reasonNoFacility": {
+    "en": "No collection point takes this kind of waste.",
+    "hi": "कोई संग्रह केंद्र इस तरह का कचरा नहीं लेता।"
+  },
+  "reasonTooFar": {
+    "en": "The phone was too far from the collection point.",
+    "hi": "फ़ोन संग्रह केंद्र से बहुत दूर था।"
+  },
+  "reasonClosed": {
+    "en": "This collection point is marked closed.",
+    "hi": "यह संग्रह केंद्र बंद चिह्नित है।"
+  },
+  "photoIsReceipt": {
+    "en": "Receipt photo read",
+    "hi": "रसीद फ़ोटो पढ़ी गई"
+  },
+  "photoNotReceipt": {
+    "en": "Photo kept, but it did not look like a receipt.",
+    "hi": "फ़ोटो रख ली गई, पर यह रसीद जैसी नहीं दिखी।"
+  },
+  "handover": {
+    "en": "Handed to",
+    "hi": "किसे सौंपा"
+  },
+  "methodPoint": {
+    "en": "Collection point",
+    "hi": "संग्रह केंद्र"
+  },
+  "methodTruck": {
+    "en": "Suction truck",
+    "hi": "सक्शन ट्रक"
+  },
+  "methodPump": {
+    "en": "Mobile pump",
+    "hi": "मोबाइल पंप"
+  },
+  "methodCollector": {
+    "en": "Waste collector",
+    "hi": "कचरा संग्राहक"
+  },
+  "methodBin": {
+    "en": "Waste bin",
+    "hi": "कचरा डिब्बा"
+  },
+  "vehicle": {
+    "en": "Vehicle",
+    "hi": "वाहन"
+  },
+  "receivedBy": {
+    "en": "Received by",
+    "hi": "प्राप्तकर्ता"
+  },
+  "reasonNoFixedPoint": {
+    "en": "There is no fixed collection point to check, so only your word backs this entry.",
+    "hi": "जाँच के लिए कोई तय संग्रह केंद्र नहीं है, इसलिए केवल आपकी बात इसका प्रमाण है।"
+  },
+  "reasonHandoverSlip": {
+    "en": "The photo shows the operator’s slip or the vehicle’s number plate.",
+    "hi": "फ़ोटो में ऑपरेटर की पर्ची या वाहन की नंबर प्लेट दिखती है।"
+  },
+  "reasonWasteBin": {
+    "en": "Nobody receives waste at a public bin, so this entry stays Declared.",
+    "hi": "सार्वजनिक डिब्बे में कोई कचरा प्राप्त नहीं करता, इसलिए यह प्रविष्टि घोषित रहती है।"
+  },
+  "slipTip": {
+    "en": "Add a photo of the operator’s slip or the number plate to raise this entry to Receipt.",
+    "hi": "इसे रसीद स्तर पर लाने के लिए ऑपरेटर की पर्ची या नंबर प्लेट की फ़ोटो जोड़ें।"
+  },
+  "photoIsSlip": {
+    "en": "Slip or number plate read",
+    "hi": "पर्ची या नंबर प्लेट पढ़ी गई"
+  },
+  "handoverTitle": {
+    "en": "Show this to the receiver",
+    "hi": "यह प्राप्तकर्ता को दिखाएँ"
+  },
+  "handoverCode": {
+    "en": "Handover code",
+    "hi": "सुपुर्दगी कोड"
+  },
+  "handoverBody": {
+    "en": "When the treatment plant, truck or collector confirms it, this entry becomes Confirmed, the strongest proof.",
+    "hi": "जब संयंत्र, ट्रक या संग्राहक पुष्टि कर दे, तो यह प्रविष्टि पुष्ट हो जाती है, जो सबसे मज़बूत प्रमाण है।"
+  },
+  "handoverQr": {
+    "en": "QR code for the receiver to scan",
+    "hi": "प्राप्तकर्ता के स्कैन के लिए QR कोड"
+  },
+  "photoNotSlip": {
+    "en": "Photo kept, but it did not show a slip or a number plate.",
+    "hi": "फ़ोटो रख ली गई, पर इसमें पर्ची या नंबर प्लेट नहीं दिखी।"
+  },
+  "locFinding": {
+    "en": "Finding location",
+    "hi": "लोकेशन खोज रहे हैं"
+  },
+  "locReady": {
+    "en": "Location known",
+    "hi": "लोकेशन मिल गई"
+  },
+  "locOff": {
+    "en": "Location off",
+    "hi": "लोकेशन बंद है"
+  },
+  "locIdle": {
+    "en": "Share location",
+    "hi": "लोकेशन साझा करें"
+  },
+  "locWhy": {
+    "en": "It shows you were at the collection point, so the entry gets Location proof.",
+    "hi": "यह दिखाता है कि आप संग्रह केंद्र पर थे, जिससे प्रविष्टि को लोकेशन प्रमाण मिलता है।"
+  },
+  "stageLocating": {
+    "en": "Finding your location",
+    "hi": "आपकी लोकेशन खोज रहे हैं"
+  },
+  "stageUploading": {
+    "en": "Uploading",
+    "hi": "अपलोड हो रहा है"
+  },
+  "stageListening": {
+    "en": "Listening to your recording",
+    "hi": "आपकी रिकॉर्डिंग सुन रहे हैं"
+  },
+  "stageChecking": {
+    "en": "Checking where it went",
+    "hi": "जाँच रहे हैं कि कहाँ गया"
+  },
+  "stageReplying": {
+    "en": "Writing the reply",
+    "hi": "जवाब लिख रहे हैं"
+  },
+  "stageSlow": {
+    "en": "On a slow connection this can take up to a minute.",
+    "hi": "धीमे कनेक्शन पर इसमें एक मिनट तक लग सकता है।"
+  },
+  "nearestOpen": {
+    "en": "Nearest open point",
+    "hi": "नज़दीकी खुला केंद्र"
+  },
+  "micDeniedTitle": {
+    "en": "The microphone is blocked",
+    "hi": "माइक्रोफ़ोन बंद है"
+  },
+  "micDeniedBody": {
+    "en": "Allow the microphone for this site in your browser settings, or type instead.",
+    "hi": "ब्राउज़र सेटिंग्स में इस साइट के लिए माइक्रोफ़ोन की अनुमति दें, या लिखकर भेजें।"
+  },
+  "micMissingTitle": {
+    "en": "This browser cannot record here",
+    "hi": "यह ब्राउज़र यहाँ रिकॉर्ड नहीं कर सकता"
+  },
+  "micMissingBody": {
+    "en": "Type what you emptied and where instead.",
+    "hi": "इसके बजाय लिखकर बताएँ कि क्या और कहाँ खाली किया।"
+  },
+  "locDeniedTitle": {
+    "en": "Location is off",
+    "hi": "लोकेशन बंद है"
+  },
+  "locDeniedBody": {
+    "en": "Entries will be saved as Declared. Turn on location for this site to prove where you were.",
+    "hi": "प्रविष्टियाँ घोषित के रूप में सेव होंगी। अपनी जगह प्रमाणित करने के लिए लोकेशन चालू करें।"
+  },
+  "offlineTitle": {
+    "en": "No network",
+    "hi": "नेटवर्क नहीं है"
+  },
+  "offlineBody": {
+    "en": "Nothing was sent. Check your mobile data and try again.",
+    "hi": "कुछ नहीं भेजा गया। मोबाइल डेटा जाँचें और फिर से कोशिश करें।"
+  },
+  "notUnderstoodTitle": {
+    "en": "Not saved",
+    "hi": "सेव नहीं हुआ"
+  },
+  "notUnderstoodBody": {
+    "en": "Say what you emptied, how much, and where.",
+    "hi": "बताएँ कि क्या खाली किया, कितना और कहाँ।"
+  },
+  "unusableTitle": {
+    "en": "That recording could not be used",
+    "hi": "यह रिकॉर्डिंग उपयोग नहीं हो सकी"
+  },
+  "serviceTitle": {
+    "en": "The language service did not answer",
+    "hi": "भाषा सेवा से जवाब नहीं मिला"
+  },
+  "serviceBody": {
+    "en": "Nothing was saved. Try again in a moment.",
+    "hi": "कुछ भी सेव नहीं हुआ। कुछ देर बाद फिर से कोशिश करें।"
+  },
+  "serverTitle": {
+    "en": "Could not save",
+    "hi": "सेव नहीं हो सका"
+  },
+  "fixFailed": {
+    "en": "Could not change the quantity",
+    "hi": "मात्रा नहीं बदली जा सकी"
+  },
+  "tryAgain": {
+    "en": "Try again",
+    "hi": "फिर से कोशिश करें"
+  },
+  "typeInstead": {
+    "en": "Type instead",
+    "hi": "लिखकर भेजें"
+  },
+  "dismiss": {
+    "en": "Dismiss",
+    "hi": "बंद करें"
+  },
+  "boatMissingTitle": {
+    "en": "This boat is not registered",
+    "hi": "यह नाव पंजीकृत नहीं है"
+  },
+  "boatMissingBody": {
+    "en": "Go back and pick your boat from the list.",
+    "hi": "वापस जाकर सूची से अपनी नाव चुनें।"
+  },
+  "loadFailTitle": {
+    "en": "Could not load your boat",
+    "hi": "आपकी नाव लोड नहीं हो सकी"
+  },
+  "pickBoat": {
+    "en": "Pick your boat",
+    "hi": "अपनी नाव चुनें"
+  }
+}

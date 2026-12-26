@@ -1,0 +1,502 @@
+{
+  "pastEntries": {
+    "en": "My past entries",
+    "ta": "எனது முந்தைய பதிவுகள்"
+  },
+  "pastLoading": {
+    "en": "Loading your entries…",
+    "ta": "உங்கள் பதிவுகள் ஏற்றப்படுகின்றன…"
+  },
+  "pastEmpty": {
+    "en": "No entries for this boat yet.",
+    "ta": "இந்தப் படகிற்கு இன்னும் பதிவுகள் இல்லை."
+  },
+  "pastError": {
+    "en": "Could not load your entries. Check your connection and try again.",
+    "ta": "உங்கள் பதிவுகளை ஏற்ற முடியவில்லை. இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்."
+  },
+  "pastRetry": {
+    "en": "Try again",
+    "ta": "மீண்டும் முயற்சி"
+  },
+  "pastClose": {
+    "en": "Close past entries",
+    "ta": "முந்தைய பதிவுகளை மூடு"
+  },
+  "pastNoPlace": {
+    "en": "No place named",
+    "ta": "இடம் குறிப்பிடப்படவில்லை"
+  },
+  "qrOpen": {
+    "en": "QR codes",
+    "ta": "QR குறியீடுகள்"
+  },
+  "qrTitle": {
+    "en": "QR codes for this boat",
+    "ta": "இந்தப் படகிற்கான QR குறியீடுகள்"
+  },
+  "qrClose": {
+    "en": "Close QR codes",
+    "ta": "QR குறியீடுகளை மூடு"
+  },
+  "qrCrew": {
+    "en": "Crew link",
+    "ta": "பணியாளர் இணைப்பு"
+  },
+  "qrCrewNote": {
+    "en": "For the crew. Keep it inside the cabin.",
+    "ta": "பணியாளர்களுக்கு. இதை கேபினுக்குள் வைத்திருங்கள்."
+  },
+  "qrGuest": {
+    "en": "Public record",
+    "ta": "பொதுப் பதிவு"
+  },
+  "qrGuestNote": {
+    "en": "For guests. Put it where they board.",
+    "ta": "விருந்தினர்களுக்கு. ஏறும் இடத்தில் ஒட்டவும்."
+  },
+  "back": {
+    "en": "Back to start",
+    "ta": "தொடக்கத்திற்குத் திரும்பு"
+  },
+  "locAccurate": {
+    "en": "Accurate",
+    "ta": "துல்லியம்"
+  },
+  "stateReady": {
+    "en": "Tap to speak",
+    "ta": "பேச தட்டவும்"
+  },
+  "stateListening": {
+    "en": "Tap to send",
+    "ta": "அனுப்ப தட்டவும்"
+  },
+  "stateSending": {
+    "en": "Sending",
+    "ta": "அனுப்புகிறது"
+  },
+  "stateAnswered": {
+    "en": "Answered. Tap to log another.",
+    "ta": "பதிலளிக்கப்பட்டது. மற்றொன்றைப் பதிவு செய்ய தட்டவும்."
+  },
+  "recordStart": {
+    "en": "Start recording",
+    "ta": "பதிவைத் தொடங்கு"
+  },
+  "recordStop": {
+    "en": "Send recording",
+    "ta": "பதிவை அனுப்பு"
+  },
+  "recordCancel": {
+    "en": "Cancel recording",
+    "ta": "பதிவை ரத்து செய்"
+  },
+  "introTitle": {
+    "en": "Say what you emptied, how much, and where or who took it",
+    "ta": "என்ன காலி செய்தீர்கள், எவ்வளவு, எங்கே அல்லது யாரிடம் கொடுத்தீர்கள் எனச் சொல்லுங்கள்"
+  },
+  "introAnyLanguage": {
+    "en": "Speak in Malayalam, Tamil, Hindi, Bengali or your own language.",
+    "ta": "தமிழ், மலையாளம், இந்தி, வங்காளம் அல்லது உங்கள் சொந்த மொழியில் பேசுங்கள்."
+  },
+  "introExample": {
+    "en": "We emptied 800 litres from the holding tank at Harbour North STP.",
+    "ta": "நாங்கள் Harbour North STP-இல் தொட்டியிலிருந்து 800 லிட்டர் காலி செய்தோம்."
+  },
+  "introExampleTruck": {
+    "en": "A septic truck, KL-07-AB-1234, took 300 litres.",
+    "ta": "KL-07-AB-1234 செப்டிக் லாரி 300 லிட்டர் எடுத்துச் சென்றது."
+  },
+  "forExample": {
+    "en": "For example",
+    "ta": "உதாரணமாக"
+  },
+  "lastSewage": {
+    "en": "Tank last emptied",
+    "ta": "தொட்டி கடைசியாகக் காலி செய்தது"
+  },
+  "notYet": {
+    "en": "Not logged yet",
+    "ta": "இன்னும் பதிவு செய்யவில்லை"
+  },
+  "you": {
+    "en": "You",
+    "ta": "நீங்கள்"
+  },
+  "replyFrom": {
+    "en": "Sagar Log",
+    "ta": "சாகர் லாக்"
+  },
+  "playAgain": {
+    "en": "Play again",
+    "ta": "மீண்டும் கேள்"
+  },
+  "speaking": {
+    "en": "Speaking",
+    "ta": "பேசுகிறது"
+  },
+  "type": {
+    "en": "Type",
+    "ta": "தட்டச்சு"
+  },
+  "speak": {
+    "en": "Speak",
+    "ta": "பேசு"
+  },
+  "typeLabel": {
+    "en": "Type what you emptied and where",
+    "ta": "என்ன காலி செய்தீர்கள், எங்கே எனத் தட்டச்சு செய்யவும்"
+  },
+  "send": {
+    "en": "Send",
+    "ta": "அனுப்பு"
+  },
+  "photoFailTitle": {
+    "en": "That photo could not be read",
+    "ta": "அந்தப் புகைப்படத்தைப் படிக்க முடியவில்லை"
+  },
+  "photoFailBody": {
+    "en": "Take the photo again.",
+    "ta": "புகைப்படத்தை மீண்டும் எடுக்கவும்."
+  },
+  "addPhoto": {
+    "en": "Add photo",
+    "ta": "புகைப்படம் சேர்"
+  },
+  "photoReading": {
+    "en": "Reading the photo",
+    "ta": "புகைப்படத்தைப் படிக்கிறது"
+  },
+  "photoAddFailed": {
+    "en": "Could not add the photo",
+    "ta": "புகைப்படத்தைச் சேர்க்க முடியவில்லை"
+  },
+  "savedTitle": {
+    "en": "Saved to the boat’s record",
+    "ta": "படகின் பதிவில் சேமிக்கப்பட்டது"
+  },
+  "waste": {
+    "en": "Waste",
+    "ta": "கழிவு"
+  },
+  "quantity": {
+    "en": "Quantity",
+    "ta": "அளவு"
+  },
+  "place": {
+    "en": "Place",
+    "ta": "இடம்"
+  },
+  "proof": {
+    "en": "Proof",
+    "ta": "ஆதாரம்"
+  },
+  "notSaid": {
+    "en": "Not said",
+    "ta": "குறிப்பிடவில்லை"
+  },
+  "fix": {
+    "en": "Fix",
+    "ta": "திருத்து"
+  },
+  "fixTitle": {
+    "en": "Pick the right quantity",
+    "ta": "சரியான அளவைத் தேர்ந்தெடுக்கவும்"
+  },
+  "fixOther": {
+    "en": "Or type the quantity",
+    "ta": "அல்லது அளவைத் தட்டச்சு செய்யவும்"
+  },
+  "fixSave": {
+    "en": "Save quantity",
+    "ta": "அளவைச் சேமி"
+  },
+  "cancel": {
+    "en": "Cancel",
+    "ta": "ரத்து"
+  },
+  "corrected": {
+    "en": "Corrected",
+    "ta": "திருத்தப்பட்டது"
+  },
+  "kindSewage": {
+    "en": "Toilet tank emptied",
+    "ta": "கழிப்பறைத் தொட்டி காலி செய்யப்பட்டது"
+  },
+  "kindSolid": {
+    "en": "Nets, gear and dry waste handed over",
+    "ta": "வலைகள், மீன்பிடி உபகரணங்கள் மற்றும் உலர் கழிவு ஒப்படைக்கப்பட்டது"
+  },
+  "kindOil": {
+    "en": "Engine oil handed over",
+    "ta": "எஞ்சின் எண்ணெய் ஒப்படைக்கப்பட்டது"
+  },
+  "levelDeclared": {
+    "en": "Declared",
+    "ta": "அறிவிப்பு"
+  },
+  "levelLocation": {
+    "en": "Location",
+    "ta": "இருப்பிடம்"
+  },
+  "levelReceipt": {
+    "en": "Receipt",
+    "ta": "ரசீது"
+  },
+  "levelConfirmed": {
+    "en": "Confirmed",
+    "ta": "உறுதிப்படுத்தப்பட்டது"
+  },
+  "levelDisputed": {
+    "en": "Disputed",
+    "ta": "முரண்பாடு"
+  },
+  "reasonConfirmed": {
+    "en": "The receiver confirmed they took this waste.",
+    "ta": "இந்தக் கழிவைப் பெற்றதைப் பெறுநர் உறுதிப்படுத்தினார்."
+  },
+  "reasonDisputed": {
+    "en": "The receiver said they did not receive this waste.",
+    "ta": "இந்தக் கழிவைப் பெறவில்லை என்று பெறுநர் கூறினார்."
+  },
+  "reasonLocation": {
+    "en": "The phone was at an open collection point that takes this waste.",
+    "ta": "இந்தக் கழிவை ஏற்கும் திறந்த சேகரிப்பு மையத்தில் தொலைபேசி இருந்தது."
+  },
+  "reasonReceipt": {
+    "en": "The phone was at the collection point, and the photo was read as a receipt.",
+    "ta": "தொலைபேசி சேகரிப்பு மையத்தில் இருந்தது; புகைப்படம் ரசீதாகப் படிக்கப்பட்டது."
+  },
+  "reasonNoLocation": {
+    "en": "The phone’s location was not known, so only your word backs this entry.",
+    "ta": "தொலைபேசி இருப்பிடம் தெரியாததால் உங்கள் தகவல் மட்டுமே இந்தப் பதிவிற்கு ஆதாரம்."
+  },
+  "reasonNoFacility": {
+    "en": "No collection point takes this kind of waste.",
+    "ta": "இந்த வகைக் கழிவை ஏற்கும் சேகரிப்பு மையம் இல்லை."
+  },
+  "reasonTooFar": {
+    "en": "The phone was too far from the collection point.",
+    "ta": "தொலைபேசி சேகரிப்பு மையத்திலிருந்து வெகு தொலைவில் இருந்தது."
+  },
+  "reasonClosed": {
+    "en": "This collection point is marked closed.",
+    "ta": "இந்தச் சேகரிப்பு மையம் மூடப்பட்டதாகக் குறிக்கப்பட்டுள்ளது."
+  },
+  "photoIsReceipt": {
+    "en": "Receipt photo read",
+    "ta": "ரசீது புகைப்படம் படிக்கப்பட்டது"
+  },
+  "photoNotReceipt": {
+    "en": "Photo kept, but it did not look like a receipt.",
+    "ta": "புகைப்படம் சேமிக்கப்பட்டது, ஆனால் அது ரசீது போல இல்லை."
+  },
+  "handover": {
+    "en": "Handed to",
+    "ta": "ஒப்படைத்தது"
+  },
+  "methodPoint": {
+    "en": "Collection point",
+    "ta": "சேகரிப்பு மையம்"
+  },
+  "methodTruck": {
+    "en": "Suction truck",
+    "ta": "உறிஞ்சு லாரி"
+  },
+  "methodPump": {
+    "en": "Mobile pump",
+    "ta": "நடமாடும் பம்ப்"
+  },
+  "methodCollector": {
+    "en": "Waste collector",
+    "ta": "கழிவு சேகரிப்பாளர்"
+  },
+  "methodBin": {
+    "en": "Waste bin",
+    "ta": "கழிவுத் தொட்டி"
+  },
+  "vehicle": {
+    "en": "Vehicle",
+    "ta": "வாகனம்"
+  },
+  "receivedBy": {
+    "en": "Received by",
+    "ta": "பெற்றவர்"
+  },
+  "reasonNoFixedPoint": {
+    "en": "There is no fixed collection point to check, so only your word backs this entry.",
+    "ta": "சரிபார்க்க நிரந்தரச் சேகரிப்பு மையம் இல்லாததால் உங்கள் தகவல் மட்டுமே ஆதாரம்."
+  },
+  "reasonHandoverSlip": {
+    "en": "The photo shows the operator’s slip or the vehicle’s number plate.",
+    "ta": "புகைப்படம் இயக்குநரின் ரசீது அல்லது வாகன எண் பலகையைக் காட்டுகிறது."
+  },
+  "reasonWasteBin": {
+    "en": "Nobody receives waste at a public bin, so this entry stays Declared.",
+    "ta": "பொதுக் கழிவுத் தொட்டியில் யாரும் பெறுவதில்லை, எனவே இது அறிவிப்பு நிலையிலேயே இருக்கும்."
+  },
+  "slipTip": {
+    "en": "Add a photo of the operator’s slip or the number plate to raise this entry to Receipt.",
+    "ta": "இதை ரசீது நிலைக்கு உயர்த்த, இயக்குநரின் ரசீது அல்லது எண் பலகை புகைப்படத்தைச் சேர்க்கவும்."
+  },
+  "photoIsSlip": {
+    "en": "Slip or number plate read",
+    "ta": "ரசீது அல்லது எண் பலகை படிக்கப்பட்டது"
+  },
+  "handoverTitle": {
+    "en": "Show this to the receiver",
+    "ta": "இதைப் பெறுநரிடம் காட்டவும்"
+  },
+  "handoverCode": {
+    "en": "Handover code",
+    "ta": "ஒப்படைப்புக் குறியீடு"
+  },
+  "handoverBody": {
+    "en": "When the treatment plant, truck or collector confirms it, this entry becomes Confirmed, the strongest proof.",
+    "ta": "சுத்திகரிப்பு நிலையம், லாரி அல்லது சேகரிப்பாளர் உறுதிப்படுத்தியவுடன் இது வலிமையான ஆதாரமான உறுதிப்படுத்தப்பட்டது ஆகும்."
+  },
+  "handoverQr": {
+    "en": "QR code for the receiver to scan",
+    "ta": "பெறுநர் ஸ்கேன் செய்ய QR குறியீடு"
+  },
+  "photoNotSlip": {
+    "en": "Photo kept, but it did not show a slip or a number plate.",
+    "ta": "புகைப்படம் சேமிக்கப்பட்டது, ஆனால் அதில் ரசீது அல்லது எண் பலகை தெரியவில்லை."
+  },
+  "locFinding": {
+    "en": "Finding location",
+    "ta": "இருப்பிடத்தைக் கண்டறிகிறது"
+  },
+  "locReady": {
+    "en": "Location known",
+    "ta": "இருப்பிடம் கிடைத்தது"
+  },
+  "locOff": {
+    "en": "Location off",
+    "ta": "இருப்பிடம் அணைந்துள்ளது"
+  },
+  "locIdle": {
+    "en": "Share location",
+    "ta": "இருப்பிடத்தைப் பகிர்"
+  },
+  "locWhy": {
+    "en": "It shows you were at the collection point, so the entry gets Location proof.",
+    "ta": "நீங்கள் சேகரிப்பு மையத்தில் இருந்ததைக் காட்டி, பதிவிற்கு இருப்பிட ஆதாரத்தைப் பெற்றுத் தரும்."
+  },
+  "stageLocating": {
+    "en": "Finding your location",
+    "ta": "உங்கள் இருப்பிடத்தைக் கண்டறிகிறது"
+  },
+  "stageUploading": {
+    "en": "Uploading",
+    "ta": "பதிவேற்றுகிறது"
+  },
+  "stageListening": {
+    "en": "Listening to your recording",
+    "ta": "உங்கள் பதிவைக் கேட்கிறது"
+  },
+  "stageChecking": {
+    "en": "Checking where it went",
+    "ta": "எங்கே சென்றது எனச் சரிபார்க்கிறது"
+  },
+  "stageReplying": {
+    "en": "Writing the reply",
+    "ta": "பதில் எழுதுகிறது"
+  },
+  "stageSlow": {
+    "en": "On a slow connection this can take up to a minute.",
+    "ta": "மெதுவான இணையத்தில் இதற்கு ஒரு நிமிடம் வரை ஆகலாம்."
+  },
+  "nearestOpen": {
+    "en": "Nearest open point",
+    "ta": "அருகிலுள்ள திறந்த மையம்"
+  },
+  "micDeniedTitle": {
+    "en": "The microphone is blocked",
+    "ta": "மைக்ரோஃபோன் தடுக்கப்பட்டுள்ளது"
+  },
+  "micDeniedBody": {
+    "en": "Allow the microphone for this site in your browser settings, or type instead.",
+    "ta": "உங்கள் உலாவி அமைப்புகளில் மைக்ரோஃபோனை அனுமதிக்கவும், அல்லது தட்டச்சு செய்யவும்."
+  },
+  "micMissingTitle": {
+    "en": "This browser cannot record here",
+    "ta": "இந்த உலாவியால் இங்கே பதிவு செய்ய முடியாது"
+  },
+  "micMissingBody": {
+    "en": "Type what you emptied and where instead.",
+    "ta": "அதற்குப் பதிலாக என்ன காலி செய்தீர்கள், எங்கே எனத் தட்டச்சு செய்யவும்."
+  },
+  "locDeniedTitle": {
+    "en": "Location is off",
+    "ta": "இருப்பிடம் அணைந்துள்ளது"
+  },
+  "locDeniedBody": {
+    "en": "Entries will be saved as Declared. Turn on location for this site to prove where you were.",
+    "ta": "பதிவுகள் அறிவிப்பாகச் சேமிக்கப்படும். உங்கள் இடத்தை நிரூபிக்க இருப்பிடத்தை இயக்கவும்."
+  },
+  "offlineTitle": {
+    "en": "No network",
+    "ta": "இணைய இணைப்பு இல்லை"
+  },
+  "offlineBody": {
+    "en": "Nothing was sent. Check your mobile data and try again.",
+    "ta": "எதுவும் அனுப்பப்படவில்லை. மொபைல் டேட்டாவைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்."
+  },
+  "notUnderstoodTitle": {
+    "en": "Not saved",
+    "ta": "சேமிக்கப்படவில்லை"
+  },
+  "notUnderstoodBody": {
+    "en": "Say what you emptied, how much, and where.",
+    "ta": "என்ன காலி செய்தீர்கள், எவ்வளவு, எங்கே என்று சொல்லுங்கள்."
+  },
+  "unusableTitle": {
+    "en": "That recording could not be used",
+    "ta": "அந்தப் பதிவைப் பயன்படுத்த முடியவில்லை"
+  },
+  "serviceTitle": {
+    "en": "The language service did not answer",
+    "ta": "மொழிச் சேவை பதிலளிக்கவில்லை"
+  },
+  "serviceBody": {
+    "en": "Nothing was saved. Try again in a moment.",
+    "ta": "எதுவும் சேமிக்கப்படவில்லை. சற்று நேரம் கழித்து மீண்டும் முயற்சிக்கவும்."
+  },
+  "serverTitle": {
+    "en": "Could not save",
+    "ta": "சேமிக்க முடியவில்லை"
+  },
+  "fixFailed": {
+    "en": "Could not change the quantity",
+    "ta": "அளவை மாற்ற முடியவில்லை"
+  },
+  "tryAgain": {
+    "en": "Try again",
+    "ta": "மீண்டும் முயற்சி"
+  },
+  "typeInstead": {
+    "en": "Type instead",
+    "ta": "தட்டச்சு செய்யவும்"
+  },
+  "dismiss": {
+    "en": "Dismiss",
+    "ta": "மூடு"
+  },
+  "boatMissingTitle": {
+    "en": "This boat is not registered",
+    "ta": "இந்தப் படகு பதிவு செய்யப்படவில்லை"
+  },
+  "boatMissingBody": {
+    "en": "Go back and pick your boat from the list.",
+    "ta": "பின்சென்று பட்டியலிலிருந்து உங்கள் படகைத் தேர்ந்தெடுக்கவும்."
+  },
+  "loadFailTitle": {
+    "en": "Could not load your boat",
+    "ta": "உங்கள் படகை ஏற்ற முடியவில்லை"
+  },
+  "pickBoat": {
+    "en": "Pick your boat",
+    "ta": "உங்கள் படகைத் தேர்ந்தெடு"
+  }
+}

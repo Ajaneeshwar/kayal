@@ -1,21 +1,25 @@
 import { t } from '../i18n/index.ts';
-import { LANGS, setLang, useLang, type Lang } from '../i18n/language.ts';
+import { FONT_CLASS, LANGS, setLang, useLang, type AltLang, type Lang } from '../i18n/language.ts';
 import { Select } from './Select.tsx';
 
 /** The full name of each choice, in the menu and on the language page. */
 export const LANG_NAMES: Record<Lang, string> = {
   en: 'English',
   ml: 'മലയാളം (Malayalam)',
+  ta: 'தமிழ் (Tamil)',
+  hi: 'हिन्दी (Hindi)',
   both: 'English + മലയാളം',
 };
 
 /** What the closed switch shows. */
-const SHORT: Record<Lang, { text: string; ml: boolean }[]> = {
-  en: [{ text: 'EN', ml: false }],
-  ml: [{ text: 'മലയാളം', ml: true }],
+const SHORT: Record<Lang, { text: string; lang: 'en' | AltLang }[]> = {
+  en: [{ text: 'EN', lang: 'en' }],
+  ml: [{ text: 'മലയാളം', lang: 'ml' }],
+  ta: [{ text: 'தமிழ்', lang: 'ta' }],
+  hi: [{ text: 'हिन्दी', lang: 'hi' }],
   both: [
-    { text: 'EN', ml: false },
-    { text: 'മലയാളം', ml: true },
+    { text: 'EN', lang: 'en' },
+    { text: 'മലയാളം', lang: 'ml' },
   ],
 };
 
@@ -36,7 +40,11 @@ export function LanguageSwitch({ compact = false, className = '' }: { /** Globe 
     <Select
       value={lang}
       onChange={(value) => setLang(value as Lang)}
-      options={LANGS.map((value) => ({ value, label: LANG_NAMES[value], lang: value === 'en' ? 'en' : 'ml' }))}
+      options={LANGS.map((value) => ({
+        value,
+        label: LANG_NAMES[value],
+        lang: value === 'en' ? 'en' : value === 'both' ? 'ml' : value,
+      }))}
       aria-label={label.ml ? `${label.en} · ${label.ml}` : label.en}
       menuAlign="end"
       menuWidth="content"
@@ -51,7 +59,7 @@ export function LanguageSwitch({ compact = false, className = '' }: { /** Globe 
             className={`whitespace-nowrap ${compact ? 'hidden' : lang === 'both' ? 'flex flex-col items-start gap-0.5 text-[0.6875rem]' : 'flex'}`}
           >
             {SHORT[lang].map((part) => (
-              <span key={part.text} lang={part.ml ? 'ml' : 'en'} className={part.ml ? 'font-ml font-medium leading-none' : 'leading-none'}>
+              <span key={part.text} lang={part.lang} className={part.lang !== 'en' ? `${FONT_CLASS[part.lang]} font-medium leading-none` : 'leading-none'}>
                 {part.text}
               </span>
             ))}

@@ -23,6 +23,24 @@ const CHOICES: { lang: Lang; name: ReactNode; note: StringKey }[] = [
     note: 'langMlNote',
   },
   {
+    lang: 'ta',
+    name: (
+      <span lang="ta" className="font-ta font-semibold tracking-normal">
+        தமிழ்
+      </span>
+    ),
+    note: 'langTaNote',
+  },
+  {
+    lang: 'hi',
+    name: (
+      <span lang="hi" className="font-hi font-semibold tracking-normal">
+        हिन्दी
+      </span>
+    ),
+    note: 'langHiNote',
+  },
+  {
     lang: 'both',
     name: (
       <>
@@ -62,12 +80,12 @@ function Check() {
 }
 
 /**
- * The first screen on a new device: three large language choices. English is pre-selected and
+ * The first screen on a new device: five large language choices. English is pre-selected and
  * a single tap on any choice saves it and opens the app.
  */
 export function LanguagePage({ backdrop }: { backdrop?: ReactNode }) {
   useEffect(() => {
-    document.title = 'Choose your language · Kayal Log';
+    document.title = 'Choose your language · Sagar Log';
   }, []);
 
   return (
@@ -85,7 +103,7 @@ export function LanguagePage({ backdrop }: { backdrop?: ReactNode }) {
         <motion.div initial="hidden" animate="show" variants={group}>
           <motion.div variants={item} className="flex h-12 items-center gap-2">
             <BrandMark className="size-7 text-gold" />
-            <span className="font-display text-[1.125rem] font-semibold tracking-[-0.01em]">Kayal Log</span>
+            <span className="font-display text-[1.125rem] font-semibold tracking-[-0.01em]">Sagar Log</span>
           </motion.div>
 
           <motion.h1 variants={item} className="mt-6 font-display text-title font-semibold">

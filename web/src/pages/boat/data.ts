@@ -1,6 +1,9 @@
 // API calls and record shapes for the boat record page. See docs/API.md.
 import { en, type BoatStringKey } from './strings.ts';
+import { fillText, loadText, type LangDict, type Text } from '../../i18n/language.ts';
 import mlFile from './ml.json';
+import taFile from './ta.json';
+import hiFile from './hi.json';
 import type { Method } from '../../components/MethodIcon.tsx';
 
 export type BoatState = 'verified' | 'declared' | 'overdue';
@@ -93,24 +96,21 @@ export interface Chain {
   brokenAt: number | null;
 }
 
-export interface Text {
-  en: string;
-  ml: string;
-}
+export type { Text };
 
-const ml = mlFile as Record<string, { en: string; ml: string } | undefined>;
+const dicts = {
+  ml: mlFile as LangDict,
+  ta: taFile as LangDict,
+  hi: hiFile as LangDict,
+};
 
-/** The English string and its Malayalam. A translation of an older English source is dropped. */
+/** The English string and its translations. A translation of an older English source is dropped. */
 export function bt(key: BoatStringKey): Text {
-  const entry = ml[key];
-  return { en: en[key], ml: entry && entry.en === en[key] ? entry.ml : '' };
+  return loadText(en[key], key, dicts);
 }
 
-/** Fills `{name}`-style placeholders in both languages. Placeholders stay English tokens in ml.json. */
-export function fill(text: Text, values: Record<string, string>): Text {
-  const sub = (s: string) => s.replace(/\{(\w+)\}/g, (all, k: string) => values[k] ?? all);
-  return { en: sub(text.en), ml: text.ml ? sub(text.ml) : '' };
-}
+/** Fills `{name}`-style placeholders across every language. Placeholders stay English tokens in translation JSON files. */
+export const fill = fillText;
 
 export class NotFoundError extends Error {}
 

@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState, useSyncExternalStore, type Re
 import { AnimatePresence, motion, type Variants } from 'motion/react';
 import { AppShell } from '../../components/AppShell.tsx';
 import { LanguagePage } from '../../components/LanguagePage.tsx';
-import { useLang, useLangChosen, usePick } from '../../i18n/language.ts';
+import { fillText, useLang, useLangChosen, usePick } from '../../i18n/language.ts';
 import { t } from '../../i18n/index.ts';
 import { Bi } from '../../components/Bi.tsx';
 import { StatusBadge } from '../../components/StatusBadge.tsx';
@@ -45,7 +45,7 @@ function Hero({ ready, onSignin }: { ready: boolean; onSignin: (from: HTMLElemen
         className="mx-auto max-w-[76rem] px-5 pt-20 sm:px-6 lg:px-8 lg:pt-24"
       >
         <motion.p variants={heroItem} className="text-caption font-semibold text-gold">
-          Kayal Log · Indian coast<span className="hidden sm:inline"> · Fishing harbours</span>
+          Sagar Log · Indian coast<span className="hidden sm:inline"> · Fishing harbours</span>
         </motion.p>
         <motion.div variants={heroItem}>
           <Bi
@@ -78,7 +78,7 @@ function Hero({ ready, onSignin }: { ready: boolean; onSignin: (from: HTMLElemen
               <span className="min-w-0 flex-1">
                 <span className="block font-semibold">{boat.name}</span>
                 <span className="mb-1 block break-words text-caption text-ink-muted">{boat.registration}</span>
-                <Bi text={{ en: logged.en.replace('{days}', String(loggedDays)), ml: logged.ml.replace('{days}', String(loggedDays)) }} className="mb-1 block text-caption text-ink-muted" />
+                <Bi text={fillText(logged, { days: String(loggedDays) })} className="mb-1 block text-caption text-ink-muted" />
                 <StatusBadge state={boat.status.state} bilingual={false} />
               </span>
               <ArrowIcon className="size-5 shrink-0 text-gold-ink transition-transform group-hover:translate-x-0.5" />
@@ -128,7 +128,7 @@ function Steps() {
                     <Seal state={state} stamp={false} className="size-10 shrink-0" />
                     <div className="min-w-0">
                       <Bi k={state} className="text-small font-semibold text-ink-inverse" />
-                      <Bi text={{ en: en[`${state}Meaning`], ml: '' }} className="mt-0.5 text-caption text-ink-inverse-muted" />
+                      <Bi text={{ en: en[`${state}Meaning`], ml: '', ta: '', hi: '' }} className="mt-0.5 text-caption text-ink-inverse-muted" />
                     </div>
                   </li>
                 ))}
@@ -146,7 +146,7 @@ function SignInButton({ open, onClick, ref }: { open: boolean; onClick: () => vo
   const lang = useLang();
   // "സൈൻ ഇൻ ചെയ്യുക" is about 2.5 times as wide as "Sign in". Below 400 px it wraps onto two lines,
   // so the logo, this button and the language switch still fit a 360 px phone.
-  const wrap = lang === 'both' ? 'max-[400px]:max-w-[4.25rem]' : lang === 'ml' ? 'max-[400px]:max-w-[5.5rem]' : '';
+  const wrap = lang === 'both' ? 'max-[400px]:max-w-[4.25rem]' : lang !== 'en' ? 'max-[400px]:max-w-[5.5rem]' : '';
   return (
     <button
       ref={ref}
@@ -231,8 +231,8 @@ export default function LandingPage() {
   return (
     <AppShell
       footer={<LandingFooter />}
-      // In Malayalam a 360 px header has no room for the switch's language name as well.
-      compactLanguage={narrow && lang === 'ml'}
+      // In non-English single-language modes a 360 px header has no room for the switch's language name as well.
+      compactLanguage={narrow && (lang === 'ml' || lang === 'ta' || lang === 'hi')}
       headerEnd={<SignInButton ref={signinButton} open={isOpen} onClick={() => openSignin(undefined, signinButton.current)} />}>
       <Hero ready={ready} onSignin={(from) => openSignin(undefined, from)} />
       <Steps />

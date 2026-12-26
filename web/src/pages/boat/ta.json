@@ -1,0 +1,318 @@
+{
+  "noPlaceNamed": {
+    "en": "No place named",
+    "ta": "இடம் குறிப்பிடப்படவில்லை"
+  },
+  "sticker": {
+    "en": "Printable sticker",
+    "ta": "அச்சிடக்கூடிய ஸ்டிக்கர்"
+  },
+  "stickerScan": {
+    "en": "Scan to see this boat’s waste record",
+    "ta": "இந்தப் படகின் கழிவுப் பதிவைப் பார்க்க ஸ்கேன் செய்யவும்"
+  },
+  "stickerLoading": {
+    "en": "Preparing the sticker…",
+    "ta": "ஸ்டிக்கர் தயாராகிறது…"
+  },
+  "stickerError": {
+    "en": "Could not prepare this sticker. Check the boat link and try again.",
+    "ta": "இந்த ஸ்டிக்கரைத் தயாரிக்க முடியவில்லை. படகு இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்."
+  },
+  "print": {
+    "en": "Print",
+    "ta": "அச்சிடு"
+  },
+  "retrySticker": {
+    "en": "Try again",
+    "ta": "மீண்டும் முயற்சி"
+  },
+  "recordLabel": {
+    "en": "Public waste record",
+    "ta": "பொதுக் கழிவுப் பதிவு"
+  },
+  "registration": {
+    "en": "Registration",
+    "ta": "பதிவு எண்"
+  },
+  "sealVerified": {
+    "en": "Verified",
+    "ta": "சரிபார்க்கப்பட்டது"
+  },
+  "sealDeclared": {
+    "en": "Declared only",
+    "ta": "அறிவிப்பு மட்டும்"
+  },
+  "sealOverdue": {
+    "en": "Overdue",
+    "ta": "காலாவதியானது"
+  },
+  "sentenceVerified": {
+    "en": "This boat emptied its sewage tank at a treatment plant, and the crew’s phone was there when they logged it.",
+    "ta": "இந்தப் படகு ஒரு சுத்திகரிப்பு நிலையத்தில் தனது கழிவுநீர்த் தொட்டியைக் காலி செய்தது. பதிவு செய்தபோது பணியாளர்களின் தொலைபேசி அங்கே இருந்தது."
+  },
+  "sentenceVerifiedSlip": {
+    "en": "This boat handed its sewage to a truck or pump, and a photo of the operator’s slip or number plate backs it up.",
+    "ta": "இந்தப் படகு தனது கழிவுநீரை ஒரு லாரி அல்லது பம்பிடம் ஒப்படைத்தது; இயக்குநரின் ரசீது அல்லது வாகன எண் பலகை புகைப்படம் அதற்கு ஆதாரமாக உள்ளது."
+  },
+  "sentenceDeclared": {
+    "en": "The crew says they emptied the sewage tank, but nothing confirms where the waste went.",
+    "ta": "கழிவுநீர்த் தொட்டியைக் காலி செய்ததாகப் பணியாளர்கள் கூறுகிறார்கள்; ஆனால் கழிவு எங்கே சென்றது என்பதை வேறு எதுவும் உறுதிப்படுத்தவில்லை."
+  },
+  "sentenceOverdue": {
+    "en": "This boat has not logged emptying its sewage tank in the last 90 days.",
+    "ta": "கடந்த 90 நாட்களில் கழிவுநீர்த் தொட்டியைக் காலி செய்ததாக இந்தப் படகு பதிவு செய்யவில்லை."
+  },
+  "sentenceConfirmedPlant": {
+    "en": "The treatment plant confirmed it received this boat’s sewage.",
+    "ta": "இந்தப் படகின் கழிவுநீரைப் பெற்றதைச் சுத்திகரிப்பு நிலையம் உறுதிப்படுத்தியுள்ளது."
+  },
+  "sentenceConfirmedTruck": {
+    "en": "The suction truck operator confirmed they took this boat’s sewage.",
+    "ta": "இந்தப் படகின் கழிவுநீரை எடுத்ததை உறிஞ்சு லாரி இயக்குநர் உறுதிப்படுத்தியுள்ளார்."
+  },
+  "sentenceConfirmedPump": {
+    "en": "The pump boat operator confirmed they took this boat’s sewage.",
+    "ta": "இந்தப் படகின் கழிவுநீரை எடுத்ததைப் பம்ப் படகு இயக்குநர் உறுதிப்படுத்தியுள்ளார்."
+  },
+  "sentenceConfirmedCollector": {
+    "en": "The waste collector confirmed they took this boat’s waste.",
+    "ta": "இந்தப் படகின் கழிவைப் பெற்றதைக் கழிவு சேகரிப்பாளர் உறுதிப்படுத்தியுள்ளார்."
+  },
+  "lastEmptied": {
+    "en": "Sewage last emptied",
+    "ta": "கடைசியாகக் கழிவுநீர் காலி செய்தது"
+  },
+  "where": {
+    "en": "Where",
+    "ta": "எங்கே"
+  },
+  "proof": {
+    "en": "Proof",
+    "ta": "ஆதாரம்"
+  },
+  "daysLeft": {
+    "en": "Days left before overdue",
+    "ta": "காலாவதியாக மீதமுள்ள நாட்கள்"
+  },
+  "overdueBy": {
+    "en": "Overdue by",
+    "ta": "காலாவதியான நாட்கள்"
+  },
+  "lastEntryProof": {
+    "en": "Proof of last sewage entry",
+    "ta": "கடைசி கழிவுநீர் பதிவின் ஆதாரம்"
+  },
+  "daysOverdue": {
+    "en": "{days} days overdue",
+    "ta": "{days} நாட்கள் காலாவதியானது"
+  },
+  "emptyEvery": {
+    "en": "Must empty every {days} days",
+    "ta": "ஒவ்வொரு {days} நாட்களுக்கும் காலி செய்ய வேண்டும்"
+  },
+  "logTitle": {
+    "en": "Waste log",
+    "ta": "கழிவுப் பதிவு"
+  },
+  "kindSewage": {
+    "en": "Sewage tank emptied",
+    "ta": "கழிவுநீர்த் தொட்டி காலி செய்யப்பட்டது"
+  },
+  "kindSolid": {
+    "en": "Nets, gear and dry waste handed over",
+    "ta": "வலைகள், மீன்பிடி உபகரணங்கள் மற்றும் உலர் கழிவு ஒப்படைக்கப்பட்டது"
+  },
+  "kindOil": {
+    "en": "Used engine oil handed over",
+    "ta": "பயன்படுத்திய எஞ்சின் எண்ணெய் ஒப்படைக்கப்பட்டது"
+  },
+  "levelConfirmed": {
+    "en": "Confirmed",
+    "ta": "உறுதிப்படுத்தப்பட்டது"
+  },
+  "levelReceipt": {
+    "en": "Receipt",
+    "ta": "ரசீது"
+  },
+  "levelLocation": {
+    "en": "Location",
+    "ta": "இருப்பிடம்"
+  },
+  "levelDeclared": {
+    "en": "Declared",
+    "ta": "அறிவிப்பு"
+  },
+  "levelDisputed": {
+    "en": "Disputed",
+    "ta": "முரண்பாடு"
+  },
+  "meaningConfirmed": {
+    "en": "The plant, truck or collector that took the waste confirmed they received it.",
+    "ta": "கழிவைப் பெற்ற நிலையம், லாரி அல்லது சேகரிப்பாளர் அதைப் பெற்றதாக உறுதிப்படுத்தியுள்ளனர்."
+  },
+  "meaningReceipt": {
+    "en": "The phone was at an open collection point and the receipt photo was read.",
+    "ta": "தொலைபேசி திறந்த சேகரிப்பு மையத்தில் இருந்தது; ரசீது புகைப்படமும் படிக்கப்பட்டது."
+  },
+  "meaningLocation": {
+    "en": "The phone was at an open collection point when the crew logged it.",
+    "ta": "பணியாளர்கள் பதிவு செய்தபோது தொலைபேசி திறந்த சேகரிப்பு மையத்தில் இருந்தது."
+  },
+  "meaningDeclared": {
+    "en": "The crew said it. Nothing else confirms it.",
+    "ta": "பணியாளர்கள் கூறியுள்ளனர். வேறு எதுவும் இதை உறுதிப்படுத்தவில்லை."
+  },
+  "meaningDisputed": {
+    "en": "The receiver said the waste never reached them. It does not count toward the seal.",
+    "ta": "கழிவு தங்களுக்கு வரவில்லை என்று பெறுநர் கூறியுள்ளார். இது முத்திரையில் கணக்கிடப்படாது."
+  },
+  "legendLevels": {
+    "en": "Proof on each entry, strongest first",
+    "ta": "ஒவ்வொரு பதிவின் ஆதாரமும், வலிமையானது முதலில்"
+  },
+  "confirmedBy": {
+    "en": "Confirmed by {name}",
+    "ta": "{name} உறுதிப்படுத்தியது"
+  },
+  "receivedQuantity": {
+    "en": "Quantity received",
+    "ta": "பெற்ற அளவு"
+  },
+  "disputedBy": {
+    "en": "{name} said they did not receive this waste.",
+    "ta": "இந்தக் கழிவைப் பெறவில்லை என்று {name} கூறியுள்ளனர்."
+  },
+  "disputedNote": {
+    "en": "This entry does not count toward the seal.",
+    "ta": "இந்தப் பதிவு முத்திரையில் கணக்கிடப்படாது."
+  },
+  "handoverCode": {
+    "en": "Handover code",
+    "ta": "ஒப்படைப்புக் குறியீடு"
+  },
+  "corrected": {
+    "en": "Quantity corrected",
+    "ta": "அளவு திருத்தப்பட்டது"
+  },
+  "withdrawnBy": {
+    "en": "Withdrawn by the inspector: {reason}",
+    "ta": "ஆய்வாளரால் திரும்பப் பெறப்பட்டது: {reason}"
+  },
+  "withdrawnNoReason": {
+    "en": "Withdrawn by the inspector",
+    "ta": "ஆய்வாளரால் திரும்பப் பெறப்பட்டது"
+  },
+  "withdrawnNote": {
+    "en": "This entry is not counted in the seal. It stays here so the record shows every change.",
+    "ta": "இந்தப் பதிவு முத்திரையில் கணக்கிடப்படாது. அனைத்து மாற்றங்களையும் காட்ட இது இங்கே இருக்கும்."
+  },
+  "receiptPhoto": {
+    "en": "Receipt photo",
+    "ta": "ரசீது புகைப்படம்"
+  },
+  "methodPoint": {
+    "en": "Collection point",
+    "ta": "சேகரிப்பு மையம்"
+  },
+  "methodTruck": {
+    "en": "Suction truck",
+    "ta": "உறிஞ்சு லாரி"
+  },
+  "methodPump": {
+    "en": "Mobile pump",
+    "ta": "நடமாடும் பம்ப்"
+  },
+  "methodCollector": {
+    "en": "Waste collector",
+    "ta": "கழிவு சேகரிப்பாளர்"
+  },
+  "methodBin": {
+    "en": "Waste bin",
+    "ta": "கழிவுத் தொட்டி"
+  },
+  "vehicle": {
+    "en": "Vehicle",
+    "ta": "வாகனம்"
+  },
+  "receivedBy": {
+    "en": "Received by",
+    "ta": "பெற்றவர்"
+  },
+  "reasonNoFixedPoint": {
+    "en": "Handed over away from a plant, so the phone’s location cannot confirm it. No photo of a slip or number plate backs it up.",
+    "ta": "நிலையத்திற்கு வெளியே ஒப்படைக்கப்பட்டதால் தொலைபேசி இருப்பிடம் இதை உறுதிப்படுத்த முடியாது. ரசீது அல்லது எண் பலகை புகைப்படமும் இல்லை."
+  },
+  "reasonHandoverSlip": {
+    "en": "A photo of the operator’s slip or the vehicle’s number plate backs this handover.",
+    "ta": "இயக்குநரின் ரசீது அல்லது வாகன எண் பலகை புகைப்படம் இந்த ஒப்படைப்பிற்கு ஆதாரமாக உள்ளது."
+  },
+  "reasonWasteBin": {
+    "en": "Put in a public waste bin. Nobody receives it there, so it stays Declared.",
+    "ta": "பொதுக் கழிவுத் தொட்டியில் போடப்பட்டது. அங்கே யாரும் பெறுவதில்லை என்பதால் இது அறிவிப்பு நிலையிலேயே இருக்கும்."
+  },
+  "legendTruckTitle": {
+    "en": "Handed to a truck, pump or collector",
+    "ta": "லாரி, பம்ப் அல்லது சேகரிப்பாளரிடம் ஒப்படைத்தது"
+  },
+  "legendTruckBody": {
+    "en": "Some boats hand their waste to a septic truck on the shore, a pump boat or a waste collector instead of a plant. Such an entry stays Declared until a photo of the operator’s slip or the vehicle’s number plate backs it up. Then it counts as Receipt. When the operator confirms it on Sagar Log, it becomes Confirmed.",
+    "ta": "சில படகுகள் கழிவை நிலையத்திற்குப் பதிலாகக் கரையில் உள்ள செப்டிக் லாரி, பம்ப் படகு அல்லது கழிவு சேகரிப்பாளரிடம் ஒப்படைக்கின்றன. இயக்குநரின் ரசீது அல்லது வாகன எண் பலகை புகைப்படம் சேர்க்கப்படும் வரை அது அறிவிப்பு நிலையிலேயே இருக்கும். பிறகு ரசீது நிலையைப் பெறும். சாகர் லாக்கில் இயக்குநர் உறுதிப்படுத்தியவுடன் உறுதிப்படுத்தப்பட்டது ஆகும்."
+  },
+  "chainOk": {
+    "en": "Record intact",
+    "ta": "பதிவு பாதுகாப்பாக உள்ளது"
+  },
+  "chainBroken": {
+    "en": "Record altered",
+    "ta": "பதிவு மாற்றப்பட்டுள்ளது"
+  },
+  "boatChainIntact": {
+    "en": "This boat’s {count} entries are sealed and intact. Each entry is sealed to the one before it so old entries cannot be quietly changed.",
+    "ta": "இந்தப் படகின் {count} பதிவுகளும் முத்திரையிடப்பட்டுப் பாதுகாப்பாக உள்ளன. பழைய பதிவுகளை மறைமுகமாக மாற்ற முடியாதபடி ஒவ்வொரு பதிவும் முந்தைய பதிவுடன் இணைக்கப்பட்டுள்ளது."
+  },
+  "share": {
+    "en": "Share",
+    "ta": "பகிர்"
+  },
+  "linkCopied": {
+    "en": "Link copied",
+    "ta": "இணைப்பு நகலெடுக்கப்பட்டது"
+  },
+  "shareFailed": {
+    "en": "Could not share the link. Copy the address from your browser.",
+    "ta": "இணைப்பைப் பகிர முடியவில்லை. உங்கள் உலாவியில் இருந்து முகவரியை நகலெடுக்கவும்."
+  },
+  "sealHelp": {
+    "en": "What does this mean?",
+    "ta": "இதன் அர்த்தம் என்ன?"
+  },
+  "reportTitle": {
+    "en": "Report dumping",
+    "ta": "கழிவு கொட்டுவதைப் புகாரளி"
+  },
+  "reportPrompt": {
+    "en": "Did you see waste going into the water?",
+    "ta": "நீரில் கழிவு கொட்டுவதைப் பார்த்தீர்களா?"
+  },
+  "sendReport": {
+    "en": "Send report",
+    "ta": "புகாரை அனுப்பு"
+  },
+  "reportSent": {
+    "en": "Report sent",
+    "ta": "புகார் அனுப்பப்பட்டது"
+  },
+  "howToRead": {
+    "en": "How to read the seal",
+    "ta": "முத்திரையை எப்படிப் புரிந்துகொள்வது"
+  },
+  "notFound": {
+    "en": "Boat not found",
+    "ta": "படகு கிடைக்கவில்லை"
+  },
+  "goHome": {
+    "en": "Go to the start",
+    "ta": "தொடக்கத்திற்குச் செல்"
+  }
+}

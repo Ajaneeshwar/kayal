@@ -1,10 +1,10 @@
-# Kayal Log
+# Sagar Log
 
-A multilingual voice logbook that lets Indian coastal fishing boats prove where their waste went.
+A multilingual voice logbook for waste handovers from Indian boats, covering fishing harbours and the coast across India.
 
-Adapted for the **Sarvam Year-End Hackathon** from the original Kayal Log product (historically built solo at HackaThoni, Alappuzha, 21–22 November 2026).
+Adapted for the **Sarvam Year-End Hackathon**. The project originally began as Kayal Log for the Alappuzha backwaters (HackaThoni, November 2026), and is now Sagar Log for coastal boats and fishing harbours across India.
 
-Historical v1 deck (Alappuzha backwaters / HackaThoni edition, not the current sea pitch): [docs/deck/kayal-log.pptx](docs/deck/kayal-log.pptx), with slide images in [docs/deck/slides](docs/deck/slides).
+Historical v1 deck (earlier HackaThoni edition, kept for archive): [docs/deck/kayal-log.pptx](docs/deck/kayal-log.pptx), with slide images in [docs/deck/slides](docs/deck/slides).
 
 ## Try it
 
@@ -17,15 +17,15 @@ Start the app locally with the instructions in [Run it](#run-it). All boats, har
 
 ## The problem
 
-When fishing boats return to harbour, holding-tank waste, used engine oil, plastic and damaged nets can be handed off to shore collection points, suction trucks, pump boats or waste collectors. Without a simple, shared record of each handover, crews have no easy way to show where waste went, harbour receivers and trucks have no linked pickup-to-unload trail, and inspectors and coastal visitors cannot easily verify boat records.
+When fishing boats return to harbour, holding-tank sewage, used engine oil, plastic, damaged nets and fishing gear can be handed off to shore collection points, suction trucks, pump boats or waste collectors. Without a simple, shared record of each handover, crews have no easy way to show where waste went, harbour receivers and trucks have no linked pickup-to-unload trail, and inspectors and coastal visitors cannot easily verify boat records.
 
 ## What it does
 
-A crew member says what waste they emptied and who took it. The handover can be at a harbour collection point, to a suction truck, a pump boat or a waste collector, or into a waste bin. Kayal Log records the vehicle number and the receiver, checks the phone's location against the known collection points, and adds the entry to the boat's public record. The crew's phone then shows a handover code and a QR code. The plant, truck or collector that took the waste confirms it on their own phone.
+A crew member says what waste they emptied or handed over (sewage tank emptying, nets, fishing gear and dry/plastic waste, or used engine oil) and who took it. The handover can be at a harbour collection point, to a suction truck, a pump boat or a waste collector, or into a waste bin. Sagar Log records the vehicle number and the receiver, checks the phone's location against the known collection points, and adds the entry to the boat's public record. The crew's phone then shows a handover code and a QR code. The plant, truck or collector that took the waste confirms it on their own phone.
 
 The crew can speak Malayalam, Tamil, Hindi or another Indian language, and they hear the reply in the language they spoke. They can also type. Recording takes one tap to start and one tap to send. After an entry is saved, the crew can add a receipt or slip photo to it, or tap Fix to correct a misheard quantity. The crew can also ask where to empty waste, and the reply names the open collection points that take it, with directions when the phone shares its location.
 
-The screens open in English. Every page has a language switch for English, Malayalam, or English with Malayalam beside it, and it remembers the choice.
+The screens open in English. Every page has a language switch for English, Malayalam, Tamil, Hindi, or English with Malayalam beside it, and it remembers the choice.
 
 | Screen | Path | For | What happens |
 | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ The screens open in English. Every page has a language switch for English, Malay
 
 <img src="docs/screens/landing-desktop.png" alt="Historical v1 landing screenshot showing the original layout" width="100%">
 
-Historical v1 screenshot (Alappuzha backwaters edition) — showing the original layout and live boat-record flow.
+Historical v1 screenshot — showing the original layout and live boat-record flow.
 
 Each entry gets one of four proof levels, from weakest to strongest. The seal is the boat's sewage status, not the proof badge on an individual entry. The seal column below applies to sewage entries within the configured overdue window (`OVERDUE_DAYS`, 90 days by default), excluding withdrawn and disputed entries. Solid-waste entries do not determine the seal.
 
@@ -69,7 +69,7 @@ On the dashboard, an inspector can:
 
 ## Screenshots (historical v1 UI)
 
-These screenshots are from the original HackaThoni Alappuzha release and illustrate the workflow; run the app locally to view the refreshed coastal fishing-boat UI and sample data.
+These screenshots are from the original v1 release and illustrate the workflow; run the app locally to view the Sagar Log coastal fishing-boat UI and sample data.
 
 <table>
   <tr>
@@ -152,7 +152,7 @@ flowchart LR
 ## Focus areas
 
 - **Coastal harbour operations**: built around fishing-boat waste handovers between boats, harbour collection points, suction trucks, pump boats and collectors.
-- **Voice & Indian languages**: crews speak Malayalam, Tamil, Hindi or another Indian language and hear the reply back via Sarvam (`saaras:v4`, `sarvam-translate:v1`, `bulbul:v4-flash`). Screens offer English, Malayalam, or both side by side.
+- **Voice & Indian languages**: crews speak Malayalam, Tamil, Hindi or another Indian language and hear the reply back via Sarvam (`saaras:v4`, `sarvam-translate:v1`, `bulbul:v4-flash`). Screens offer English, Malayalam, Tamil, Hindi, or English with Malayalam side by side.
 - **Physical-world verification**: phone location, receipt/slip photos, number-plate checks, handover QR codes, boat stickers and truck pickup-vs-unload reconciliation tie digital records to physical handovers.
 
 ## Tech stack
@@ -176,7 +176,7 @@ cp .env.example .env        # then set SARVAM_API_KEY and ADMIN_PIN
 npm start                   # runs node server.mjs
 ```
 
-The server prints `Kayal Log is running at http://127.0.0.1:3000`. It serves the built frontend from `web/dist`.
+The server prints `Sagar Log is running at http://127.0.0.1:3000`. It serves the built frontend from `web/dist`.
 
 Environment variables, set in `.env` or the shell:
 
@@ -232,4 +232,4 @@ Every route is described in [docs/API.md](docs/API.md).
 
 ## Historical references
 
-The original Alappuzha backwater v1 context and press links are archived in [docs/PITCH.md](docs/PITCH.md) and [docs/deck/news/SOURCES.md](docs/deck/news/SOURCES.md). They describe the earlier HackaThoni edition, not coastal fishing-boat regulations.
+The earlier v1 context and press links are archived in [docs/PITCH.md](docs/PITCH.md) and [docs/deck/news/SOURCES.md](docs/deck/news/SOURCES.md). They describe the original HackaThoni edition, not India-wide coastal fishing-boat regulations.

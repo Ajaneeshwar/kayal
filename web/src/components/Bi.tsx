@@ -1,6 +1,6 @@
 import type { ElementType, ReactNode } from 'react';
 import { t, type StringKey, type Text } from '../i18n/index.ts';
-import { useLang } from '../i18n/language.ts';
+import { FONT_CLASS, pickEntry, useLang } from '../i18n/language.ts';
 
 interface BiProps {
   /** A key from i18n/strings.ts, or a ready pair. */
@@ -18,27 +18,20 @@ interface BiProps {
 
 /**
  * A string in the visitor's chosen language. In the mixed setting, Malayalam sits beside its
- * English meaning. Every Malayalam string on screen goes through this.
+ * English meaning. Every translated UI string on screen goes through this.
  */
 export function Bi({ k, text, as: Tag = 'span', layout = 'stack', className = '', mlClassName = '', enClassName = '', id }: BiProps) {
   const lang = useLang();
-  const pair = text ?? (k ? t(k) : { en: '', ml: '' });
+  const pair = text ?? (k ? t(k) : { en: '', ml: '', ta: '', hi: '' });
 
-  // One language: the single line takes the main (English) styling.
-  if (lang === 'en' || (lang === 'ml' && !pair.ml)) {
+  // Single-language modes: English, Malayalam, Tamil, or Hindi (falling back to English if missing).
+  if (lang !== 'both') {
+    const picked = pickEntry(pair, lang);
+    const fontClass = picked.lang === 'en' ? '' : `${FONT_CLASS[picked.lang]} tracking-normal normal-case [overflow-wrap:anywhere] `;
     return (
       <Tag id={id} className={className}>
-        <span lang="en" className={`${layout === 'inline' ? '' : 'block'} ${enClassName}`}>
-          {pair.en}
-        </span>
-      </Tag>
-    );
-  }
-  if (lang === 'ml') {
-    return (
-      <Tag id={id} className={className}>
-        <span lang="ml" className={`${layout === 'inline' ? '' : 'block'} font-ml tracking-normal normal-case [overflow-wrap:anywhere] ${enClassName}`}>
-          {pair.ml}
+        <span lang={picked.lang} className={`${layout === 'inline' ? '' : 'block'} ${fontClass}${enClassName}`}>
+          {picked.text}
         </span>
       </Tag>
     );

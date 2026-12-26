@@ -229,7 +229,7 @@ function InspectorDashboard() {
         <div className="mx-auto flex max-w-[110rem] flex-wrap items-center gap-x-5 gap-y-3 px-5 pb-5 pt-4 lg:px-8">
           <a href="/" className="inline-flex items-center gap-2 rounded-md">
             <BrandMark className="size-7 text-gold" />
-            <span className="font-display text-[1.125rem] font-semibold tracking-[-0.01em]">Kayal Log</span>
+            <span className="font-display text-[1.125rem] font-semibold tracking-[-0.01em]">Sagar Log</span>
           </a>
           <span aria-hidden="true" className="h-6 w-px bg-ink-inverse/20" />
           <Bi as="h1" text={d('title')} layout="inline" className="font-display text-lead font-semibold" mlClassName="text-ink-inverse-muted" />

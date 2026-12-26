@@ -1,9 +1,7 @@
 /*
-  English source strings for the boat record page. The Malayalam lives in ./ml.json and comes from
-  sarvam-translate:v1. After adding or changing a string, deploy, then on the laptop run:
-    ssh gon 'cd ~/hackathoni && node web/src/pages/boat/translate.mjs'
-    scp gon:hackathoni/web/src/pages/boat/ml.json web/src/pages/boat/
-  Never write Malayalam by hand. This file must stay plain data (Node strips the types).
+  English source strings for the boat record page. Translations live in ml.json, ta.json and hi.json
+  beside this file. Each entry stores the English source text it translates; stale entries are
+  dropped automatically. This file must stay plain data (Node strips the types).
 */
 export const en = {
   noPlaceNamed: 'No place named',
@@ -39,7 +37,7 @@ export const en = {
 
   logTitle: 'Waste log',
   kindSewage: 'Sewage tank emptied',
-  kindSolid: 'Solid waste handed over',
+  kindSolid: 'Nets, gear and dry waste handed over',
   kindOil: 'Used engine oil handed over',
   levelConfirmed: 'Confirmed',
   levelReceipt: 'Receipt',
@@ -74,7 +72,7 @@ export const en = {
   reasonHandoverSlip: 'A photo of the operator’s slip or the vehicle’s number plate backs this handover.',
   reasonWasteBin: 'Put in a public waste bin. Nobody receives it there, so it stays Declared.',
   legendTruckTitle: 'Handed to a truck, pump or collector',
-  legendTruckBody: 'Some boats hand their waste to a septic truck on the shore, a pump boat or a waste collector instead of a plant. Such an entry stays Declared until a photo of the operator’s slip or the vehicle’s number plate backs it up. Then it counts as Receipt. When the operator confirms it on Kayal Log, it becomes Confirmed.',
+  legendTruckBody: 'Some boats hand their waste to a septic truck on the shore, a pump boat or a waste collector instead of a plant. Such an entry stays Declared until a photo of the operator’s slip or the vehicle’s number plate backs it up. Then it counts as Receipt. When the operator confirms it on Sagar Log, it becomes Confirmed.',
 
   chainOk: 'Record intact',
   chainBroken: 'Record altered',

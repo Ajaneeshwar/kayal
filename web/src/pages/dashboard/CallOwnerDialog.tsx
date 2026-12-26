@@ -37,7 +37,7 @@ function previewMessage(boat: Boat, facilities: Facility[], now = Date.now()) {
   }
   const plant = facilities.find((f) => f.open && f.accepts.includes('sewage'));
   const destination = plant ? `${plant.name} or another approved plant` : 'an approved treatment plant';
-  return `Hello, this is Kayal Log's automated harbour waste reminder. ${timing} Empty the holding tank at ${destination} and log it in Kayal Log. Thank you.`;
+  return `Hello, this is Sagar Log's automated harbour waste reminder. ${timing} Empty the holding tank at ${destination} and log it in Sagar Log. Thank you.`;
 }
 
 export function PhoneIcon({ className = 'size-3.5' }: { className?: string }) {

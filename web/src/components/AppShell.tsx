@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { LanguageSwitch } from './LanguageSwitch.tsx';
 
-/** The Kayal Log mark: a coastal fishing boat in profile. */
+/** The Sagar Log mark: a coastal fishing boat in profile. */
 export function BrandMark({ className = '' }: { className?: string }) {
   return (
     <svg viewBox="0 0 32 32" className={className} aria-hidden="true">
@@ -42,7 +42,7 @@ export function AppShell({ children, headerEnd, tone = 'teak', skipTo = 'main', 
         <div className="mx-auto flex h-16 max-w-[76rem] items-center justify-between px-4 sm:px-6 lg:px-8">
           <a href="/" className="inline-flex shrink-0 items-center gap-2 rounded-md text-ink-inverse">
             <BrandMark className="size-7 text-gold" />
-            <span className="font-display text-[1.125rem] font-semibold tracking-[-0.01em]">Kayal Log</span>
+            <span className="font-display text-[1.125rem] font-semibold tracking-[-0.01em]">Sagar Log</span>
           </a>
           <div className="flex min-w-0 items-center gap-2">
             {headerEnd}

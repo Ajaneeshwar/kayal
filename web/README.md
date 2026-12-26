@@ -1,4 +1,4 @@
-# web/: the Kayal Log frontend
+# web/: the Sagar Log frontend
 
 Vite, React 19, TypeScript, Tailwind CSS v4, Motion, React Router. `scripts/gon deploy` installs and
 builds on gon; `vite build` has no type-check, so never run npm on the laptop.
@@ -11,7 +11,7 @@ builds on gon; `vite build` has no type-check, so never run npm on the laptop.
 - Gold: `gold` (main button), `gold-bright` (hover), `gold-edge` (kasavu border), `gold-ink` (gold text on cream), `focus`.
 - Status only: `verified`, `declared`, `overdue`, each with a `-soft` background.
 - `scene-*`: the landing illustration only.
-- Fonts: `font-display` (Fraunces), `font-sans` (Inter), `font-ml` (Anek Malayalam).
+- Fonts: `font-display` (Fraunces), `font-sans` (Inter), `font-ml` (Anek Malayalam), `font-ta` (Anek Tamil), `font-hi` (Anek Devanagari).
 - Sizes: `text-display`, `text-title`, `text-heading`, `text-lead`, `text-body`, `text-small`, `text-caption`.
 - `rounded-control`, `rounded-card`, `rounded-pill`; `shadow-card`, `shadow-raised`, `shadow-button`;
   `ease-out`, `ease-in-out`, `--duration-press`, `--duration-ui`.
@@ -23,8 +23,8 @@ builds on gon; `vite build` has no type-check, so never run npm on the laptop.
 - `Button` `{ variant?: 'primary' | 'secondary' | 'quiet', busy?, block? }` plus button props. One primary per view.
 - `Card` `{ kasavu?: boolean (default true), as?, className? }`: cream card with the gold sari edge.
 - `StatusBadge` `{ state: 'verified' | 'declared' | 'overdue', bilingual?: boolean }`.
-- `Bi` `{ k?: StringKey, text?: {en, ml}, layout?: 'stack' | 'inline' | 'ml-first', as?, mlClassName?, enClassName? }`:
-  Malayalam with its English meaning. Every Malayalam string goes through it.
+- `Bi` `{ k?: StringKey, text?: Text, layout?: 'stack' | 'inline' | 'ml-first', as?, mlClassName?, enClassName? }`:
+  Translated UI text in the selected screen language (English, Malayalam, Tamil, Hindi, or English + Malayalam).
 - `lib/api.ts`: `fetchBoats`, `signInInspector`, `readAdminPin` (send it as `x-admin-pin`), `goTo`.
 
 ## Strings

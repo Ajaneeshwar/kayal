@@ -1,8 +1,7 @@
 /*
-  English source strings for the inspector dashboard. The Malayalam lives in ml.json beside this
-  file and comes from sarvam-translate:v1: run on gon
-    ssh gon 'cd ~/hackathoni && node web/src/pages/dashboard/translate.mjs'
-  then copy ml.json back. Never write Malayalam by hand. Plain data only: Node imports this file.
+  English source strings for the inspector dashboard. Translations live in ml.json, ta.json and
+  hi.json beside this file. Each entry stores the English source text it translates; stale entries
+  are dropped automatically. Plain data only: Node imports this file.
 */
 export const en = {
   boatSearch: 'Search boats by name or registration',
@@ -72,7 +71,7 @@ export const en = {
   cancel: 'Cancel',
   callOwner: 'Call owner',
   callTitle: 'Call the owner of {boat}?',
-  callBody: 'Kayal Log phones the owner and plays a recorded pump-out reminder. The phone rings as soon as you start the call.',
+  callBody: 'Sagar Log phones the owner and plays a recorded pump-out reminder. The phone rings as soon as you start the call.',
   callMessage: 'What the call says',
   callMessageNote: 'The owner’s name is added at the start. A Malayalam call says the same in Malayalam.',
   callLanguage: 'Language of the call',
@@ -93,7 +92,7 @@ export const en = {
   receiverPlant: 'Plant desk',
   receiverPump: 'Pump boat',
   receiverAdded: '{name} can now confirm handovers',
-  receiverCodeNote: 'Give this sign-in code to the receiver now. Kayal Log does not show it again.',
+  receiverCodeNote: 'Give this sign-in code to the receiver now. Sagar Log does not show it again.',
 } as const;
 
 export type DashKey = keyof typeof en;

@@ -227,6 +227,29 @@ test('crew already at the dry-waste point get its name without a fictitious bear
   assert.equal(classifyByKeywords('We gave our dry waste to the collector.'), 'solid_waste');
 });
 
+test('nets and fishing gear classify as solid waste with word boundaries', () => {
+  for (const phrase of [
+    'Handed over a torn net',
+    'Dropped off three old nets at the harbour',
+    'Gave damaged fishing net to the collector',
+    'Left old fishing gear at the collection point',
+    'Handed over spare gear',
+  ]) {
+    assert.equal(classifyByKeywords(phrase), 'solid_waste', phrase);
+  }
+  for (const phrase of [
+    'Checked the network connection',
+    'Visited the planetarium',
+    'Fixed the cabinet door',
+    'Repaired the gearbox',
+  ]) {
+    assert.equal(classifyByKeywords(phrase), 'other', phrase);
+  }
+  assert.match(answerQuestion('Where can I drop off old nets?', null, FACILITIES), /^Working now: Punnamada point\./);
+  assert.match(answerQuestion('Where do we leave damaged fishing gear?', null, FACILITIES), /^Working now: Punnamada point\./);
+  assert.match(answerQuestion('Where can I fix my gearbox?', null, FACILITIES), /^Working now: Kumarakom STP\./);
+});
+
 test('invalid quantities include non-finite and negative amounts', () => {
   assert.equal(hasInvalidQuantity('We emptied -8 litres.'), true);
   assert.equal(hasInvalidQuantity('We emptied -.5 litres.'), true);

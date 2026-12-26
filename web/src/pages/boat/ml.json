@@ -120,8 +120,8 @@
     "ml": "മലിനജല ടാങ്ക് ഒഴിഞ്ഞു"
   },
   "kindSolid": {
-    "en": "Solid waste handed over",
-    "ml": "ഖരമാലിന്യം കൈമാറി"
+    "en": "Nets, gear and dry waste handed over",
+    "ml": "വലകളും മത്സ്യബന്ധന ഉപകരണങ്ങളും ഉണങ്ങിയ മാലിന്യവും കൈമാറി"
   },
   "kindOil": {
     "en": "Used engine oil handed over",
@@ -256,8 +256,8 @@
     "ml": "ഒരു ട്രക്കിലേക്കോ പമ്പിലേക്കോ കളക്ടറിലേക്കോ കൈമാറി"
   },
   "legendTruckBody": {
-    "en": "Some boats hand their waste to a septic truck on the shore, a pump boat or a waste collector instead of a plant. Such an entry stays Declared until a photo of the operator’s slip or the vehicle’s number plate backs it up. Then it counts as Receipt. When the operator confirms it on Kayal Log, it becomes Confirmed.",
-    "ml": "ചില ബോട്ടുകൾ അവരുടെ മാലിന്യം തീരത്തുള്ള സെപ്റ്റിക് ട്രക്കിലേക്കോ, പമ്പ് ബോട്ടിലേക്കോ, അല്ലെങ്കിൽ പ്ലാന്റിനു പകരം മാലിന്യം ശേഖരിക്കുന്ന വാഹനത്തിലേക്കോ കൈമാറുന്നു. ഓപ്പറേറ്ററുടെ സ്ലിപ്പിന്റെ ഫോട്ടോയോ വാഹനത്തിന്റെ നമ്പർ പ്ലേറ്റോ തെളിയിക്കുന്നതുവരെ അത്തരം എൻട്രി ഡിക്ലയേർഡ് ആയിരിക്കും. അതിനുശേഷം അത് രസീതായി കണക്കാക്കും. ഓപ്പറേറ്റർ കായൽ ലോഗിൽ ഇത് സ്ഥിരീകരിക്കുമ്പോൾ, അത് സ്ഥിരീകരിക്കപ്പെട്ടു എന്ന് കണക്കാക്കും."
+    "en": "Some boats hand their waste to a septic truck on the shore, a pump boat or a waste collector instead of a plant. Such an entry stays Declared until a photo of the operator’s slip or the vehicle’s number plate backs it up. Then it counts as Receipt. When the operator confirms it on Sagar Log, it becomes Confirmed.",
+    "ml": "ചില ബോട്ടുകൾ അവരുടെ മാലിന്യം തീരത്തുള്ള സെപ്റ്റിക് ട്രക്കിലേക്കോ, പമ്പ് ബോട്ടിലേക്കോ, അല്ലെങ്കിൽ പ്ലാന്റിനു പകരം മാലിന്യം ശേഖരിക്കുന്ന വാഹനത്തിലേക്കോ കൈമാറുന്നു. ഓപ്പറേറ്ററുടെ സ്ലിപ്പിന്റെ ഫോട്ടോയോ വാഹനത്തിന്റെ നമ്പർ പ്ലേറ്റോ തെളിയിക്കുന്നതുവരെ അത്തരം എൻട്രി ഡിക്ലയേർഡ് ആയിരിക്കും. അതിനുശേഷം അത് രസീതായി കണക്കാക്കും. ഓപ്പറേറ്റർ സാഗർ ലോഗിൽ ഇത് സ്ഥിരീകരിക്കുമ്പോൾ, അത് സ്ഥിരീകരിക്കപ്പെട്ടു എന്ന് കണക്കാക്കും."
   },
   "chainOk": {
     "en": "Record intact",

@@ -268,8 +268,8 @@
     "ml": "{boat} ഉടമയെ വിളിക്കണോ?"
   },
   "callBody": {
-    "en": "Kayal Log phones the owner and plays a recorded pump-out reminder. The phone rings as soon as you start the call.",
-    "ml": "കായൽ ലോഗ് ഉടമയെ ഫോൺ വിളിക്കുകയും റെക്കോർഡ് ചെയ്ത പമ്പ്-ഔട്ട് ഓർമ്മപ്പെടുത്തൽ പ്ലേ ചെയ്യുകയും ചെയ്യുന്നു. നിങ്ങൾ കോൾ ആരംഭിക്കുമ്പോൾ തന്നെ ഫോൺ ബെല്ലടിക്കുന്നു."
+    "en": "Sagar Log phones the owner and plays a recorded pump-out reminder. The phone rings as soon as you start the call.",
+    "ml": "സാഗർ ലോഗ് ഉടമയെ ഫോൺ വിളിക്കുകയും റെക്കോർഡ് ചെയ്ത പമ്പ്-ഔട്ട് ഓർമ്മപ്പെടുത്തൽ പ്ലേ ചെയ്യുകയും ചെയ്യുന്നു. നിങ്ങൾ കോൾ ആരംഭിക്കുമ്പോൾ തന്നെ ഫോൺ ബെല്ലടിക്കുന്നു."
   },
   "callMessage": {
     "en": "What the call says",
@@ -352,7 +352,7 @@
     "ml": "{name} ന് ഇപ്പോൾ കൈമാറ്റം സ്ഥിരീകരിക്കാൻ കഴിയും"
   },
   "receiverCodeNote": {
-    "en": "Give this sign-in code to the receiver now. Kayal Log does not show it again.",
-    "ml": "ഈ സൈൻ-ഇൻ കോഡ് ഇപ്പോൾ സ്വീകർത്താവിന് നൽകുക. കായൽ ലോഗ് ഇത് വീണ്ടും കാണിക്കില്ല."
+    "en": "Give this sign-in code to the receiver now. Sagar Log does not show it again.",
+    "ml": "ഈ സൈൻ-ഇൻ കോഡ് ഇപ്പോൾ സ്വീകർത്താവിന് നൽകുക. സാഗർ ലോഗ് ഇത് വീണ്ടും കാണിക്കില്ല."
   }
 }

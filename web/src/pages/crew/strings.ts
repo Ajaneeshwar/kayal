@@ -1,9 +1,7 @@
 /*
-  English source strings for the crew voice page. The Malayalam lives in ./ml.json and comes from
-  sarvam-translate:v1. After adding or changing a string, deploy, then on the laptop run:
-    ssh gon 'cd ~/hackathoni && node web/src/pages/crew/translate.mjs'
-    scp gon:hackathoni/web/src/pages/crew/ml.json web/src/pages/crew/
-  Never write Malayalam by hand. This file must stay plain data (Node strips the types).
+  English source strings for the crew voice page. Translations live in ml.json, ta.json and hi.json
+  beside this file. Each entry stores the English source text it translates; stale entries are
+  dropped automatically. This file must stay plain data (Node strips the types).
 */
 export const en = {
   pastEntries: 'My past entries',
@@ -40,7 +38,7 @@ export const en = {
   notYet: 'Not logged yet',
 
   you: 'You',
-  replyFrom: 'Kayal Log',
+  replyFrom: 'Sagar Log',
   playAgain: 'Play again',
   speaking: 'Speaking',
 
@@ -68,7 +66,7 @@ export const en = {
   corrected: 'Corrected',
 
   kindSewage: 'Toilet tank emptied',
-  kindSolid: 'Dry waste handed over',
+  kindSolid: 'Nets, gear and dry waste handed over',
   kindOil: 'Engine oil handed over',
 
   levelDeclared: 'Declared',

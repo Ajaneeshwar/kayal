@@ -1,27 +1,24 @@
 import { en, type OperatorKey } from './strings.ts';
+import { fillText, loadText, type LangDict, type Text } from '../../i18n/language.ts';
 import mlFile from './ml.json';
+import taFile from './ta.json';
+import hiFile from './hi.json';
 
-export interface Pair {
-  en: string;
-  /** Empty until translated. Unverified until a native speaker has checked it. */
-  ml: string;
-}
+export type Pair = Text;
 
-const ml = mlFile as Record<string, { en: string; ml: string } | undefined>;
+const dicts = {
+  ml: mlFile as LangDict,
+  ta: taFile as LangDict,
+  hi: hiFile as LangDict,
+};
 
 /**
- * The English string and its Malayalam. A stale translation is dropped. The translator adds a full
+ * The English string and its translations. A stale translation is dropped. The translator adds a full
  * stop to some short labels, so one is removed where the English has none.
  */
 export function t(key: OperatorKey): Pair {
-  const entry = ml[key];
-  if (!entry || entry.en !== en[key]) return { en: en[key], ml: '' };
-  const text = /[.?!)]$/.test(en[key]) ? entry.ml : entry.ml.replace(/\.$/, '');
-  return { en: en[key], ml: text };
+  return loadText(en[key], key, dicts, true);
 }
 
-/** Fills `{name}`-style placeholders in both languages. */
-export function fill(pair: Pair, values: Record<string, string>): Pair {
-  const sub = (s: string) => s.replace(/\{(\w+)\}/g, (all, k: string) => values[k] ?? all);
-  return { en: sub(pair.en), ml: pair.ml ? sub(pair.ml) : '' };
-}
+/** Fills `{name}`-style placeholders across every language. */
+export const fill = fillText;
